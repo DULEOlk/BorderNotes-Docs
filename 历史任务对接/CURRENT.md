@@ -2,9 +2,10 @@
 
 ## 2026-12-29 · MAP-TRANSFER-001 / DEMO-EXP-001
 
-- **设计**　小镇场景单独迁入 [BorderNotes](../../BorderNotes.uproject)。所有资料已带入，旧代码与素材依[工程对照](../工程对照.md)按需回查。
+- **设计**　小镇场景单独迁入 [BorderNotes](../../BorderNotes.uproject)。本机完整保留了迁移资料，旧代码与素材依[工程对照](../工程对照.md)按需回查。
 - **现场**　UE 5.6 纯内容工程，编辑器和默认游戏地图都是 `/Game/Town/Maps/L_Town`。未迁入角色、主菜单、交互、派遣、对话、手记、存档或代码。
 - **验证**　文档全量副本与地图依赖校验通过。UE 重载了 185 个静态网格对象。新工程已按原机位复核全岛、城门、营地。地图检查不等于人物试走。见[当前交接记录](handoffs/2026-12-29-bordernotes.md)。
+- **仓库**　[工程](https://github.com/DULEOlk/BorderNotes)与[策划](https://github.com/DULEOlk/BorderNotes-Docs)分开维护。两份初始提交已推送至私有仓库并从 GitHub 回读通过。见[仓库交接](handoffs/2026-12-29-bordernotes.md#github)。
 - **人工**　旧项目的初期营地外观曾获认可。全岛、新工程和玩家手感待评。
 - **下一步**　独立场景核对后按同心开发先试跑动与镜头，再做一处交互。保留[章节设计](<../总策划文档/04 内容设计/STORY_CHAPTERS.md>)与时间试验，剧情实现未启动。
 
