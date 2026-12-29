@@ -1,0 +1,81 @@
+{
+ "materials": [
+  "DNGrass",
+  "DNPetal",
+  "DNStem"
+ ],
+ "axes": [
+  "-Y",
+  "Z"
+ ],
+ "units": "metres",
+ "control": "UV1.x wind deformation, UV0 plant chart, Col linear to sRGB",
+ "placement": "world origin",
+ "lighting": "Opaque one-sided material. Direct Col.rgb, restrained skylight and diffuse, no additional tint.",
+ "tufts": 7954,
+ "flowers": 1430,
+ "tufts_by_tier": {
+  "3": 3604,
+  "2": 1859,
+  "1": 1570,
+  "0": 921
+ },
+ "flowers_by_tier": {
+  "3": 923,
+  "0": 147,
+  "1": 173,
+  "2": 187
+ },
+ "lods": [
+  {
+   "name": "DNMeadow",
+   "sha256": "b6159903083395ba227178399965c301e672b67dc0553b89554072d4b25edf6c",
+   "triangles": 296350,
+   "vertices": 464278,
+   "bounds": [
+    [
+     -104.10679626464844,
+     4.780371189117432,
+     63.948631286621094
+    ],
+    [
+     -37.844146728515625,
+     56.403560638427734,
+     80.03192138671875
+    ]
+   ],
+   "by_material": {
+    "0": 180188,
+    "2": 13302,
+    "1": 102860
+   },
+   "near_centerline": 1.803960919380188
+  },
+  {
+   "name": "DNMeadow_Far",
+   "sha256": "1f4abc9adab3b2eaef45a5e1238fc96be067c6a847e6bd5fbdbb7e18785ce1b2",
+   "triangles": 74126,
+   "vertices": 175188,
+   "bounds": [
+    [
+     -104.10679626464844,
+     4.780371189117432,
+     63.948631286621094
+    ],
+    [
+     -37.844146728515625,
+     56.403560638427734,
+     80.03192138671875
+    ]
+   ],
+   "by_material": {
+    "0": 36946,
+    "2": 8580,
+    "1": 28600
+   },
+   "near_centerline": 1.8583892583847046
+  }
+ ],
+ "min_plant_distance": 1.8751999139785767,
+ "max_vertical_error": 0.0
+}

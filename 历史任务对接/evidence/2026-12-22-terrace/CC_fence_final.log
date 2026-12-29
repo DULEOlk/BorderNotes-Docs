@@ -1,0 +1,20 @@
+00:01.796  blend            | Read blend: "F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\CC3_Pass.blend"
+WalkRails nearest original rail, post or flag to axial samples (1.8526825904846191, 84.0, 184.0, 65.20837, (82.14881134033203, 183.9256134033203, 65.20838928222656)) hits at radius .42 m 0 of 43206
+SpurRails nearest original rail, post or flag to axial samples (1.4672563076019287, 77.31853, 174.38555, 66.60619, (77.73936462402344, 175.79115295410156, 66.60619354248047)) hits at radius .42 m 0 of 33630
+CC_FENCE_CLEAR_PASS
+
+FBX export starting... 'F:\\Epic Games\\Unreal Projects\\Dispatch\\docs\\历史任务对接\\evidence\\2026-12-22-terrace\\CC_Export3\\CC_Bedrock.fbx'
+export finished in 0.2997 sec.
+Bedrock 38 3066428
+
+FBX export starting... 'F:\\Epic Games\\Unreal Projects\\Dispatch\\docs\\历史任务对接\\evidence\\2026-12-22-terrace\\CC_Export3\\CC_Botany.fbx'
+export finished in 0.4258 sec.
+Botany 6 9684556
+FBX version: 7400
+Reopen Bedrock 38 92468 triangles
+FBX version: 7400
+Reopen Botany 6 237632 triangles
+CC_KIT_PASS
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

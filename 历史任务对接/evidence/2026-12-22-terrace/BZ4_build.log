@@ -1,0 +1,72 @@
+00:05.312  blend            | Read blend: "F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BX5_Town.blend"
+BZ_BUILD BX5_Town.blend 5.1.2 ['BZ4', 'seat', 'save']
+STAGE BZ_seat f43246cd5e3a127b7a38ad45357b3f54a95d24909a8c7b964545d66b3281606a
+BZ_SOIL_VERGE 147890 (91.0, 170.0, 72.0) to 70.32
+BZ_SOIL_VERGE 148859 (92.0, 166.0, 71.98841094970703) to 71.56
+BZ_SEAT_PASS
+STAGE BZ_surface dbad466a31459621aca45cfc17fc7f0e8909cb88e02ad4ed42dc00868485b8e9
+BZ_SURFACE 17966 road points 997
+STAGE BZ_scree b2d7dfe41a086232bd4f38273dc68043616445d55c73892eea9f715bcd2ea549
+BZ_SCREE Gate | Scattered flint 1140 9129
+BZ_SCREE Meadow | Scattered flint 2141 17156
+STAGE BZ_gate c77a4532ef023c4d82b2a69d84f6d4bf8d82bc3b2bf9d7ae7d28d3d0edf6ab55
+BZ_GATE_BATCH Stone shoulders 714 vertices 1360 faces
+BZ_GATE_BATCH Stone splinters 6806 vertices 12696 faces
+BZ_GATE_BATCH Stone lips 546 vertices 1040 faces
+BZ_GATE_BATCH Crest and verges 408632 vertices 116752 faces
+BZ_GATE_BATCH Yarrow and oxeyes 44056 vertices 9480 faces
+BZ_GATE_BATCH Stone footholds 80 vertices 152 faces
+RESEAT (90.6324691772461, 172.18572998046875, 66.62446594238281) Crest and verges 178472 178556 -0.3579864501953125
+RESEAT (90.63207244873047, 172.25416564941406, 66.61282348632812) Crest and verges 196294 196350 -0.5897979736328125
+BZ_GATE_PLANT_CONTACT 7396 max vertical error m 0.0
+BZ_GATE_COUNTS {'ribs': 30, 'stones': 229, 'tufts': 6480, 'blooms': 916, 'toe_plates': 2}
+BZ_GATE_STONES 261 direct 218 interlocked 43 unsupported []
+BZ_GATE_CONTACT_PASS
+STAGE BZ_meadow_qa 07056487976f6743903a52812bc453621ba39200a3870878f7a37448b7c87c25
+BZ Meadow | Rosettes and broadleaf accents 12656 verts 10848 tris 226 plants
+BZ Meadow | Pasture 1 138005 verts 82535 tris 3425 plants
+BZ Meadow | Cosmos and daisies 1 31284 verts 30096 tris 198 plants
+BZ Meadow | Pasture 2 197673 verts 98339 tris 8112 plants
+BZ Meadow | Cosmos and daisies 2 26688 verts 15429 tris 417 plants
+BZ Meadow | Pasture 3 182193 verts 60731 tris 15039 plants
+BZ Meadow | Cosmos and daisies 3 126888 verts 63444 tris 3732 plants
+BZ Meadow | Pasture 4 70203 verts 23401 tris 7712 plants
+BZ Meadow | Cosmos and daisies 4 146286 verts 48762 tris 8127 plants
+BZ_MEADOW_COUNTS {('grass', 0): 3358, ('grass', 1): 7913, ('grass-gold', 0): 67, ('grass-gold', 1): 199, ('grass', 2): 14924, ('grass-gold', 2): 115, ('grass', 3): 7659, ('grass-gold', 3): 53, ('cosmos', 0): 166, ('cosmos', 1): 395, ('cosmos', 2): 3382, ('daisy', 0): 32, ('daisy', 1): 22, ('daisy', 2): 350, ('cosmos', 3): 7577, ('daisy', 3): 550, ('dock', 0): 226} total tris 433585
+SOURCE F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BX5_Town.blend
+ROOTS {'grass': 33854, 'grass-gold': 434, 'cosmos': 11520, 'daisy': 954, 'dock': 226} maximum height error 0 m
+MAX_GREEN_CHANNEL {'grass': 0.5079164098945625, 'grass-gold': 0.49255982121098896, 'cosmos': 0.4366822474542005, 'daisy': 0.4129860032473971, 'dock': 0.44576115218012546} threshold .509
+BZ_MEADOW_QA_PASS
+STAGE BZ_crag 4c447d03d50ffcc58f850b537710e6f4c5047c8ea843623cd5a16e010b26d1b4
+skip water -83 189 79
+skip water -66 225 89
+skip water -96 186 79.1
+skip water -101.6 235.9 109
+Formations 38
+BZ Crag | Fractured escarpment 1553 vertices 2674 faces
+skip water -109.16565045389204 195.07476992541535 79.23899672405626
+skip water -109.06722583240865 192.59643339783284 80.12977338551535
+skip water -110.10134673417457 193.53669650668263 79.33596178806044
+skip water -94.65301531098267 184.0758347405274 72.84788694942256
+skip water -96.06500171880081 185.85993967537297 74.4129639371534
+skip water -98.07280916638956 187.6749150412567 74.13340999760996
+BZ Crag | Bank talus 999 vertices 1690 faces
+Ledges 185 patches 1980 shrubs 119
+BZ Crag | Heather and mountain ash 426220 vertices 132181 faces
+skip water -102.0 230 94.4
+skip water -108.2 235.49 97.97
+skip water -103.14 232.2 90.0
+BZ Crag | Source lip 332 vertices 566 faces
+BZ Crag | Headwater brush 9238 vertices 2810 faces
+BZ Crag | Cascade froth 18516 vertices 5118 faces
+BZ_CRAG 6 objects 145039 faces
+STAGE BZ_outcrops c0b6719135b5894e4888b7dfac79f339315c2120e0ce3834775e7cddc0742467
+BZ_MEADOW_ROCK direct contact 66
+Plant module c5a5663766c0765d0863bcd1eb4e6338e5095fc8ed768bacb91a79b954285f21
+00:27.453  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\DULEOLK\.thumbnails\large\blender_23272_bc58d58a1f45780635ba460fe9acac91.png.png"
+信息: 已另存为 "BZ4_Terrain.blend"
+BZ_SAVED F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BZ4_Terrain.blend
+BZ_BUILD_PASS
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

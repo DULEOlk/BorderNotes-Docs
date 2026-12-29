@@ -1,0 +1,4945 @@
+{
+ "project": "F:\\Epic Games\\Unreal Projects\\BorderNotes",
+ "levels": {
+  "/Game/Town/Maps/L_Town": {
+   "total": 185,
+   "lighting": {
+    "exposure": 0.17000000178813934,
+    "sun": 4.139999866485596,
+    "pitch": -58.00000000000001,
+    "yaw": 149.99999999999997,
+    "auto_exposure_method": "<AutoExposureMethod.AEM_MANUAL: 2>",
+    "dynamic_global_illumination_method": "<DynamicGlobalIlluminationMethod.SCREEN_SPACE: 2>",
+    "reflection_method": "<ReflectionMethod.SCREEN_SPACE: 2>",
+    "ambient_occlusion_intensity": "0.6000000238418579",
+    "ambient_occlusion_radius": "64.0",
+    "screen_space_reflection_quality": "50.0",
+    "bloom_intensity": "0.28999999165534973",
+    "shadow": 0.8500000238418579,
+    "spec": 0.1599999964237213,
+    "angle": 8.199999809265137,
+    "contact": 7.0,
+    "range": 31500.0,
+    "cascades": 4,
+    "Sun": [
+     4.139999866485596,
+     255,
+     237,
+     204
+    ],
+    "CloudFill": [
+     1.0800000429153442,
+     192,
+     218,
+     255
+    ],
+    "ValleyBounce": [
+     0.6499999761581421,
+     255,
+     214,
+     178
+    ],
+    "Hemispherical skylight": [
+     0.800000011920929,
+     214,
+     231,
+     255
+    ],
+    "sky": "/Game/Town/Materials/Instances/MI_Summer.MI_Summer",
+    "mist": 0.006200000178068876,
+    "color_gain_shadows": [
+     0.938,
+     0.995,
+     1.078,
+     1.0
+    ],
+    "color_gain_midtones": [
+     1.012,
+     1.025,
+     0.99,
+     1.0
+    ],
+    "color_gain_highlights": [
+     1.041,
+     1.013,
+     0.968,
+     1.0
+    ],
+    "tone": [
+     0.4749999940395355,
+     0.8500000238418579,
+     0.28600001335144043
+    ],
+    "layers": [
+     "/Game/Town/Materials/M_DQ_FieldsAir.M_DQ_FieldsAir"
+    ]
+   },
+   "faces": 13172412
+  }
+ },
+ "stats": {
+  "World": 1,
+  "StaticMesh": 132,
+  "Material": 146,
+  "Texture2D": 79,
+  "MaterialInstanceConstant": 15
+ },
+ "changed": {},
+ "missing": [],
+ "extra": [],
+ "current": {
+  "OfficeMain00": {
+   "lods": [
+    288
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/OfficeMain00.OfficeMain00",
+   "count": 288,
+   "materials": [
+    "/Game/Town/Materials/M_Coping.M_Coping",
+    "/Game/Town/Materials/M_Paving.M_Paving",
+    "/Game/Town/Materials/M_Limewash.M_Limewash",
+    "/Game/Town/Materials/M_Oak.M_Oak"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "OfficeEntrance00": {
+   "lods": [
+    56376
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/OfficeEntrance00.OfficeEntrance00",
+   "count": 56376,
+   "materials": [
+    "/Game/Town/Materials/Instances/MI_Dust_Cream.MI_Dust_Cream",
+    "/Game/Town/Materials/Instances/MI_Dust_Coping.MI_Dust_Coping",
+    "/Game/Town/Materials/Instances/MI_Dust_Limewash.MI_Dust_Limewash",
+    "/Game/Town/Materials/Instances/MI_Dust_Oak.MI_Dust_Oak",
+    "/Game/Town/Materials/Instances/MI_Dust_Eaves.MI_Dust_Eaves",
+    "/Game/Town/Materials/Instances/MI_Dust_Shutters.MI_Dust_Shutters",
+    "/Game/Town/Materials/M_Lantern.M_Lantern",
+    "/Game/Town/Materials/M_Ink.M_Ink",
+    "/Game/Town/Materials/M_Honey.M_Honey",
+    "/Game/Town/Materials/M_Iron.M_Iron",
+    "/Game/Town/Materials/M_DI_Window.M_DI_Window"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "OfficeProps00": {
+   "lods": [
+    1496
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/OfficeProps00.OfficeProps00",
+   "count": 1496,
+   "materials": [
+    "/Game/Town/Materials/M_Oak.M_Oak",
+    "/Game/Town/Materials/M_Eaves.M_Eaves",
+    "/Game/Town/Materials/M_Runner.M_Runner",
+    "/Game/Town/Materials/M_Linen.M_Linen"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DecoOffice00": {
+   "lods": [
+    30902
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DecoOffice00.DecoOffice00",
+   "count": 30902,
+   "materials": [
+    "/Game/Town/Materials/M_Coping.M_Coping",
+    "/Game/Town/Materials/M_Oak.M_Oak",
+    "/Game/Town/Materials/M_Eaves.M_Eaves",
+    "/Game/Town/Materials/M_Shutters.M_Shutters",
+    "/Game/Town/Materials/M_Lantern_Office.M_Lantern_Office",
+    "/Game/Town/Materials/M_Paper.M_Paper",
+    "/Game/Town/Materials/M_Vellum.M_Vellum",
+    "/Game/Town/Materials/M_Wax.M_Wax",
+    "/Game/Town/Materials/M_Runner.M_Runner",
+    "/Game/Town/Materials/M_Honey.M_Honey",
+    "/Game/Town/Materials/M_Iron.M_Iron",
+    "/Game/Town/Materials/M_Window.M_Window",
+    "/Game/Town/Materials/M_Daylight.M_Daylight"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "GateEntry00": {
+   "lods": [
+    37512
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/GateEntry00.GateEntry00",
+   "count": 37512,
+   "materials": [
+    "/Game/Town/Materials/M_DQ_Rampart0.M_DQ_Rampart0",
+    "/Game/Town/Materials/M_DQ_Rampart1.M_DQ_Rampart1",
+    "/Game/Town/Materials/M_DQ_Rampart2.M_DQ_Rampart2",
+    "/Game/Town/Materials/M_DN_Gouache_Slate.M_DN_Gouache_Slate",
+    "/Game/Town/Materials/M_DN_Gouache_SlateLight.M_DN_Gouache_SlateLight",
+    "/Game/Town/Materials/M_DN_Gouache_Oak.M_DN_Gouache_Oak",
+    "/Game/Town/Materials/M_Lantern.M_Lantern",
+    "/Game/Town/Materials/M_Vault.M_Vault",
+    "/Game/Town/Materials/M_Ink.M_Ink",
+    "/Game/Town/Materials/M_Honey.M_Honey",
+    "/Game/Town/Materials/M_Iron.M_Iron"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "GroundTown00": {
+   "lods": [
+    50045
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/GroundTown00.GroundTown00",
+   "count": 50045,
+   "materials": [
+    "/Game/Town/Materials/M_DN_Gouache_Cream.M_DN_Gouache_Cream",
+    "/Game/Town/Materials/M_DN_Gouache_Ashlar.M_DN_Gouache_Ashlar",
+    "/Game/Town/Materials/M_DN_Gouache_Stair.M_DN_Gouache_Stair",
+    "/Game/Town/Materials/M_DN_Gouache_M_DJ_OldStone.M_DN_Gouache_M_DJ_OldStone",
+    "/Game/Town/Materials/M_DN_Gouache_M_DJ_Wash.M_DN_Gouache_M_DJ_Wash",
+    "/Game/Town/Materials/M_Ink.M_Ink"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "BridgeChapel00": {
+   "lods": [
+    35732
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/BridgeChapel00.BridgeChapel00",
+   "count": 35732,
+   "materials": [
+    "/Game/Town/Materials/Instances/MI_Dust_Finish_Bridge.MI_Dust_Finish_Bridge",
+    "/Game/Town/Materials/M_DN_Gouache_Ashlar.M_DN_Gouache_Ashlar",
+    "/Game/Town/Materials/M_DN_Gouache_Coping.M_DN_Gouache_Coping",
+    "/Game/Town/Materials/M_DN_Gouache_Masonry.M_DN_Gouache_Masonry",
+    "/Game/Town/Materials/Instances/MI_Dust_Finish_Bridge.MI_Dust_Finish_Bridge",
+    "/Game/Town/Materials/M_Ink.M_Ink"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "GroundAbbey00": {
+   "lods": [
+    200940
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/GroundAbbey00.GroundAbbey00",
+   "count": 200940,
+   "materials": [
+    "/Game/Town/Materials/M_DN_Gouache_Cream.M_DN_Gouache_Cream",
+    "/Game/Town/Materials/M_DN_Gouache_Ashlar.M_DN_Gouache_Ashlar",
+    "/Game/Town/Materials/M_DN_Gouache_Stair.M_DN_Gouache_Stair",
+    "/Game/Town/Materials/M_DN_Gouache_Masonry.M_DN_Gouache_Masonry",
+    "/Game/Town/Materials/Instances/MI_Dust_ChurchPaving.MI_Dust_ChurchPaving",
+    "/Game/Town/Materials/M_DN_Gouache_Limewash.M_DN_Gouache_Limewash",
+    "/Game/Town/Materials/M_Ink.M_Ink"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "BridgeEntry00": {
+   "lods": [
+    3996
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/BridgeEntry00.BridgeEntry00",
+   "count": 3996,
+   "materials": [
+    "/Game/Town/Materials/M_DQ_Gneiss.M_DQ_Gneiss",
+    "/Game/Town/Materials/M_DN_Gouache_Ashlar.M_DN_Gouache_Ashlar",
+    "/Game/Town/Materials/M_DN_Gouache_Coping.M_DN_Gouache_Coping",
+    "/Game/Town/Materials/Instances/MI_Dust_Court.MI_Dust_Court",
+    "/Game/Town/Materials/M_DN_Gouache_Oak.M_DN_Gouache_Oak",
+    "/Game/Town/Materials/M_Planks.M_Planks"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "RailsPerimeter00": {
+   "lods": [
+    9950
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DSRailsPerimeter00.DSRailsPerimeter00",
+   "count": 9950,
+   "materials": [
+    "/Game/Town/Materials/M_DN_Gouache_Cream.M_DN_Gouache_Cream",
+    "/Game/Town/Materials/M_DN_Gouache_Coping.M_DN_Gouache_Coping",
+    "/Game/Town/Materials/M_DN_Gouache_Limewash.M_DN_Gouache_Limewash",
+    "/Game/Town/Materials/M_DN_Gouache_Terracotta.M_DN_Gouache_Terracotta",
+    "/Game/Town/Materials/M_DN_Gouache_Oak.M_DN_Gouache_Oak",
+    "/Game/Town/Materials/M_DQ_Pennant.M_DQ_Pennant",
+    "/Game/Town/Materials/M_DI_Window.M_DI_Window"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "GroundLand00": {
+   "lods": [
+    356095
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DSGroundLand00.DSGroundLand00",
+   "count": 356095,
+   "materials": [
+    "/Game/Town/Materials/M_DS_Turf.M_DS_Turf",
+    "/Game/Town/Materials/M_DS_Flank.M_DS_Flank",
+    "/Game/Town/Materials/M_DR_Soil_TerrainWest.M_DR_Soil_TerrainWest",
+    "/Game/Town/Materials/M_DS_Approach.M_DS_Approach",
+    "/Game/Town/Materials/M_DQ_Soil_TerrainShore.M_DQ_Soil_TerrainShore"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "GroundLand01": {
+   "lods": [
+    210530
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DPHeadbank.DPHeadbank",
+   "count": 210530,
+   "materials": [
+    "/Game/Town/Materials/M_DR_Gneiss.M_DR_Gneiss",
+    "/Game/Town/Materials/M_DR_Soil_TerrainWest.M_DR_Soil_TerrainWest",
+    "/Game/Town/Materials/M_DR_Soil_TerrainEast.M_DR_Soil_TerrainEast",
+    "/Game/Town/Materials/M_DQ_Soil_TerrainNW.M_DQ_Soil_TerrainNW",
+    "/Game/Town/Materials/M_DQ_Soil_TerrainShore.M_DQ_Soil_TerrainShore"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "StoneGate00": {
+   "lods": [
+    65976
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/StoneGate00.StoneGate00",
+   "count": 65976,
+   "materials": [
+    "/Game/Town/Materials/M_DQ_Soil_Terrain.M_DQ_Soil_Terrain",
+    "/Game/Town/Materials/M_DQ_Gneiss.M_DQ_Gneiss"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "PropsTown00": {
+   "lods": [
+    81788
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/PropsTown00.PropsTown00",
+   "count": 81788,
+   "materials": [
+    "/Game/Town/Materials/M_Grass.M_Grass",
+    "/Game/Town/Materials/M_Dirt.M_Dirt",
+    "/Game/Town/Materials/M_DN_Gouache_Cream.M_DN_Gouache_Cream",
+    "/Game/Town/Materials/M_DN_Gouache_Ashlar.M_DN_Gouache_Ashlar",
+    "/Game/Town/Materials/M_DN_Gouache_Coping.M_DN_Gouache_Coping",
+    "/Game/Town/Materials/M_DN_Gouache_Slate.M_DN_Gouache_Slate",
+    "/Game/Town/Materials/M_DN_Gouache_SlateLight.M_DN_Gouache_SlateLight",
+    "/Game/Town/Materials/M_DN_Gouache_Terracotta.M_DN_Gouache_Terracotta",
+    "/Game/Town/Materials/M_DN_Gouache_Brick.M_DN_Gouache_Brick",
+    "/Game/Town/Materials/M_DN_Gouache_Oak.M_DN_Gouache_Oak",
+    "/Game/Town/Materials/M_DN_Gouache_Eaves.M_DN_Gouache_Eaves",
+    "/Game/Town/Materials/M_Honey.M_Honey"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "WallsTown00": {
+   "lods": [
+    137265
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/WallsTown00.WallsTown00",
+   "count": 137265,
+   "materials": [
+    "/Game/Town/Materials/M_DN_Gouache_Cream.M_DN_Gouache_Cream",
+    "/Game/Town/Materials/M_DN_Gouache_Ashlar.M_DN_Gouache_Ashlar",
+    "/Game/Town/Materials/M_DN_Gouache_Stair.M_DN_Gouache_Stair",
+    "/Game/Town/Materials/M_DN_Gouache_Masonry.M_DN_Gouache_Masonry",
+    "/Game/Town/Materials/Instances/MI_Dust_Court.MI_Dust_Court",
+    "/Game/Town/Materials/M_DN_Gouache_Limewash.M_DN_Gouache_Limewash",
+    "/Game/Town/Materials/M_DN_Gouache_Oak.M_DN_Gouache_Oak",
+    "/Game/Town/Materials/M_Ink.M_Ink"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "WallsHouses00": {
+   "lods": [
+    70364
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/WallsHouses00.WallsHouses00",
+   "count": 70364,
+   "materials": [
+    "/Game/Town/Materials/M_DN_Gouache_Cream.M_DN_Gouache_Cream",
+    "/Game/Town/Materials/M_DN_Gouache_Coping.M_DN_Gouache_Coping",
+    "/Game/Town/Materials/M_DN_Gouache_M_DJ_Wash.M_DN_Gouache_M_DJ_Wash",
+    "/Game/Town/Materials/M_DN_Gouache_M_DJ_Heartwood.M_DN_Gouache_M_DJ_Heartwood"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "WallsChurch00": {
+   "lods": [
+    148160
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/WallsChurch00.WallsChurch00",
+   "count": 148160,
+   "materials": [
+    "/Game/Town/Materials/M_Grass.M_Grass",
+    "/Game/Town/Materials/M_Dirt.M_Dirt",
+    "/Game/Town/Materials/M_DN_Gouache_Cream.M_DN_Gouache_Cream",
+    "/Game/Town/Materials/M_DN_Gouache_Coping.M_DN_Gouache_Coping",
+    "/Game/Town/Materials/M_DN_Gouache_Masonry.M_DN_Gouache_Masonry",
+    "/Game/Town/Materials/M_DN_Gouache_Limewash.M_DN_Gouache_Limewash",
+    "/Game/Town/Materials/M_DN_Gouache_Slate.M_DN_Gouache_Slate",
+    "/Game/Town/Materials/M_DN_Gouache_SlateLight.M_DN_Gouache_SlateLight",
+    "/Game/Town/Materials/M_DN_Gouache_Terracotta.M_DN_Gouache_Terracotta",
+    "/Game/Town/Materials/M_DN_Gouache_Brick.M_DN_Gouache_Brick",
+    "/Game/Town/Materials/M_DN_Gouache_Oak.M_DN_Gouache_Oak",
+    "/Game/Town/Materials/M_DN_Gouache_Eaves.M_DN_Gouache_Eaves",
+    "/Game/Town/Materials/M_Ink.M_Ink",
+    "/Game/Town/Materials/M_Honey.M_Honey",
+    "/Game/Town/Materials/M_DI_Window.M_DI_Window"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "WallsAbbey00": {
+   "lods": [
+    360000
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/WallsAbbey00.WallsAbbey00",
+   "count": 360000,
+   "materials": [
+    "/Game/Town/Materials/M_DN_Gouache_Ashlar.M_DN_Gouache_Ashlar",
+    "/Game/Town/Materials/Instances/MI_Dust_ChurchStone.MI_Dust_ChurchStone",
+    "/Game/Town/Materials/M_DN_Gouache_Masonry.M_DN_Gouache_Masonry",
+    "/Game/Town/Materials/Instances/MI_Dust_ChurchPaving.MI_Dust_ChurchPaving"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "WallsAbbey01": {
+   "lods": [
+    212140
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/WallsAbbey01.WallsAbbey01",
+   "count": 212140,
+   "materials": [
+    "/Game/Town/Materials/M_DN_Gouache_Ashlar.M_DN_Gouache_Ashlar",
+    "/Game/Town/Materials/Instances/MI_Dust_ChurchStone.MI_Dust_ChurchStone",
+    "/Game/Town/Materials/M_DN_Gouache_Masonry.M_DN_Gouache_Masonry",
+    "/Game/Town/Materials/Instances/MI_Dust_ChurchPaving.MI_Dust_ChurchPaving"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "WallsFarm00": {
+   "lods": [
+    50628
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DSWallsFarm00.DSWallsFarm00",
+   "count": 50628,
+   "materials": [
+    "/Game/Town/Materials/M_DQ_Gneiss.M_DQ_Gneiss",
+    "/Game/Town/Materials/M_DQ_Mill1.M_DQ_Mill1",
+    "/Game/Town/Materials/M_DQ_Mill2.M_DQ_Mill2",
+    "/Game/Town/Materials/M_DQ_Mill3.M_DQ_Mill3",
+    "/Game/Town/Materials/M_DN_Gouache_Slate.M_DN_Gouache_Slate",
+    "/Game/Town/Materials/M_DN_Gouache_Terracotta.M_DN_Gouache_Terracotta",
+    "/Game/Town/Materials/M_DQ_Mill7.M_DQ_Mill7",
+    "/Game/Town/Materials/M_DQ_Mill8.M_DQ_Mill8",
+    "/Game/Town/Materials/M_DQ_Mill9.M_DQ_Mill9",
+    "/Game/Town/Materials/M_Ink.M_Ink",
+    "/Game/Town/Materials/M_Honey.M_Honey",
+    "/Game/Town/Materials/M_Iron.M_Iron",
+    "/Game/Town/Materials/M_DI_Window.M_DI_Window"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "StoneCliffs00": {
+   "lods": [
+    186596
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/StoneCliffs00.StoneCliffs00",
+   "count": 186596,
+   "materials": [
+    "/Game/Town/Materials/M_DR_Ledge.M_DR_Ledge",
+    "/Game/Town/Materials/M_DR_Moss.M_DR_Moss"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "WaterSea00": {
+   "lods": [
+    2
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/WaterSea00.WaterSea00",
+   "count": 2,
+   "materials": [
+    "/Game/Town/Materials/M_DP_Sea.M_DP_Sea"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "WaterStreams00": {
+   "lods": [
+    55064
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/WaterStreams00.WaterStreams00",
+   "count": 55064,
+   "materials": [
+    "/Game/Town/Materials/M_DQ_Gneiss.M_DQ_Gneiss",
+    "/Game/Town/Materials/M_DP_Field.M_DP_Field",
+    "/Game/Town/Materials/Instances/MI_Dust_Coping.MI_Dust_Coping",
+    "/Game/Town/Materials/M_DR_Channel.M_DR_Channel",
+    "/Game/Town/Materials/M_DR_WashFoam.M_DR_WashFoam",
+    "/Game/Town/Materials/M_DR_WashSpray.M_DR_WashSpray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DecoCourts00": {
+   "lods": [
+    135772
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DecoCourts00.DecoCourts00",
+   "count": 135772,
+   "materials": [
+    "/Game/Town/Materials/M_Dirt.M_Dirt",
+    "/Game/Town/Materials/M_DN_Gouache_Cream.M_DN_Gouache_Cream",
+    "/Game/Town/Materials/M_DN_Gouache_Ashlar.M_DN_Gouache_Ashlar",
+    "/Game/Town/Materials/M_DN_Gouache_Stair.M_DN_Gouache_Stair",
+    "/Game/Town/Materials/M_DN_Gouache_Oak.M_DN_Gouache_Oak",
+    "/Game/Town/Materials/M_DN_Gouache_Eaves.M_DN_Gouache_Eaves",
+    "/Game/Town/Materials/M_Lantern.M_Lantern",
+    "/Game/Town/Materials/M_Honey.M_Honey",
+    "/Game/Town/Materials/M_Iron.M_Iron"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DecoRoof00": {
+   "lods": [
+    360000
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DecoRoof00.DecoRoof00",
+   "count": 360000,
+   "materials": [
+    "/Game/Town/Materials/M_DN_Gouache_Cream.M_DN_Gouache_Cream",
+    "/Game/Town/Materials/M_DN_Gouache_Coping.M_DN_Gouache_Coping",
+    "/Game/Town/Materials/M_DN_Gouache_Limewash.M_DN_Gouache_Limewash",
+    "/Game/Town/Materials/M_DN_Gouache_Slate.M_DN_Gouache_Slate",
+    "/Game/Town/Materials/M_DN_Gouache_SlateLight.M_DN_Gouache_SlateLight",
+    "/Game/Town/Materials/M_DN_Gouache_Terracotta.M_DN_Gouache_Terracotta",
+    "/Game/Town/Materials/M_DN_Gouache_Brick.M_DN_Gouache_Brick",
+    "/Game/Town/Materials/M_Ink.M_Ink"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DecoRoof01": {
+   "lods": [
+    197392
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DecoRoof01.DecoRoof01",
+   "count": 197392,
+   "materials": [
+    "/Game/Town/Materials/M_DN_Gouache_Cream.M_DN_Gouache_Cream",
+    "/Game/Town/Materials/M_DN_Gouache_Coping.M_DN_Gouache_Coping",
+    "/Game/Town/Materials/M_DN_Gouache_Limewash.M_DN_Gouache_Limewash",
+    "/Game/Town/Materials/M_DN_Gouache_Slate.M_DN_Gouache_Slate",
+    "/Game/Town/Materials/M_DN_Gouache_SlateLight.M_DN_Gouache_SlateLight",
+    "/Game/Town/Materials/M_DN_Gouache_Terracotta.M_DN_Gouache_Terracotta",
+    "/Game/Town/Materials/M_DN_Gouache_Brick.M_DN_Gouache_Brick",
+    "/Game/Town/Materials/M_Ink.M_Ink"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DecoHouses00": {
+   "lods": [
+    360000
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DecoHouses00.DecoHouses00",
+   "count": 360000,
+   "materials": [
+    "/Game/Town/Materials/M_DN_Gouache_Coping.M_DN_Gouache_Coping",
+    "/Game/Town/Materials/M_DN_Gouache_Terracotta.M_DN_Gouache_Terracotta",
+    "/Game/Town/Materials/M_DN_Gouache_Brick.M_DN_Gouache_Brick",
+    "/Game/Town/Materials/M_DN_Gouache_M_DJ_Heartwood.M_DN_Gouache_M_DJ_Heartwood",
+    "/Game/Town/Materials/M_DN_Gouache_Eaves.M_DN_Gouache_Eaves",
+    "/Game/Town/Materials/M_DN_Gouache_Shutters.M_DN_Gouache_Shutters",
+    "/Game/Town/Materials/M_Lantern.M_Lantern",
+    "/Game/Town/Materials/M_Ink.M_Ink",
+    "/Game/Town/Materials/M_Honey.M_Honey",
+    "/Game/Town/Materials/M_Iron.M_Iron",
+    "/Game/Town/Materials/M_DN_Gouache_M_DJ_Casement.M_DN_Gouache_M_DJ_Casement",
+    "/Game/Town/Materials/M_Garden01.M_Garden01",
+    "/Game/Town/Materials/M_Garden02.M_Garden02",
+    "/Game/Town/Materials/M_Garden03.M_Garden03",
+    "/Game/Town/Materials/M_Blossom01.M_Blossom01",
+    "/Game/Town/Materials/M_Blossom02.M_Blossom02",
+    "/Game/Town/Materials/M_Blossom03.M_Blossom03",
+    "/Game/Town/Materials/M_Blossom04.M_Blossom04"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DecoHouses01": {
+   "lods": [
+    360000
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DecoHouses01.DecoHouses01",
+   "count": 360000,
+   "materials": [
+    "/Game/Town/Materials/M_DN_Gouache_Coping.M_DN_Gouache_Coping",
+    "/Game/Town/Materials/M_DN_Gouache_Terracotta.M_DN_Gouache_Terracotta",
+    "/Game/Town/Materials/M_DN_Gouache_Brick.M_DN_Gouache_Brick",
+    "/Game/Town/Materials/M_DN_Gouache_M_DJ_Heartwood.M_DN_Gouache_M_DJ_Heartwood",
+    "/Game/Town/Materials/M_DN_Gouache_Eaves.M_DN_Gouache_Eaves",
+    "/Game/Town/Materials/M_DN_Gouache_Shutters.M_DN_Gouache_Shutters",
+    "/Game/Town/Materials/M_Lantern.M_Lantern",
+    "/Game/Town/Materials/M_Ink.M_Ink",
+    "/Game/Town/Materials/M_Honey.M_Honey",
+    "/Game/Town/Materials/M_Iron.M_Iron",
+    "/Game/Town/Materials/M_DN_Gouache_M_DJ_Casement.M_DN_Gouache_M_DJ_Casement",
+    "/Game/Town/Materials/M_Garden01.M_Garden01",
+    "/Game/Town/Materials/M_Garden02.M_Garden02",
+    "/Game/Town/Materials/M_Garden03.M_Garden03",
+    "/Game/Town/Materials/M_Blossom01.M_Blossom01",
+    "/Game/Town/Materials/M_Blossom02.M_Blossom02",
+    "/Game/Town/Materials/M_Blossom03.M_Blossom03",
+    "/Game/Town/Materials/M_Blossom04.M_Blossom04"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DecoHouses02": {
+   "lods": [
+    184243
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DecoHouses02.DecoHouses02",
+   "count": 184243,
+   "materials": [
+    "/Game/Town/Materials/M_DN_Gouache_Coping.M_DN_Gouache_Coping",
+    "/Game/Town/Materials/M_DN_Gouache_Terracotta.M_DN_Gouache_Terracotta",
+    "/Game/Town/Materials/M_DN_Gouache_Brick.M_DN_Gouache_Brick",
+    "/Game/Town/Materials/M_DN_Gouache_M_DJ_Heartwood.M_DN_Gouache_M_DJ_Heartwood",
+    "/Game/Town/Materials/M_DN_Gouache_Eaves.M_DN_Gouache_Eaves",
+    "/Game/Town/Materials/M_DN_Gouache_Shutters.M_DN_Gouache_Shutters",
+    "/Game/Town/Materials/M_Lantern.M_Lantern",
+    "/Game/Town/Materials/M_Ink.M_Ink",
+    "/Game/Town/Materials/M_Honey.M_Honey",
+    "/Game/Town/Materials/M_Iron.M_Iron",
+    "/Game/Town/Materials/M_DN_Gouache_M_DJ_Casement.M_DN_Gouache_M_DJ_Casement",
+    "/Game/Town/Materials/M_Garden01.M_Garden01",
+    "/Game/Town/Materials/M_Garden02.M_Garden02",
+    "/Game/Town/Materials/M_Garden03.M_Garden03",
+    "/Game/Town/Materials/M_Blossom01.M_Blossom01",
+    "/Game/Town/Materials/M_Blossom02.M_Blossom02",
+    "/Game/Town/Materials/M_Blossom03.M_Blossom03",
+    "/Game/Town/Materials/M_Blossom04.M_Blossom04"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "FoliageMeadow00": {
+   "lods": [
+    63859
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/FoliageMeadow00.FoliageMeadow00",
+   "count": 63859,
+   "materials": [
+    "/Game/Town/Materials/M_Leaves.M_Leaves"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "FoliageMeadow01": {
+   "lods": [
+    6699
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/FoliageMeadow01.FoliageMeadow01",
+   "count": 6699,
+   "materials": [
+    "/Game/Town/Materials/M_Leaves.M_Leaves"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "FoliageTree00": {
+   "lods": [
+    95042
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/FoliageTree00.FoliageTree00",
+   "count": 95042,
+   "materials": [
+    "/Game/Town/Materials/M_DQ_MillShade.M_DQ_MillShade"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "FoliageTree01": {
+   "lods": [
+    187217
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/FoliageTree01.FoliageTree01",
+   "count": 187217,
+   "materials": [
+    "/Game/Town/Materials/M_DN_SeaPine.M_DN_SeaPine"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "FoliageTree02": {
+   "lods": [
+    32715
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/FoliageTree02.FoliageTree02",
+   "count": 32715,
+   "materials": [
+    "/Game/Town/Materials/M_DN_SeaPine.M_DN_SeaPine"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "FoliageWild00": {
+   "lods": [
+    290482
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DSFoliageWild00.DSFoliageWild00",
+   "count": 290482,
+   "materials": [
+    "/Game/Town/Materials/M_DR_LowShrub.M_DR_LowShrub"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "FoliageWild01": {
+   "lods": [
+    308670
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/FoliageWild01.FoliageWild01",
+   "count": 308670,
+   "materials": [
+    "/Game/Town/Materials/M_DN_SeaPine.M_DN_SeaPine"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "FoliageWild02": {
+   "lods": [
+    21076
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/FoliageWild02.FoliageWild02",
+   "count": 21076,
+   "materials": [
+    "/Game/Town/Materials/M_DN_SeaPine.M_DN_SeaPine"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "FoliageGardens00": {
+   "lods": [
+    342704
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/FoliageGardens00.FoliageGardens00",
+   "count": 342704,
+   "materials": [
+    "/Game/Town/Materials/M_Leaves.M_Leaves"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "FoliageGardens01": {
+   "lods": [
+    313359
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/FoliageGardens01.FoliageGardens01",
+   "count": 313359,
+   "materials": [
+    "/Game/Town/Materials/M_Leaves.M_Leaves"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "FoliageGardens02": {
+   "lods": [
+    235124
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/FoliageGardens02.FoliageGardens02",
+   "count": 235124,
+   "materials": [
+    "/Game/Town/Materials/M_Leaves.M_Leaves"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DecoFront00": {
+   "lods": [
+    85516
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DecoFront00.DecoFront00",
+   "count": 85516,
+   "materials": [
+    "/Game/Town/Materials/M_DHTrim.M_DHTrim",
+    "/Game/Town/Materials/M_DHWood.M_DHWood",
+    "/Game/Town/Materials/M_DHStone.M_DHStone",
+    "/Game/Town/Materials/M_DHMetal.M_DHMetal"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "Market00": {
+   "lods": [
+    15452
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/Market00.Market00",
+   "count": 15452,
+   "materials": [
+    "/Game/Town/Materials/M_DHTrim.M_DHTrim",
+    "/Game/Town/Materials/M_DHWood.M_DHWood",
+    "/Game/Town/Materials/M_DHMetal.M_DHMetal"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DecoFruit00": {
+   "lods": [
+    48410
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DecoFruit00.DecoFruit00",
+   "count": 48410,
+   "materials": [
+    "/Game/Town/Materials/M_DHTrim.M_DHTrim",
+    "/Game/Town/Materials/M_DHWood.M_DHWood",
+    "/Game/Town/Materials/M_DHMetal.M_DHMetal"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DecoGrove00": {
+   "lods": [
+    156000
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DecoGrove00.DecoGrove00",
+   "count": 156000,
+   "materials": [
+    "/Game/Town/Materials/M_DHLeaf.M_DHLeaf"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DecoGrove01": {
+   "lods": [
+    80134
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DecoGrove01.DecoGrove01",
+   "count": 80134,
+   "materials": [
+    "/Game/Town/Materials/M_DHLeaf.M_DHLeaf"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "AddedStone00": {
+   "lods": [
+    130496
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/AddedStone00.AddedStone00",
+   "count": 130496,
+   "materials": [
+    "/Game/Town/Materials/M_DHStone.M_DHStone",
+    "/Game/Town/Materials/M_DHMetal.M_DHMetal",
+    "/Game/Town/Materials/M_DHGlow.M_DHGlow"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DecoRiser00": {
+   "lods": [
+    5788
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DecoRiser00.DecoRiser00",
+   "count": 5788,
+   "materials": [
+    "/Game/Town/Materials/M_DHStone.M_DHStone"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DIAbutment": {
+   "lods": [
+    12474
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DIAbutment.DIAbutment",
+   "count": 12474,
+   "materials": [
+    "/Game/Town/Materials/M_DQ_Gneiss.M_DQ_Gneiss",
+    "/Game/Town/Materials/M_DN_Gouache_Ashlar.M_DN_Gouache_Ashlar",
+    "/Game/Town/Materials/M_DN_Gouache_Masonry.M_DN_Gouache_Masonry",
+    "/Game/Town/Materials/M_DN_Gouache_Coping.M_DN_Gouache_Coping",
+    "/Game/Town/Materials/M_Grass.M_Grass"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DICascade": {
+   "lods": [
+    21726
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DICascade.DICascade",
+   "count": 21726,
+   "materials": [
+    "/Game/Town/Materials/M_DQ_Gneiss.M_DQ_Gneiss",
+    "/Game/Town/Materials/M_Grass.M_Grass",
+    "/Game/Town/Materials/M_DP_WashFoam.M_DP_WashFoam",
+    "/Game/Town/Materials/M_DP_WashSpray.M_DP_WashSpray",
+    "/Game/Town/Materials/M_DP_Channel.M_DP_Channel"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DICanopy": {
+   "lods": [
+    26832
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DICanopy.DICanopy",
+   "count": 26832,
+   "materials": [
+    "/Game/Town/Materials/M_DI_LeafDeep.M_DI_LeafDeep",
+    "/Game/Town/Materials/M_DI_LeafMid.M_DI_LeafMid",
+    "/Game/Town/Materials/M_DI_LeafLight.M_DI_LeafLight",
+    "/Game/Town/Materials/M_DI_LeafSun.M_DI_LeafSun",
+    "/Game/Town/Materials/M_DI_Branch.M_DI_Branch"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DJJoinery": {
+   "lods": [
+    23068
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DJJoinery.DJJoinery",
+   "count": 23068,
+   "materials": [
+    "/Game/Town/Materials/M_DN_Gouache_Ashlar.M_DN_Gouache_Ashlar",
+    "/Game/Town/Materials/M_DN_Gouache_Coping.M_DN_Gouache_Coping",
+    "/Game/Town/Materials/M_DJ_Iron.M_DJ_Iron",
+    "/Game/Town/Materials/M_DJ_Bronze.M_DJ_Bronze",
+    "/Game/Town/Materials/M_DJ_Brass.M_DJ_Brass",
+    "/Game/Town/Materials/M_DN_Gouache_M_DJ_Heartwood.M_DN_Gouache_M_DJ_Heartwood",
+    "/Game/Town/Materials/M_DN_Gouache_Eaves.M_DN_Gouache_Eaves",
+    "/Game/Town/Materials/M_DJ_Copper.M_DJ_Copper"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DJSetts": {
+   "lods": [
+    31152
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DJSetts.DJSetts",
+   "count": 31152,
+   "materials": [
+    "/Game/Town/Materials/M_DN_Gouache_M_DJ_OldStone.M_DN_Gouache_M_DJ_OldStone"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DJLinden0": {
+   "lods": [
+    14018,
+    2486
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DJLinden.DJLinden",
+   "count": 14018,
+   "materials": [
+    "/Game/Town/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+    "/Game/Town/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    1696.0,
+    -1588.0,
+    9656.0,
+    0.0,
+    46.0,
+    0.0,
+    0.79978,
+    0.79978,
+    0.8258
+   ]
+  },
+  "DJCypress1": {
+   "lods": [
+    2632,
+    382
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DJCypress.DJCypress",
+   "count": 2632,
+   "materials": [
+    "/Game/Town/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+    "/Game/Town/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    4670.0,
+    875.0,
+    9709.0,
+    0.0,
+    -177.0,
+    0.0,
+    0.92548,
+    0.92548,
+    1.13947
+   ]
+  },
+  "DJCypress2": {
+   "lods": [
+    2632,
+    382
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DJCypress.DJCypress",
+   "count": 2632,
+   "materials": [
+    "/Game/Town/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+    "/Game/Town/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    5068.0,
+    321.0,
+    9696.5,
+    0.0,
+    -40.0,
+    0.0,
+    0.62837,
+    0.62837,
+    0.79713
+   ]
+  },
+  "DJCypress3": {
+   "lods": [
+    2632,
+    382
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DJCypress.DJCypress",
+   "count": 2632,
+   "materials": [
+    "/Game/Town/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+    "/Game/Town/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    4348.0,
+    -607.0,
+    9679.0,
+    0.0,
+    97.0,
+    0.0,
+    0.60878,
+    0.60878,
+    0.72728
+   ]
+  },
+  "DJCypress4": {
+   "lods": [
+    2632,
+    382
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DJCypress.DJCypress",
+   "count": 2632,
+   "materials": [
+    "/Game/Town/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+    "/Game/Town/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    3531.0,
+    -1712.0,
+    9708.0,
+    0.0,
+    -126.0,
+    0.0,
+    0.84851,
+    0.84851,
+    1.06441
+   ]
+  },
+  "DJCypress5": {
+   "lods": [
+    2632,
+    382
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DJCypress.DJCypress",
+   "count": 2632,
+   "materials": [
+    "/Game/Town/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+    "/Game/Town/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    968.0,
+    -723.0,
+    9696.0,
+    0.0,
+    11.0,
+    0.0,
+    0.7431,
+    0.7431,
+    0.88324
+   ]
+  },
+  "DJCypress6": {
+   "lods": [
+    2632,
+    382
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DJCypress.DJCypress",
+   "count": 2632,
+   "materials": [
+    "/Game/Town/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+    "/Game/Town/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    1230.0,
+    637.0,
+    9682.0,
+    0.0,
+    148.0,
+    0.0,
+    0.57427,
+    0.57427,
+    0.69924
+   ]
+  },
+  "DJLinden7": {
+   "lods": [
+    10670,
+    3292
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOLinden.DOLinden",
+   "count": 10670,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    6100.0,
+    -10800.0,
+    7457.0,
+    0.0,
+    -75.0,
+    0.0,
+    0.96133,
+    0.96133,
+    1.00399
+   ]
+  },
+  "DJCypress8": {
+   "lods": [
+    2632,
+    382
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DJCypress.DJCypress",
+   "count": 2632,
+   "materials": [
+    "/Game/Town/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+    "/Game/Town/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    2984.653,
+    -8792.371,
+    7501.3,
+    0.0,
+    62.0,
+    0.0,
+    0.80855,
+    0.80855,
+    0.98591
+   ]
+  },
+  "DJCypress9": {
+   "lods": [
+    2632,
+    382
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DJCypress.DJCypress",
+   "count": 2632,
+   "materials": [
+    "/Game/Town/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+    "/Game/Town/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    3065.0,
+    -10515.0,
+    7493.0,
+    0.0,
+    -161.0,
+    0.0,
+    0.70705,
+    0.70705,
+    0.86437
+   ]
+  },
+  "DJCypress10": {
+   "lods": [
+    2632,
+    382
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DJCypress.DJCypress",
+   "count": 2632,
+   "materials": [
+    "/Game/Town/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+    "/Game/Town/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    4443.0,
+    -6405.0,
+    7478.9,
+    0.0,
+    -24.0,
+    0.0,
+    0.54836,
+    0.54836,
+    0.70066
+   ]
+  },
+  "DJCypress11": {
+   "lods": [
+    2632,
+    382
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DJCypress.DJCypress",
+   "count": 2632,
+   "materials": [
+    "/Game/Town/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+    "/Game/Town/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    4751.957,
+    -8841.888,
+    7476.9,
+    0.0,
+    113.0,
+    0.0,
+    0.68466,
+    0.68466,
+    0.8244
+   ]
+  },
+  "DJCypress12": {
+   "lods": [
+    2632,
+    382
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DJCypress.DJCypress",
+   "count": 2632,
+   "materials": [
+    "/Game/Town/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+    "/Game/Town/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    5218.0,
+    -11239.0,
+    7491.4,
+    0.0,
+    -110.0,
+    0.0,
+    0.60198,
+    0.60198,
+    0.70816
+   ]
+  },
+  "DJCypress13": {
+   "lods": [
+    2632,
+    382
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DJCypress.DJCypress",
+   "count": 2632,
+   "materials": [
+    "/Game/Town/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+    "/Game/Town/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    7180.0,
+    -11350.0,
+    7476.9,
+    0.0,
+    27.0,
+    0.0,
+    0.67673,
+    0.67673,
+    0.79929
+   ]
+  },
+  "DJCypress14": {
+   "lods": [
+    2632,
+    382
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DJCypress.DJCypress",
+   "count": 2632,
+   "materials": [
+    "/Game/Town/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+    "/Game/Town/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    7637.622,
+    -12738.406,
+    7477.9,
+    0.0,
+    164.0,
+    0.0,
+    0.66863,
+    0.66863,
+    0.84472
+   ]
+  },
+  "DJBox0": {
+   "lods": [
+    748,
+    306
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DJBox.DJBox",
+   "count": 748,
+   "materials": [
+    "/Game/Town/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+    "/Game/Town/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    6219.7748,
+    -10832.09356,
+    7462.5,
+    0.0,
+    0.0,
+    0.0,
+    0.66685,
+    0.66685,
+    0.69883
+   ]
+  },
+  "DJBox1": {
+   "lods": [
+    748,
+    306
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DJBox.DJBox",
+   "count": 748,
+   "materials": [
+    "/Game/Town/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+    "/Game/Town/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    6089.19269,
+    -10923.52814,
+    7462.5,
+    0.0,
+    122.0,
+    0.0,
+    0.76617,
+    0.76617,
+    0.767
+   ]
+  },
+  "DJBox2": {
+   "lods": [
+    748,
+    306
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DJBox.DJBox",
+   "count": 748,
+   "materials": [
+    "/Game/Town/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+    "/Game/Town/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    5976.07554,
+    -10804.32754,
+    7462.5,
+    0.0,
+    -116.0,
+    0.0,
+    0.603,
+    0.603,
+    0.63065
+   ]
+  },
+  "DJBox3": {
+   "lods": [
+    748,
+    306
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DJBox.DJBox",
+   "count": 748,
+   "materials": [
+    "/Game/Town/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+    "/Game/Town/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    6036.13528,
+    -10693.71125,
+    7462.5,
+    0.0,
+    6.0,
+    0.0,
+    0.65266,
+    0.65266,
+    0.63065
+   ]
+  },
+  "DJBox4": {
+   "lods": [
+    748,
+    306
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DJBox.DJBox",
+   "count": 748,
+   "materials": [
+    "/Game/Town/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+    "/Game/Town/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    6110.80731,
+    -10676.47186,
+    7462.5,
+    0.0,
+    128.0,
+    0.0,
+    0.55335,
+    0.55335,
+    0.57951
+   ]
+  },
+  "DJBox5": {
+   "lods": [
+    748,
+    306
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DJBox.DJBox",
+   "count": 748,
+   "materials": [
+    "/Game/Town/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+    "/Game/Town/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    6211.45046,
+    -10745.64198,
+    7462.5,
+    0.0,
+    -110.0,
+    0.0,
+    0.51078,
+    0.51078,
+    0.54543
+   ]
+  },
+  "DJSeat": {
+   "lods": [
+    2720
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DJSeat.DJSeat",
+   "count": 2720,
+   "materials": [
+    "/Game/Town/Materials/M_DN_Gouache_Ashlar.M_DN_Gouache_Ashlar",
+    "/Game/Town/Materials/M_DN_Gouache_Coping.M_DN_Gouache_Coping"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DKHeadland": {
+   "lods": [
+    70314,
+    13567
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DLCleft.DLCleft",
+   "count": 70314,
+   "materials": [
+    "/Game/Town/Materials/M_DQ_Chapel.M_DQ_Chapel",
+    "/Game/Town/Materials/M_DQ_Cleft.M_DQ_Cleft"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DKPlants": {
+   "lods": [
+    44488
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DLHeath.DLHeath",
+   "count": 44488,
+   "materials": [
+    "/Game/Town/Materials/M_DK_Blade.M_DK_Blade",
+    "/Game/Town/Materials/M_DK_BladeDark.M_DK_BladeDark",
+    "/Game/Town/Materials/M_DK_BladeTip.M_DK_BladeTip",
+    "/Game/Town/Materials/M_DJ_FineSpray.M_DJ_FineSpray",
+    "/Game/Town/Materials/M_DK_Gold.M_DK_Gold",
+    "/Game/Town/Materials/M_DK_Petal.M_DK_Petal",
+    "/Game/Town/Materials/M_DJ_LindenBark.M_DJ_LindenBark"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "Clear | Maritime sky": {
+   "lods": [
+    15520
+   ],
+   "shadow": false,
+   "path": "/Game/Town/Meshes/DLSkyDome.DLSkyDome",
+   "count": 15520,
+   "materials": [
+    "/Game/Town/Materials/Instances/MI_Summer.MI_Summer"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    4200.0,
+    -7800.0,
+    7600.0,
+    0.0,
+    0.0,
+    0.0,
+    80.0,
+    80.0,
+    80.0
+   ]
+  },
+  "DN | Hill orchard": {
+   "lods": [
+    8380,
+    2252
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOGale.DOGale",
+   "count": 8380,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DOOak_S00": {
+   "lods": [
+    4190,
+    1126
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOOak.DOOak",
+   "count": 4190,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    15092.90466,
+    -7300.00076,
+    2341.10545,
+    0.0,
+    91.0,
+    0.0,
+    0.99391,
+    0.99391,
+    1.06761
+   ]
+  },
+  "DOOak_S01": {
+   "lods": [
+    4190,
+    1126
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOOak.DOOak",
+   "count": 4190,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    15380.32532,
+    -6200.0,
+    2321.27837,
+    0.0,
+    -131.492,
+    0.0,
+    1.2812,
+    1.2812,
+    1.18481
+   ]
+  },
+  "DOOak_S02": {
+   "lods": [
+    4190,
+    1126
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOOak.DOOak",
+   "count": 4190,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    19384.77936,
+    -9599.99924,
+    2096.71667,
+    0.0,
+    6.016,
+    0.0,
+    0.72004,
+    0.72004,
+    0.70564
+   ]
+  },
+  "DOFir_S03": {
+   "lods": [
+    3798,
+    1056
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOFir.DOFir",
+   "count": 3798,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    15544.49615,
+    -6400.0,
+    2284.93307,
+    0.0,
+    143.524,
+    0.0,
+    0.5503,
+    0.5503,
+    0.79548
+   ]
+  },
+  "DOOak_S04": {
+   "lods": [
+    4190,
+    1126
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOOak.DOOak",
+   "count": 4190,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    15408.50983,
+    -7200.0,
+    2268.39007,
+    0.0,
+    -78.96799,
+    0.0,
+    1.11568,
+    1.11568,
+    1.16834
+   ]
+  },
+  "DOOak_S05": {
+   "lods": [
+    4190,
+    1126
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOOak.DOOak",
+   "count": 4190,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    12800.0,
+    -9800.0,
+    2755.69914,
+    0.0,
+    58.54,
+    0.0,
+    0.62897,
+    0.62897,
+    0.6677
+   ]
+  },
+  "DOFir_S06": {
+   "lods": [
+    3798,
+    1056
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOFir.DOFir",
+   "count": 3798,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    13388.55286,
+    -900.0,
+    2714.3936,
+    0.0,
+    -163.952,
+    0.0,
+    0.6066,
+    0.6066,
+    0.90362
+   ]
+  },
+  "DOFir_S07": {
+   "lods": [
+    3798,
+    1056
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOFir.DOFir",
+   "count": 3798,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    18885.112,
+    -10299.99924,
+    2212.44048,
+    0.0,
+    -26.444,
+    0.0,
+    0.75012,
+    0.75012,
+    1.15893
+   ]
+  },
+  "DOFir_S08": {
+   "lods": [
+    3798,
+    1056
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOFir.DOFir",
+   "count": 3798,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    15855.86395,
+    -9900.0,
+    2580.24996,
+    0.0,
+    111.064,
+    0.0,
+    0.35386,
+    0.35386,
+    0.50582
+   ]
+  },
+  "DOOak_S09": {
+   "lods": [
+    4190,
+    1126
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOOak.DOOak",
+   "count": 4190,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    15287.78839,
+    -9700.0,
+    2528.36722,
+    0.0,
+    -111.42799,
+    0.0,
+    1.1086,
+    1.1086,
+    1.10285
+   ]
+  },
+  "DOFir_S10": {
+   "lods": [
+    3798,
+    1056
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOFir.DOFir",
+   "count": 3798,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    12399.99924,
+    -9300.0,
+    2812.89519,
+    0.0,
+    -18.92001,
+    0.0,
+    0.51556,
+    0.51556,
+    1.12634
+   ]
+  },
+  "DOFir_S11": {
+   "lods": [
+    3798,
+    1056
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOFir.DOFir",
+   "count": 3798,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    13200.0,
+    -10200.0,
+    2620.36055,
+    0.0,
+    163.588,
+    0.0,
+    0.79031,
+    0.79031,
+    1.1363
+   ]
+  },
+  "DOFir_S12": {
+   "lods": [
+    3798,
+    1056
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOFir.DOFir",
+   "count": 3798,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    13923.21014,
+    -1200.0,
+    2665.01234,
+    0.0,
+    -58.90399,
+    0.0,
+    0.55931,
+    0.55931,
+    0.79544
+   ]
+  },
+  "DOOak_S13": {
+   "lods": [
+    4190,
+    1126
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOOak.DOOak",
+   "count": 4190,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    13609.78088,
+    -10300.00076,
+    2478.8328,
+    0.0,
+    78.604,
+    0.0,
+    0.75352,
+    0.75352,
+    0.74275
+   ]
+  },
+  "DOOak_S14": {
+   "lods": [
+    4190,
+    1126
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOOak.DOOak",
+   "count": 4190,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    13567.64069,
+    -1699.99981,
+    2683.90768,
+    0.0,
+    -143.888,
+    0.0,
+    0.47077,
+    0.47077,
+    0.41094
+   ]
+  },
+  "DOFir_S15": {
+   "lods": [
+    3798,
+    1056
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOFir.DOFir",
+   "count": 3798,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    16334.98535,
+    -7700.0,
+    2389.55172,
+    0.0,
+    -6.38,
+    0.0,
+    0.62785,
+    0.62785,
+    0.92002
+   ]
+  },
+  "DOFir_S16": {
+   "lods": [
+    3798,
+    1056
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOFir.DOFir",
+   "count": 3798,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    15524.50104,
+    -7099.99924,
+    2254.38498,
+    0.0,
+    131.12801,
+    0.0,
+    0.60264,
+    0.60264,
+    0.86044
+   ]
+  },
+  "DOFir_S17": {
+   "lods": [
+    3798,
+    1056
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOFir.DOFir",
+   "count": 3798,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    19207.14874,
+    -10900.00076,
+    1670.46069,
+    0.0,
+    -91.36401,
+    0.0,
+    0.77061,
+    0.77061,
+    1.14043
+   ]
+  },
+  "DOOak_S18": {
+   "lods": [
+    4190,
+    1126
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOOak.DOOak",
+   "count": 4190,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    13442.72156,
+    -7200.0,
+    2351.49992,
+    0.0,
+    46.144,
+    0.0,
+    1.14906,
+    1.14906,
+    1.09424
+   ]
+  },
+  "DOOak_S19": {
+   "lods": [
+    4190,
+    1126
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOOak.DOOak",
+   "count": 4190,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    18370.17365,
+    -9700.00076,
+    2204.56427,
+    0.0,
+    -176.34801,
+    0.0,
+    0.84468,
+    0.84468,
+    0.80221
+   ]
+  },
+  "DOFir_S20": {
+   "lods": [
+    3798,
+    1056
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOFir.DOFir",
+   "count": 3798,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    17014.11438,
+    -8700.00076,
+    2465.57578,
+    0.0,
+    -38.84,
+    0.0,
+    0.50817,
+    0.50817,
+    0.7392
+   ]
+  },
+  "DOFir_S21": {
+   "lods": [
+    3798,
+    1056
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOFir.DOFir",
+   "count": 3798,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    12660.05249,
+    1299.9999,
+    2510.10703,
+    0.0,
+    98.668,
+    0.0,
+    0.55271,
+    0.55271,
+    0.79291
+   ]
+  },
+  "DOOak_S22": {
+   "lods": [
+    4190,
+    1126
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOOak.DOOak",
+   "count": 4190,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    18926.96381,
+    -10000.0,
+    2192.56323,
+    0.0,
+    -123.82401,
+    0.0,
+    0.69077,
+    0.69077,
+    0.6634
+   ]
+  },
+  "DOFir_S23": {
+   "lods": [
+    3798,
+    1056
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOFir.DOFir",
+   "count": 3798,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    15619.47479,
+    -4800.0,
+    2201.10587,
+    0.0,
+    13.684,
+    0.0,
+    0.5147,
+    0.5147,
+    0.77551
+   ]
+  },
+  "DOOak_S24": {
+   "lods": [
+    4190,
+    1126
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOOak.DOOak",
+   "count": 4190,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    19099.43848,
+    -9500.0,
+    1948.17484,
+    0.0,
+    151.192,
+    0.0,
+    0.61085,
+    0.61085,
+    0.61827
+   ]
+  },
+  "DOOak_S25": {
+   "lods": [
+    4190,
+    1126
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOOak.DOOak",
+   "count": 4190,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    17955.65186,
+    -9800.0,
+    2329.30773,
+    0.0,
+    -71.29999,
+    0.0,
+    1.0238,
+    1.0238,
+    1.05523
+   ]
+  },
+  "DOFir_S26": {
+   "lods": [
+    3798,
+    1056
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOFir.DOFir",
+   "count": 3798,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    18807.15179,
+    -10900.0,
+    1935.19324,
+    0.0,
+    66.208,
+    0.0,
+    0.54097,
+    0.54097,
+    0.9464
+   ]
+  },
+  "DOOak_S27": {
+   "lods": [
+    4190,
+    1126
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOOak.DOOak",
+   "count": 4190,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    13733.48541,
+    -1300.0,
+    2759.61646,
+    0.0,
+    -156.284,
+    0.0,
+    1.05302,
+    1.05302,
+    1.04603
+   ]
+  },
+  "DOOak_S28": {
+   "lods": [
+    4190,
+    1126
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOOak.DOOak",
+   "count": 4190,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    11148.10867,
+    -4400.00038,
+    2786.93102,
+    0.0,
+    71.224,
+    0.0,
+    0.63347,
+    0.63347,
+    0.92267
+   ]
+  },
+  "DOFir_S29": {
+   "lods": [
+    3798,
+    1056
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOFir.DOFir",
+   "count": 3798,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    15025.97351,
+    -9999.99847,
+    2555.91391,
+    0.0,
+    118.732,
+    0.0,
+    0.66521,
+    0.66521,
+    0.95934
+   ]
+  },
+  "DOFir_S30": {
+   "lods": [
+    3798,
+    1056
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOFir.DOFir",
+   "count": 3798,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    13538.33313,
+    -4300.00038,
+    2438.50001,
+    0.0,
+    -103.76001,
+    0.0,
+    0.41439,
+    0.41439,
+    0.59718
+   ]
+  },
+  "DOFir_S31": {
+   "lods": [
+    3798,
+    1056
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOFir.DOFir",
+   "count": 3798,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    18870.17059,
+    -9700.00076,
+    1969.80856,
+    0.0,
+    33.748,
+    0.0,
+    0.35693,
+    0.35693,
+    0.53794
+   ]
+  },
+  "DOOak_S32": {
+   "lods": [
+    4190,
+    1126
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOOak.DOOak",
+   "count": 4190,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    12934.76868,
+    -3799.99962,
+    2467.61111,
+    0.0,
+    171.256,
+    0.0,
+    1.03268,
+    1.03268,
+    1.05389
+   ]
+  },
+  "DOFir_S33": {
+   "lods": [
+    3798,
+    1056
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOFir.DOFir",
+   "count": 3798,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    16827.34528,
+    -8600.0,
+    2444.47745,
+    0.0,
+    -51.23599,
+    0.0,
+    0.64826,
+    0.64826,
+    0.92827
+   ]
+  },
+  "DOFir_S34": {
+   "lods": [
+    3798,
+    1056
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOFir.DOFir",
+   "count": 3798,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    -9799.9,
+    -21901.5,
+    8104.04471,
+    0.0,
+    86.272,
+    0.0,
+    0.45775,
+    0.45775,
+    0.66658
+   ]
+  },
+  "DOFir_S35": {
+   "lods": [
+    3798,
+    1056
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOFir.DOFir",
+   "count": 3798,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    -9399.9,
+    -22301.0,
+    8083.72763,
+    0.0,
+    -136.22,
+    0.0,
+    0.32889,
+    0.32889,
+    0.49117
+   ]
+  },
+  "DOMeadow01": {
+   "lods": [
+    277762,
+    33644
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOMeadow01.DOMeadow01",
+   "count": 277762,
+   "materials": [
+    "/Game/Town/Materials/M_DN_DNGrass.M_DN_DNGrass",
+    "/Game/Town/Materials/M_DO_DNPetal.M_DO_DNPetal",
+    "/Game/Town/Materials/M_DN_DNStem.M_DN_DNStem",
+    "/Game/Town/Materials/M_DO_DNRock.M_DO_DNRock"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DOMeadow02": {
+   "lods": [
+    171020,
+    20108
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOMeadow02.DOMeadow02",
+   "count": 171020,
+   "materials": [
+    "/Game/Town/Materials/M_DN_DNGrass.M_DN_DNGrass",
+    "/Game/Town/Materials/M_DO_DNPetal.M_DO_DNPetal",
+    "/Game/Town/Materials/M_DN_DNStem.M_DN_DNStem"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DOMeadow03": {
+   "lods": [
+    138786,
+    29438
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOMeadow03.DOMeadow03",
+   "count": 138786,
+   "materials": [
+    "/Game/Town/Materials/M_DN_DNGrass.M_DN_DNGrass",
+    "/Game/Town/Materials/M_DO_DNPetal.M_DO_DNPetal",
+    "/Game/Town/Materials/M_DN_DNStem.M_DN_DNStem",
+    "/Game/Town/Materials/M_DO_DNRock.M_DO_DNRock"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DOMeadow04": {
+   "lods": [
+    60076,
+    15092
+   ],
+   "shadow": false,
+   "path": "/Game/Town/Meshes/DOMeadow04.DOMeadow04",
+   "count": 60076,
+   "materials": [
+    "/Game/Town/Materials/M_DN_DNGrass.M_DN_DNGrass",
+    "/Game/Town/Materials/M_DO_DNPetal.M_DO_DNPetal",
+    "/Game/Town/Materials/M_DN_DNStem.M_DN_DNStem"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DOMeadow05": {
+   "lods": [
+    27706,
+    10240
+   ],
+   "shadow": false,
+   "path": "/Game/Town/Meshes/DOMeadow05.DOMeadow05",
+   "count": 27706,
+   "materials": [
+    "/Game/Town/Materials/M_DN_DNGrass.M_DN_DNGrass",
+    "/Game/Town/Materials/M_DO_DNPetal.M_DO_DNPetal",
+    "/Game/Town/Materials/M_DN_DNStem.M_DN_DNStem"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "Trail00": {
+   "lods": [
+    105092,
+    22422
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/Trail00.Trail00",
+   "count": 105092,
+   "materials": [
+    "/Game/Town/Materials/M_Leaves.M_Leaves"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "Trail01": {
+   "lods": [
+    92960,
+    18537
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/Trail01.Trail01",
+   "count": 92960,
+   "materials": [
+    "/Game/Town/Materials/M_Leaves.M_Leaves"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "Trail02": {
+   "lods": [
+    61083,
+    14671
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/Trail02.Trail02",
+   "count": 61083,
+   "materials": [
+    "/Game/Town/Materials/M_Leaves.M_Leaves"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "Trail03": {
+   "lods": [
+    83655,
+    17960
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/Trail03.Trail03",
+   "count": 83655,
+   "materials": [
+    "/Game/Town/Materials/M_Leaves.M_Leaves"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "Trail04": {
+   "lods": [
+    102476,
+    21662
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/Trail04.Trail04",
+   "count": 102476,
+   "materials": [
+    "/Game/Town/Materials/M_Leaves.M_Leaves"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "Trail05": {
+   "lods": [
+    130582,
+    29074
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/Trail05.Trail05",
+   "count": 130582,
+   "materials": [
+    "/Game/Town/Materials/M_Leaves.M_Leaves"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "Trail06": {
+   "lods": [
+    137299,
+    29840
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/Trail06.Trail06",
+   "count": 137299,
+   "materials": [
+    "/Game/Town/Materials/M_Leaves.M_Leaves"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "Trail07": {
+   "lods": [
+    75077,
+    14537
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/Trail07.Trail07",
+   "count": 75077,
+   "materials": [
+    "/Game/Town/Materials/M_Leaves.M_Leaves"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "Trail08": {
+   "lods": [
+    85115,
+    14564
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/Trail08.Trail08",
+   "count": 85115,
+   "materials": [
+    "/Game/Town/Materials/M_Leaves.M_Leaves"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "Trail09": {
+   "lods": [
+    9798,
+    1728
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/Trail09.Trail09",
+   "count": 9798,
+   "materials": [
+    "/Game/Town/Materials/M_Leaves.M_Leaves"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "Trail10": {
+   "lods": [
+    9693,
+    7677
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/Trail10.Trail10",
+   "count": 9693,
+   "materials": [
+    "/Game/Town/Materials/M_Leaves.M_Leaves"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "Trail11": {
+   "lods": [
+    163475,
+    19638
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/Trail11.Trail11",
+   "count": 163475,
+   "materials": [
+    "/Game/Town/Materials/M_Leaves.M_Leaves"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "Trail12": {
+   "lods": [
+    136157,
+    20919
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/Trail12.Trail12",
+   "count": 136157,
+   "materials": [
+    "/Game/Town/Materials/M_Leaves.M_Leaves"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "Trail13": {
+   "lods": [
+    84025,
+    19741
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/Trail13.Trail13",
+   "count": 84025,
+   "materials": [
+    "/Game/Town/Materials/M_Leaves.M_Leaves"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "Trail14": {
+   "lods": [
+    168688,
+    38042
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/Trail14.Trail14",
+   "count": 168688,
+   "materials": [
+    "/Game/Town/Materials/M_Leaves.M_Leaves"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "Trail15": {
+   "lods": [
+    107874,
+    25780
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/Trail15.Trail15",
+   "count": 107874,
+   "materials": [
+    "/Game/Town/Materials/M_Leaves.M_Leaves"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "Trail16": {
+   "lods": [
+    110709,
+    37424
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/Trail16.Trail16",
+   "count": 110709,
+   "materials": [
+    "/Game/Town/Materials/M_Leaves.M_Leaves"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DO | Strata": {
+   "lods": [
+    46177,
+    23852
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOSecure.DOSecure",
+   "count": 46177,
+   "materials": [
+    "/Game/Town/Materials/M_DQ_Gneiss.M_DQ_Gneiss",
+    "/Game/Town/Materials/M_Grass.M_Grass"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DO | Wet shore": {
+   "lods": [
+    72256
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/FallsBase.FallsBase",
+   "count": 72256,
+   "materials": [
+    "/Game/Town/Materials/Instances/MI_TarnRockDark.MI_TarnRockDark",
+    "/Game/Town/Materials/M_DQ_Tarn.M_DQ_Tarn",
+    "/Game/Town/Materials/Instances/MI_TarnRockWarm.MI_TarnRockWarm",
+    "/Game/Town/Materials/Instances/MI_TarnRockLight.MI_TarnRockLight",
+    "/Game/Town/Materials/M_DO_Lichen.M_DO_Lichen",
+    "/Game/Town/Materials/M_DO_Blade.M_DO_Blade",
+    "/Game/Town/Materials/M_DO_HeathDark.M_DO_HeathDark",
+    "/Game/Town/Materials/M_DO_Heath.M_DO_Heath",
+    "/Game/Town/Materials/M_DO_HeathGold.M_DO_HeathGold",
+    "/Game/Town/Materials/M_DO_HeathEdge.M_DO_HeathEdge",
+    "/Game/Town/Materials/M_DO_Bough.M_DO_Bough"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DO | Rill": {
+   "lods": [
+    14324
+   ],
+   "shadow": false,
+   "path": "/Game/Town/Meshes/DOFallsWater.DOFallsWater",
+   "count": 14324,
+   "materials": [
+    "/Game/Town/Materials/M_DP_LaceVeil.M_DP_LaceVeil",
+    "/Game/Town/Materials/M_DP_LacePlume.M_DP_LacePlume",
+    "/Game/Town/Materials/M_DP_LaceCrest.M_DP_LaceCrest"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DO | Islet": {
+   "lods": [
+    67552
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOIslet.DOIslet",
+   "count": 67552,
+   "materials": [
+    "/Game/Town/Materials/Instances/MI_TarnRockDark.MI_TarnRockDark",
+    "/Game/Town/Materials/M_DQ_Tarn.M_DQ_Tarn",
+    "/Game/Town/Materials/Instances/MI_TarnRockWarm.MI_TarnRockWarm",
+    "/Game/Town/Materials/Instances/MI_TarnRockLight.MI_TarnRockLight",
+    "/Game/Town/Materials/M_DO_Lichen.M_DO_Lichen",
+    "/Game/Town/Materials/M_DO_Blade.M_DO_Blade",
+    "/Game/Town/Materials/M_DO_HeathDark.M_DO_HeathDark",
+    "/Game/Town/Materials/M_DO_Heath.M_DO_Heath",
+    "/Game/Town/Materials/M_DO_HeathGold.M_DO_HeathGold",
+    "/Game/Town/Materials/M_DO_HeathEdge.M_DO_HeathEdge",
+    "/Game/Town/Materials/M_DO_Bough.M_DO_Bough"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DO | Fringe": {
+   "lods": [
+    18752
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOFringe.DOFringe",
+   "count": 18752,
+   "materials": [
+    "/Game/Town/Materials/Instances/MI_TarnRockDark.MI_TarnRockDark",
+    "/Game/Town/Materials/M_DQ_Tarn.M_DQ_Tarn",
+    "/Game/Town/Materials/Instances/MI_TarnRockWarm.MI_TarnRockWarm",
+    "/Game/Town/Materials/Instances/MI_TarnRockLight.MI_TarnRockLight",
+    "/Game/Town/Materials/M_DO_Lichen.M_DO_Lichen",
+    "/Game/Town/Materials/M_DO_Blade.M_DO_Blade",
+    "/Game/Town/Materials/M_DO_HeathDark.M_DO_HeathDark",
+    "/Game/Town/Materials/M_DO_Heath.M_DO_Heath",
+    "/Game/Town/Materials/M_DO_HeathGold.M_DO_HeathGold",
+    "/Game/Town/Materials/M_DO_HeathEdge.M_DO_HeathEdge",
+    "/Game/Town/Materials/M_DO_Bough.M_DO_Bough"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DO | Pink drifts": {
+   "lods": [
+    62826,
+    15038
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOThrift.DOThrift",
+   "count": 62826,
+   "materials": [
+    "/Game/Town/Materials/M_DN_DNGrass.M_DN_DNGrass",
+    "/Game/Town/Materials/M_DO_DNPetal.M_DO_DNPetal",
+    "/Game/Town/Materials/M_DN_DNStem.M_DN_DNStem"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DOFir_WestA": {
+   "lods": [
+    3798,
+    1056
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOFir.DOFir",
+   "count": 3798,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    -11399.9,
+    -20401.0,
+    8029.2,
+    0.0,
+    41.0,
+    0.0,
+    0.43,
+    0.43,
+    0.522
+   ]
+  },
+  "DOFir_WestB": {
+   "lods": [
+    3798,
+    1056
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DOFir.DOFir",
+   "count": 3798,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    -11699.9,
+    -20501.4,
+    7990.3,
+    0.0,
+    174.0,
+    0.0,
+    0.52,
+    0.52,
+    0.73
+   ]
+  },
+  "DPWood00": {
+   "lods": [
+    110656,
+    30338
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DSDPWood00.DSDPWood00",
+   "count": 110656,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DPWood01": {
+   "lods": [
+    304058,
+    82630
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DPWood01.DPWood01",
+   "count": 304058,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DPWood02": {
+   "lods": [
+    152164,
+    41528
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DPWood02.DPWood02",
+   "count": 152164,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DPWood03": {
+   "lods": [
+    114332,
+    31750
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DPWood03.DPWood03",
+   "count": 114332,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DPWood04": {
+   "lods": [
+    160814,
+    44206
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DPWood04.DPWood04",
+   "count": 160814,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DPWood05": {
+   "lods": [
+    148636,
+    40898
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DPWood05.DPWood05",
+   "count": 148636,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DPWood06": {
+   "lods": [
+    225624,
+    61446
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DPWood06.DPWood06",
+   "count": 225624,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DPWood07": {
+   "lods": [
+    199186,
+    54836
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DPWood07.DPWood07",
+   "count": 199186,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DPWood08": {
+   "lods": [
+    197226,
+    54486
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DPWood08.DPWood08",
+   "count": 197226,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DPWood09": {
+   "lods": [
+    201146,
+    55186
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DPWood09.DPWood09",
+   "count": 201146,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DPWood10": {
+   "lods": [
+    196172,
+    53920
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DPWood10.DPWood10",
+   "count": 196172,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DPWood11": {
+   "lods": [
+    194996,
+    53710
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DPWood11.DPWood11",
+   "count": 194996,
+   "materials": [
+    "/Game/Town/Materials/M_DO_Bark.M_DO_Bark",
+    "/Game/Town/Materials/M_DO_Crown.M_DO_Crown",
+    "/Game/Town/Materials/M_DO_Spray.M_DO_Spray"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DPVerge01": {
+   "lods": [
+    28944,
+    4352
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DSDPVerge01.DSDPVerge01",
+   "count": 28944,
+   "materials": [
+    "/Game/Town/Materials/M_DN_DNGrass.M_DN_DNGrass",
+    "/Game/Town/Materials/M_DO_DNPetal.M_DO_DNPetal",
+    "/Game/Town/Materials/M_DN_DNStem.M_DN_DNStem",
+    "/Game/Town/Materials/M_DO_DNRock.M_DO_DNRock"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DPVerge02": {
+   "lods": [
+    80540,
+    12142
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DPVerge02.DPVerge02",
+   "count": 80540,
+   "materials": [
+    "/Game/Town/Materials/M_DN_DNGrass.M_DN_DNGrass",
+    "/Game/Town/Materials/M_DO_DNPetal.M_DO_DNPetal",
+    "/Game/Town/Materials/M_DN_DNStem.M_DN_DNStem",
+    "/Game/Town/Materials/M_DO_DNRock.M_DO_DNRock"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DPVerge03": {
+   "lods": [
+    43804,
+    6894
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DPVerge03.DPVerge03",
+   "count": 43804,
+   "materials": [
+    "/Game/Town/Materials/M_DN_DNGrass.M_DN_DNGrass",
+    "/Game/Town/Materials/M_DO_DNPetal.M_DO_DNPetal",
+    "/Game/Town/Materials/M_DN_DNStem.M_DN_DNStem",
+    "/Game/Town/Materials/M_DO_DNRock.M_DO_DNRock"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DPVerge04": {
+   "lods": [
+    104024,
+    15526
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DPVerge04.DPVerge04",
+   "count": 104024,
+   "materials": [
+    "/Game/Town/Materials/M_DN_DNGrass.M_DN_DNGrass",
+    "/Game/Town/Materials/M_DO_DNPetal.M_DO_DNPetal",
+    "/Game/Town/Materials/M_DN_DNStem.M_DN_DNStem",
+    "/Game/Town/Materials/M_DO_DNRock.M_DO_DNRock"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DPVerge05": {
+   "lods": [
+    57196,
+    9296
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DPVerge05.DPVerge05",
+   "count": 57196,
+   "materials": [
+    "/Game/Town/Materials/M_DN_DNGrass.M_DN_DNGrass",
+    "/Game/Town/Materials/M_DO_DNPetal.M_DO_DNPetal",
+    "/Game/Town/Materials/M_DN_DNStem.M_DN_DNStem",
+    "/Game/Town/Materials/M_DO_DNRock.M_DO_DNRock"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DPVerge06": {
+   "lods": [
+    38526,
+    6226
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DPVerge06.DPVerge06",
+   "count": 38526,
+   "materials": [
+    "/Game/Town/Materials/M_DN_DNGrass.M_DN_DNGrass",
+    "/Game/Town/Materials/M_DO_DNPetal.M_DO_DNPetal",
+    "/Game/Town/Materials/M_DN_DNStem.M_DN_DNStem",
+    "/Game/Town/Materials/M_DO_DNRock.M_DO_DNRock"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DPVerge07": {
+   "lods": [
+    56182,
+    8666
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DPVerge07.DPVerge07",
+   "count": 56182,
+   "materials": [
+    "/Game/Town/Materials/M_DN_DNGrass.M_DN_DNGrass",
+    "/Game/Town/Materials/M_DO_DNPetal.M_DO_DNPetal",
+    "/Game/Town/Materials/M_DN_DNStem.M_DN_DNStem",
+    "/Game/Town/Materials/M_DO_DNRock.M_DO_DNRock"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DPVerge08": {
+   "lods": [
+    105048,
+    16658
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DPVerge08.DPVerge08",
+   "count": 105048,
+   "materials": [
+    "/Game/Town/Materials/M_DN_DNGrass.M_DN_DNGrass",
+    "/Game/Town/Materials/M_DO_DNPetal.M_DO_DNPetal",
+    "/Game/Town/Materials/M_DN_DNStem.M_DN_DNStem",
+    "/Game/Town/Materials/M_DO_DNRock.M_DO_DNRock"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DP | West strata": {
+   "lods": [
+    55456,
+    27606
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DPCape.DPCape",
+   "count": 55456,
+   "materials": [
+    "/Game/Town/Materials/M_DR_Ledge.M_DR_Ledge",
+    "/Game/Town/Materials/M_DR_Moss.M_DR_Moss"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DP | East margin": {
+   "lods": [
+    9522
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DPBreakwater.DPBreakwater",
+   "count": 9522,
+   "materials": [
+    "/Game/Town/Materials/M_DQ_Gneiss.M_DQ_Gneiss"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DPLandings": {
+   "lods": [
+    33924
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DPLandings.DPLandings",
+   "count": 33924,
+   "materials": [
+    "/Game/Town/Materials/M_DP_Pigment.M_DP_Pigment",
+    "/Game/Town/Materials/M_DQ_Gneiss.M_DQ_Gneiss"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DPCourts": {
+   "lods": [
+    13548
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DPMortar.DPMortar",
+   "count": 13548,
+   "materials": [
+    "/Game/Town/Materials/M_DP_Pigment.M_DP_Pigment",
+    "/Game/Town/Materials/M_DQ_Gneiss.M_DQ_Gneiss"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DPLantern": {
+   "lods": [
+    4476
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DPLantern.DPLantern",
+   "count": 4476,
+   "materials": [
+    "/Game/Town/Materials/M_DP_Pigment.M_DP_Pigment"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DP | Quays": {
+   "lods": [
+    142110
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DPWaterNeighbour.DPWaterNeighbour",
+   "count": 142110,
+   "materials": [
+    "/Game/Town/Materials/Instances/MI_TarnRockDark.MI_TarnRockDark",
+    "/Game/Town/Materials/M_DQ_Tarn.M_DQ_Tarn",
+    "/Game/Town/Materials/Instances/MI_TarnRockWarm.MI_TarnRockWarm",
+    "/Game/Town/Materials/Instances/MI_TarnRockLight.MI_TarnRockLight",
+    "/Game/Town/Materials/Instances/MI_TarnCrack.MI_TarnCrack",
+    "/Game/Town/Materials/M_DO_Lichen.M_DO_Lichen",
+    "/Game/Town/Materials/M_DO_Blade.M_DO_Blade",
+    "/Game/Town/Materials/M_DO_HeathDark.M_DO_HeathDark",
+    "/Game/Town/Materials/M_DO_Heath.M_DO_Heath",
+    "/Game/Town/Materials/M_DO_HeathGold.M_DO_HeathGold",
+    "/Game/Town/Materials/M_DO_HeathEdge.M_DO_HeathEdge",
+    "/Game/Town/Materials/M_DO_Bough.M_DO_Bough"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DP | Spill": {
+   "lods": [
+    35912
+   ],
+   "shadow": false,
+   "path": "/Game/Town/Meshes/DPWaterFlow.DPWaterFlow",
+   "count": 35912,
+   "materials": [
+    "/Game/Town/Materials/M_DQ_PourVeil.M_DQ_PourVeil",
+    "/Game/Town/Materials/M_DR_PourPlume.M_DR_PourPlume",
+    "/Game/Town/Materials/M_DR_PourCrest.M_DR_PourCrest"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DP | Shelves": {
+   "lods": [
+    149580
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DPSpurs.DPSpurs",
+   "count": 149580,
+   "materials": [
+    "/Game/Town/Materials/M_DP_Pigment.M_DP_Pigment",
+    "/Game/Town/Materials/M_DQ_Gneiss.M_DQ_Gneiss"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DQMillB": {
+   "lods": [
+    92566,
+    42324
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DQMillB.DQMillB",
+   "count": 92566,
+   "materials": [
+    "/Game/Town/Materials/M_DN_DNGrass.M_DN_DNGrass",
+    "/Game/Town/Materials/M_DO_DNPetal.M_DO_DNPetal",
+    "/Game/Town/Materials/M_DN_DNStem.M_DN_DNStem",
+    "/Game/Town/Materials/M_DO_DNRock.M_DO_DNRock",
+    "/Game/Town/Materials/M_DQ_DQMasonry.M_DQ_DQMasonry",
+    "/Game/Town/Materials/M_DQ_DQWood.M_DQ_DQWood",
+    "/Game/Town/Materials/M_DQ_DQIron.M_DQ_DQIron"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DQGateFeet": {
+   "lods": [
+    6480,
+    1394
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DQGateFeet.DQGateFeet",
+   "count": 6480,
+   "materials": [
+    "/Game/Town/Materials/M_DN_DNGrass.M_DN_DNGrass",
+    "/Game/Town/Materials/M_DO_DNPetal.M_DO_DNPetal",
+    "/Game/Town/Materials/M_DN_DNStem.M_DN_DNStem",
+    "/Game/Town/Materials/M_DO_DNRock.M_DO_DNRock"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DRNorth": {
+   "lods": [
+    186224,
+    30824
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DRNorth.DRNorth",
+   "count": 186224,
+   "materials": [
+    "/Game/Town/Materials/M_DN_DNGrass.M_DN_DNGrass",
+    "/Game/Town/Materials/M_DO_DNPetal.M_DO_DNPetal",
+    "/Game/Town/Materials/M_DN_DNStem.M_DN_DNStem",
+    "/Game/Town/Materials/M_DR_Ledge.M_DR_Ledge"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DRMouth": {
+   "lods": [
+    80704,
+    13882
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DRMouth.DRMouth",
+   "count": 80704,
+   "materials": [
+    "/Game/Town/Materials/M_DN_DNGrass.M_DN_DNGrass",
+    "/Game/Town/Materials/M_DO_DNPetal.M_DO_DNPetal",
+    "/Game/Town/Materials/M_DN_DNStem.M_DN_DNStem",
+    "/Game/Town/Materials/M_DR_Ledge.M_DR_Ledge"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DRSpur": {
+   "lods": [
+    51012,
+    8322
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DRFoot.DRFoot",
+   "count": 51012,
+   "materials": [
+    "/Game/Town/Materials/M_DN_DNGrass.M_DN_DNGrass",
+    "/Game/Town/Materials/M_DO_DNPetal.M_DO_DNPetal",
+    "/Game/Town/Materials/M_DN_DNStem.M_DN_DNStem",
+    "/Game/Town/Materials/M_DR_Ledge.M_DR_Ledge"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DSTimber": {
+   "lods": [
+    12960
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DSTimber.DSTimber",
+   "count": 12960,
+   "materials": [
+    "/Game/Town/Materials/M_DS_Burnished.M_DS_Burnished"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    4651.93719,
+    -19096.86964,
+    6866.0,
+    0.0,
+    -111.8793,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DSBivouac": {
+   "lods": [
+    8236
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DSBivouac.DSBivouac",
+   "count": 8236,
+   "materials": [
+    "/Game/Town/Materials/M_DS_Burnished.M_DS_Burnished"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    5045.43626,
+    -17255.51593,
+    6799.0,
+    0.0,
+    -149.87929,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DSHearth": {
+   "lods": [
+    2920
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DSHearth.DSHearth",
+   "count": 2920,
+   "materials": [
+    "/Game/Town/Materials/M_DS_Burnished.M_DS_Burnished"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    4946.11783,
+    -17726.83944,
+    6799.0,
+    0.0,
+    -115.8793,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DSStalls": {
+   "lods": [
+    19124
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DSStalls.DSStalls",
+   "count": 19124,
+   "materials": [
+    "/Game/Town/Materials/M_DS_Burnished.M_DS_Burnished"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    5835.20413,
+    -17559.47595,
+    6699.0,
+    0.0,
+    -133.87929,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DSDepot": {
+   "lods": [
+    27464
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DSDepot.DSDepot",
+   "count": 27464,
+   "materials": [
+    "/Game/Town/Materials/M_DS_Burnished.M_DS_Burnished"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    5210.40952,
+    -18439.20585,
+    6762.0,
+    0.0,
+    -122.8793,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DSWagon": {
+   "lods": [
+    16092
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DSWagon.DSWagon",
+   "count": 16092,
+   "materials": [
+    "/Game/Town/Materials/M_DS_Burnished.M_DS_Burnished"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    5854.5859,
+    -18741.4008,
+    6678.846,
+    0.0,
+    -127.8793,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DSFittings": {
+   "lods": [
+    2272
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DSFittings.DSFittings",
+   "count": 2272,
+   "materials": [
+    "/Game/Town/Materials/M_DS_Burnished.M_DS_Burnished"
+   ],
+   "collision": "BlockAll",
+   "placement": [
+    6127.0,
+    -18743.0,
+    0.0,
+    0.0,
+    -127.8793,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DSDress": {
+   "lods": [
+    32904
+   ],
+   "shadow": true,
+   "path": "/Game/Town/Meshes/DSDress.DSDress",
+   "count": 32904,
+   "materials": [
+    "/Game/Town/Materials/M_DS_Burnished.M_DS_Burnished"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    6127.0,
+    -18743.0,
+    0.0,
+    0.0,
+    -127.8793,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "actors": {
+  "/Script/Engine.StaticMeshActor": 185,
+  "/Script/NavigationSystem.NavMeshBoundsVolume": 121,
+  "/Script/Engine.PointLight": 5,
+  "/Script/Engine.DirectionalLight": 3,
+  "/Script/Engine.SkyAtmosphere": 1,
+  "/Script/Engine.SkyLight": 1,
+  "/Script/Engine.ExponentialHeightFog": 1,
+  "/Script/NavigationSystem.RecastNavMesh": 1,
+  "/Script/Engine.PostProcessVolume": 1
+ },
+ "lightMatch": true,
+ "referenceDifferences": {},
+ "outside": [],
+ "unknown": []
+}

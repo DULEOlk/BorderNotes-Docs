@@ -1,0 +1,368 @@
+{
+  "scene": "DN valley 29 / spring lane",
+  "replace": "DNMeadow",
+  "placement": "origin (0,0,0), Blender metres, UE centimetres X,-Y,Z",
+  "axes": [
+    "-Y",
+    "Z"
+  ],
+  "slots": [
+    "DNGrass",
+    "DNPetal",
+    "DNStem"
+  ],
+  "control": "Col linear to sRGB, UV0 blade/petal chart, UV1.x root-to-tip wind",
+  "ignore_collision": true,
+  "parts": [
+    {
+      "mesh": "DOMeadow01",
+      "materials": [
+        "DNGrass",
+        "DNPetal",
+        "DNStem",
+        "DNRock"
+      ],
+      "grass": 4625,
+      "flowers": 183,
+      "rocks": 19,
+      "species": {
+        "0": 87,
+        "3": 30,
+        "4": 15,
+        "2": 20,
+        "1": 31
+      },
+      "lod_threshold": 0.42,
+      "cast_shadow": true,
+      "root_error_m": 0.0,
+      "root_clearance_m": 1.9415663480758667,
+      "near": {
+        "name": "DOMeadow01",
+        "sha256": "1383011d233ccc3bb96c192ba95023d59dbad61fa5d653edccc860ed143c29aa",
+        "triangles": 277762,
+        "vertices": 399428,
+        "bounds": [
+          [
+            -104.1658706665039,
+            4.790921688079834,
+            68.96607208251953
+          ],
+          [
+            -87.14753723144531,
+            26.462732315063477,
+            80.08572387695312
+          ]
+        ],
+        "by_material": {
+          "0": 248882,
+          "2": 3666,
+          "1": 23998,
+          "3": 1216
+        }
+      },
+      "far": {
+        "name": "DOMeadow01_Far",
+        "sha256": "3245ff91d526836349729de4dc2a8429d5dadbdbb54a8d281739c19cbb7ddb17",
+        "triangles": 33644,
+        "vertices": 94893,
+        "bounds": [
+          [
+            -104.11604309082031,
+            4.816245079040527,
+            68.97964477539062
+          ],
+          [
+            -87.21150970458984,
+            26.425140380859375,
+            80.08572387695312
+          ]
+        ],
+        "by_material": {
+          "0": 27642,
+          "2": 1098,
+          "1": 3992,
+          "3": 912
+        }
+      }
+    },
+    {
+      "mesh": "DOMeadow02",
+      "materials": [
+        "DNGrass",
+        "DNPetal",
+        "DNStem"
+      ],
+      "grass": 2304,
+      "flowers": 218,
+      "rocks": 0,
+      "species": {
+        "0": 83,
+        "2": 33,
+        "3": 36,
+        "1": 39,
+        "4": 27
+      },
+      "lod_threshold": 0.42,
+      "cast_shadow": true,
+      "root_error_m": 0.0,
+      "root_clearance_m": 1.9233049154281616,
+      "near": {
+        "name": "DOMeadow02",
+        "sha256": "a58eaab12e5d6014a7cbb0804f367258e317a8714a5b7e314a996fd5ccfbbb05",
+        "triangles": 171020,
+        "vertices": 234862,
+        "bounds": [
+          [
+            -85.10670471191406,
+            4.744792461395264,
+            66.93128204345703
+          ],
+          [
+            -72.8707275390625,
+            26.437625885009766,
+            71.00775146484375
+          ]
+        ],
+        "by_material": {
+          "0": 138364,
+          "2": 4284,
+          "1": 28372
+        }
+      },
+      "far": {
+        "name": "DOMeadow02_Far",
+        "sha256": "d14e3bf04feec70aac6053a68ac42e7caf7f1030da28d9afa80996552cf42e3b",
+        "triangles": 20108,
+        "vertices": 53130,
+        "bounds": [
+          [
+            -85.10978698730469,
+            4.758115291595459,
+            66.93254852294922
+          ],
+          [
+            -72.9329833984375,
+            26.385831832885742,
+            70.98204040527344
+          ]
+        ],
+        "by_material": {
+          "0": 14096,
+          "2": 1308,
+          "1": 4704
+        }
+      }
+    },
+    {
+      "mesh": "DOMeadow03",
+      "materials": [
+        "DNGrass",
+        "DNPetal",
+        "DNStem",
+        "DNRock"
+      ],
+      "grass": 3330,
+      "flowers": 524,
+      "rocks": 11,
+      "species": {
+        "1": 114,
+        "2": 102,
+        "0": 165,
+        "3": 54,
+        "4": 89
+      },
+      "lod_threshold": 0.54,
+      "cast_shadow": true,
+      "root_error_m": 0.0,
+      "root_clearance_m": 1.9383833408355713,
+      "near": {
+        "name": "DOMeadow03",
+        "sha256": "e3d5ba1f7d469b1ea1062b8d5a5efff93c71f915cc89661bc0ff09a5c12c650a",
+        "triangles": 138786,
+        "vertices": 224295,
+        "bounds": [
+          [
+            -104.16648864746094,
+            25.92339515686035,
+            65.67338562011719
+          ],
+          [
+            -73.00910186767578,
+            56.400001525878906,
+            78.07269287109375
+          ]
+        ],
+        "by_material": {
+          "0": 99596,
+          "2": 3780,
+          "1": 34706,
+          "3": 704
+        }
+      },
+      "far": {
+        "name": "DOMeadow03_Far",
+        "sha256": "e9c504957dbc9e6a9170f916eadc60f6adc107a313479129879e0aefeb7c5c1a",
+        "triangles": 29438,
+        "vertices": 72375,
+        "bounds": [
+          [
+            -104.13951110839844,
+            25.96929359436035,
+            65.67428588867188
+          ],
+          [
+            -73.0001220703125,
+            56.29393005371094,
+            78.07269287109375
+          ]
+        ],
+        "by_material": {
+          "0": 15750,
+          "2": 2898,
+          "1": 10262,
+          "3": 528
+        }
+      }
+    },
+    {
+      "mesh": "DOMeadow04",
+      "materials": [
+        "DNGrass",
+        "DNPetal",
+        "DNStem"
+      ],
+      "grass": 1876,
+      "flowers": 324,
+      "rocks": 0,
+      "species": {
+        "0": 114,
+        "1": 55,
+        "2": 28,
+        "3": 80,
+        "4": 47
+      },
+      "lod_threshold": 0.54,
+      "cast_shadow": false,
+      "root_error_m": 0.0,
+      "root_clearance_m": 9.484542846679688,
+      "near": {
+        "name": "DOMeadow04",
+        "sha256": "4d4b8e1f831ccdb23415111bee6a5c4c98d33fa3d90c90b721b21727ae03b13c",
+        "triangles": 60076,
+        "vertices": 104476,
+        "bounds": [
+          [
+            -73.52804565429688,
+            4.7221455574035645,
+            63.958797454833984
+          ],
+          [
+            -55.4711799621582,
+            56.37354278564453,
+            71.20625305175781
+          ]
+        ],
+        "by_material": {
+          "0": 37076,
+          "2": 1944,
+          "1": 21056
+        }
+      },
+      "far": {
+        "name": "DOMeadow04_Far",
+        "sha256": "2dcc624ea275cb407fba1eed25437c133959b6c9780a332087b0ce6025b31c54",
+        "triangles": 15092,
+        "vertices": 35970,
+        "bounds": [
+          [
+            -73.37065124511719,
+            4.708728790283203,
+            63.958984375
+          ],
+          [
+            -55.4711799621582,
+            56.24399185180664,
+            71.20625305175781
+          ]
+        ],
+        "by_material": {
+          "0": 7250,
+          "2": 1692,
+          "1": 6150
+        }
+      }
+    },
+    {
+      "mesh": "DOMeadow05",
+      "materials": [
+        "DNGrass",
+        "DNPetal",
+        "DNStem"
+      ],
+      "grass": 1073,
+      "flowers": 269,
+      "rocks": 0,
+      "species": {
+        "4": 48,
+        "2": 25,
+        "0": 128,
+        "1": 33,
+        "3": 35
+      },
+      "lod_threshold": 0.54,
+      "cast_shadow": false,
+      "root_error_m": 0.0,
+      "root_clearance_m": 26.9423828125,
+      "near": {
+        "name": "DOMeadow05",
+        "sha256": "8608a51ccf292e5faf389004dbe004e9b546095304337fad8230f99800457407",
+        "triangles": 27706,
+        "vertices": 52821,
+        "bounds": [
+          [
+            -55.78049850463867,
+            20.360034942626953,
+            65.31144714355469
+          ],
+          [
+            -37.834842681884766,
+            56.39107131958008,
+            79.19645690917969
+          ]
+        ],
+        "by_material": {
+          "0": 9122,
+          "2": 1614,
+          "1": 16970
+        }
+      },
+      "far": {
+        "name": "DOMeadow05_Far",
+        "sha256": "75669cb0d951fc985134e868c61f6ebf6eeaf250107acf6383499f9ce073bd8f",
+        "triangles": 10240,
+        "vertices": 22833,
+        "bounds": [
+          [
+            -55.789913177490234,
+            20.352996826171875,
+            65.31710815429688
+          ],
+          [
+            -37.879249572753906,
+            56.39107131958008,
+            79.19645690917969
+          ]
+        ],
+        "by_material": {
+          "0": 3646,
+          "2": 1434,
+          "1": 5160
+        }
+      }
+    }
+  ],
+  "totals": {
+    "near": 675350,
+    "far": 108522
+  }
+}

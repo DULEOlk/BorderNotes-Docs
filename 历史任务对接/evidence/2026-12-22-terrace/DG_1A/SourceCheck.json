@@ -1,0 +1,53 @@
+{
+ "demo_mode": "/Game/BluePrints/GameMods/BP_GameMods.BP_GameMods_C",
+ "actors": [
+  [
+   "PlayerStart",
+   "PlayerStart",
+   [
+    4078.38,
+    2994.62,
+    96.32
+   ]
+  ]
+ ],
+ "default_pawn_class": "/Game/BluePrints/Characters/Player/BP_PlayerCharacter.BP_PlayerCharacter_C",
+ "player_controller_class": "/Game/BluePrints/HUD/BP_GamePlayerController.BP_GamePlayerController_C",
+ "hud_class": "/Script/Engine.HUD",
+ "level": "/Game/Gate/Dispatch1A/L_Town1A",
+ "starts": [
+  [
+   "WalkStart",
+   "PlayerStart",
+   [
+    8400.0,
+    -18400.0,
+    6587.16
+   ]
+  ]
+ ],
+ "mesh_count": 45,
+ "actor_classes": [
+  "/Script/Engine.DirectionalLight",
+  "/Script/Engine.ExponentialHeightFog",
+  "/Script/Engine.PlayerStart",
+  "/Script/Engine.PointLight",
+  "/Script/Engine.SkyAtmosphere",
+  "/Script/Engine.SkyLight",
+  "/Script/Engine.StaticMeshActor",
+  "/Script/Engine.TargetPoint",
+  "/Script/NavigationSystem.NavMeshBoundsVolume",
+  "/Script/NavigationSystem.RecastNavMesh"
+ ],
+ "assembly_navs_before_bake": [
+  "<RuntimeGenerationType.DYNAMIC: 2>"
+ ],
+ "navs": [
+  "Static Recast, saved in candidate after BakeB"
+ ],
+ "unchanged_source_files": 3275,
+ "payload_uassets": 132,
+ "map_sha256": "66d277ddb04df3d07d1f01d45144fd6c0d1e0cbf021db823e0faf0c75b9f4e4c",
+ "df2_archive_sha256": "dd7203ae8aba3f6f0a49ab905e4b3337cd5d0d606dc33270c978ff28fd1f860f",
+ "base_revision": "1e58208c3be7676a83d9681294188b481ad03b795560162dad021be730e312bf"
+}

@@ -1,0 +1,230 @@
+[
+  {
+    "name": "DOSeaOat",
+    "materials": [
+      "DNGrass"
+    ],
+    "units": "m",
+    "pivot": "root on soil",
+    "collision": false,
+    "wind": "UV1.x",
+    "orientation": "varied, pitch <=25 degrees, up = Z",
+    "placement": "shore accent only, no implicit map transforms",
+    "near": {
+      "name": "DOSeaOat",
+      "sha256": "e11ad99c3909a9d30458fd7e79f9a3b063530f7bf4e7bb4a23a85d0fcf11ad93",
+      "triangles": 602,
+      "vertices": 798,
+      "bounds": [
+        [
+          -0.3035631477832794,
+          -0.3243124186992645,
+          -0.05705012381076813
+        ],
+        [
+          0.34614744782447815,
+          0.38608232140541077,
+          0.33804622292518616
+        ]
+      ],
+      "by_material": {
+        "0": 602
+      }
+    },
+    "far": {
+      "name": "DOSeaOat_Far",
+      "sha256": "f050c59ea179f52f27a63926b45279df62622491b88dfe57e33f30e9ac81b203",
+      "triangles": 42,
+      "vertices": 126,
+      "bounds": [
+        [
+          -0.31361132860183716,
+          -0.3282645344734192,
+          -0.05699465796351433
+        ],
+        [
+          0.32879871129989624,
+          0.34926319122314453,
+          0.297055721282959
+        ]
+      ],
+      "by_material": {
+        "0": 42
+      }
+    }
+  },
+  {
+    "name": "DOSaltFescue",
+    "materials": [
+      "DNGrass"
+    ],
+    "units": "m",
+    "pivot": "root on soil",
+    "collision": false,
+    "wind": "UV1.x",
+    "orientation": "varied, pitch <=25 degrees, up = Z",
+    "placement": "shore accent only, no implicit map transforms",
+    "near": {
+      "name": "DOSaltFescue",
+      "sha256": "c005762e10272792b75c1af74d57aa0f355d8c629d977c61e8d97bf64369e0b9",
+      "triangles": 516,
+      "vertices": 684,
+      "bounds": [
+        [
+          -0.18239808082580566,
+          -0.20425528287887573,
+          -0.05415527895092964
+        ],
+        [
+          0.1412804126739502,
+          0.2116570770740509,
+          0.18645182251930237
+        ]
+      ],
+      "by_material": {
+        "0": 516
+      }
+    },
+    "far": {
+      "name": "DOSaltFescue_Far",
+      "sha256": "aa42cdee834b275914a5d062e6ece649c6f04934c790ae95d871a2bfb9512634",
+      "triangles": 36,
+      "vertices": 108,
+      "bounds": [
+        [
+          -0.18306580185890198,
+          -0.1663544476032257,
+          -0.05143052339553833
+        ],
+        [
+          0.1435474306344986,
+          0.2116570770740509,
+          0.18645182251930237
+        ]
+      ],
+      "by_material": {
+        "0": 36
+      }
+    }
+  },
+  {
+    "name": "DOSeaThrift",
+    "materials": [
+      "DNGrass",
+      "DNPetal",
+      "DNStem"
+    ],
+    "units": "m",
+    "pivot": "root on soil",
+    "collision": false,
+    "wind": "UV1.x",
+    "orientation": "varied, pitch <=25 degrees, up = Z",
+    "placement": "shore accent only, no implicit map transforms",
+    "near": {
+      "name": "DOSeaThrift",
+      "sha256": "d9ad057259b967c68f7b3ee4479f297829629e85ae91da78f360fc891dff047d",
+      "triangles": 1162,
+      "vertices": 1360,
+      "bounds": [
+        [
+          -0.2605348825454712,
+          -0.2129233032464981,
+          -0.05601439252495766
+        ],
+        [
+          0.17608261108398438,
+          0.24201861023902893,
+          0.43781983852386475
+        ]
+      ],
+      "by_material": {
+        "0": 550,
+        "2": 72,
+        "1": 540
+      }
+    },
+    "far": {
+      "name": "DOSeaThrift_Far",
+      "sha256": "37954b989412a01b155ef33bfbafc51cc0d756c10d8a1f3073868569ad96b151",
+      "triangles": 116,
+      "vertices": 249,
+      "bounds": [
+        [
+          -0.23183180391788483,
+          -0.18949034810066223,
+          -0.05567535012960434
+        ],
+        [
+          0.15082800388336182,
+          0.25153467059135437,
+          0.43207883834838867
+        ]
+      ],
+      "by_material": {
+        "0": 36,
+        "2": 18,
+        "1": 62
+      }
+    }
+  },
+  {
+    "name": "DOSeaDaisy",
+    "materials": [
+      "DNGrass",
+      "DNPetal",
+      "DNStem"
+    ],
+    "units": "m",
+    "pivot": "root on soil",
+    "collision": false,
+    "wind": "UV1.x",
+    "orientation": "varied, pitch <=25 degrees, up = Z",
+    "placement": "shore accent only, no implicit map transforms",
+    "near": {
+      "name": "DOSeaDaisy",
+      "sha256": "b1e6a5c73063438ffb3cc3dca28813ca598edb64597690feb3b6ba8bafac37c1",
+      "triangles": 1478,
+      "vertices": 1764,
+      "bounds": [
+        [
+          -0.25072145462036133,
+          -0.24011391401290894,
+          -0.05664895847439766
+        ],
+        [
+          0.24279336631298065,
+          0.2807282507419586,
+          0.424185574054718
+        ]
+      ],
+      "by_material": {
+        "0": 722,
+        "2": 72,
+        "1": 684
+      }
+    },
+    "far": {
+      "name": "DOSeaDaisy_Far",
+      "sha256": "60da50972cc5910624b30f9e979f940b5072a33b2be409840b4789ca46152448",
+      "triangles": 138,
+      "vertices": 315,
+      "bounds": [
+        [
+          -0.21235424280166626,
+          -0.20367713272571564,
+          -0.055555496364831924
+        ],
+        [
+          0.24456259608268738,
+          0.23556287586688995,
+          0.41887691617012024
+        ]
+      ],
+      "by_material": {
+        "0": 48,
+        "2": 18,
+        "1": 72
+      }
+    }
+  }
+]

@@ -1,0 +1,2 @@
+BM town structural QA: PASS
+baseline_meshes=304 current_meshes=324 imported=20 anchors=9 routes=4

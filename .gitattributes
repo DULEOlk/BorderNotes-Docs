@@ -1,0 +1,7 @@
+# Preserve the original bytes of design documents and linked evidence.
+* -text
+*.xlsx binary
+*.png filter=lfs diff=lfs merge=lfs -text
+*.jpg filter=lfs diff=lfs merge=lfs -text
+*.jpeg filter=lfs diff=lfs merge=lfs -text
+*.html filter=lfs diff=lfs merge=lfs -text

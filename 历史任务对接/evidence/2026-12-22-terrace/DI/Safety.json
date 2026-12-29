@@ -1,0 +1,80 @@
+{
+  "project": "F:\\Epic Games\\Unreal Projects\\Dispatch\\Dispatch.uproject",
+  "levels": {
+    "L_DHReference": {
+      "meshActors": 52,
+      "originalTransforms": 52,
+      "changedMaterialSlots": 0,
+      "lights": {
+        "sunAngles": [
+          -50.0,
+          112.0
+        ],
+        "sunIntensity": 4.480000019073486,
+        "angle": 5.300000190734863,
+        "contactLength": 0.0,
+        "sky": 0.5899999737739563,
+        "cloud": false,
+        "fog": 0.003800000064074993,
+        "fogStartCm": 3800.0,
+        "auto_exposure_method": "<AutoExposureMethod.AEM_MANUAL: 2>",
+        "auto_exposure_bias": "0.10000000149011612",
+        "dynamic_global_illumination_method": "<DynamicGlobalIlluminationMethod.NONE: 0>",
+        "reflection_method": "<ReflectionMethod.NONE: 0>",
+        "ambient_occlusion_intensity": "0.5"
+      }
+    },
+    "L_Paving": {
+      "meshActors": 52,
+      "originalTransforms": 52,
+      "changedMaterialSlots": 149,
+      "lights": {
+        "sunAngles": [
+          -50.0,
+          112.0
+        ],
+        "sunIntensity": 4.480000019073486,
+        "angle": 5.300000190734863,
+        "contactLength": 0.0,
+        "sky": 0.5899999737739563,
+        "cloud": false,
+        "fog": 0.003800000064074993,
+        "fogStartCm": 3800.0,
+        "auto_exposure_method": "<AutoExposureMethod.AEM_MANUAL: 2>",
+        "auto_exposure_bias": "0.10000000149011612",
+        "dynamic_global_illumination_method": "<DynamicGlobalIlluminationMethod.NONE: 0>",
+        "reflection_method": "<ReflectionMethod.NONE: 0>",
+        "ambient_occlusion_intensity": "0.5"
+      }
+    },
+    "L_CliffTown": {
+      "meshActors": 55,
+      "originalTransforms": 52,
+      "changedMaterialSlots": 149,
+      "lights": {
+        "sunAngles": [
+          -41.0,
+          98.0
+        ],
+        "sunIntensity": 4.349999904632568,
+        "angle": 4.150000095367432,
+        "contactLength": 16.0,
+        "sky": 0.7400000095367432,
+        "cloud": true,
+        "fog": 0.005400000140070915,
+        "fogStartCm": 4900.0,
+        "auto_exposure_method": "<AutoExposureMethod.AEM_MANUAL: 2>",
+        "auto_exposure_bias": "0.17000000178813934",
+        "dynamic_global_illumination_method": "<DynamicGlobalIlluminationMethod.SCREEN_SPACE: 2>",
+        "reflection_method": "<ReflectionMethod.SCREEN_SPACE: 2>",
+        "ambient_occlusion_intensity": "0.6800000071525574"
+      }
+    }
+  },
+  "total": 4313,
+  "floors": 2283,
+  "bridge_overlap": [],
+  "clearance": [],
+  "no_floor": [],
+  "pierPositive": 162
+}

@@ -1,0 +1,592 @@
+{
+  "level": "/Game/FacetStudyDL/L_HighSun",
+  "categories": {
+    "Foliage": {
+      "count": 16,
+      "assets": 16,
+      "near": 4626567,
+      "last": 4626567,
+      "slots": 16,
+      "pct": 48.798
+    },
+    "FoliageRoad": {
+      "count": 5,
+      "assets": 5,
+      "near": 1667391,
+      "last": 1667391,
+      "slots": 5,
+      "pct": 17.586
+    },
+    "FoliageGardens": {
+      "count": 3,
+      "assets": 3,
+      "near": 891187,
+      "last": 891187,
+      "slots": 3,
+      "pct": 9.4
+    },
+    "FoliageTree": {
+      "count": 3,
+      "assets": 3,
+      "near": 748763,
+      "last": 748763,
+      "slots": 3,
+      "pct": 7.897
+    },
+    "FoliageWild": {
+      "count": 3,
+      "assets": 3,
+      "near": 738536,
+      "last": 738536,
+      "slots": 3,
+      "pct": 7.79
+    },
+    "FoliageMeadow": {
+      "count": 2,
+      "assets": 2,
+      "near": 580690,
+      "last": 580690,
+      "slots": 2,
+      "pct": 6.125
+    },
+    "DecoGrove": {
+      "count": 2,
+      "assets": 2,
+      "near": 236134,
+      "last": 236134,
+      "slots": 2,
+      "pct": 2.491
+    },
+    "DecoHouses": {
+      "count": 3,
+      "assets": 3,
+      "near": 904243,
+      "last": 904243,
+      "slots": 54,
+      "pct": 9.537
+    },
+    "DecoRoof": {
+      "count": 2,
+      "assets": 2,
+      "near": 557392,
+      "last": 557392,
+      "slots": 16,
+      "pct": 5.879
+    },
+    "WallsAbbey": {
+      "count": 2,
+      "assets": 2,
+      "near": 572140,
+      "last": 572140,
+      "slots": 8,
+      "pct": 6.035
+    },
+    "GroundLand": {
+      "count": 2,
+      "assets": 2,
+      "near": 566625,
+      "last": 566625,
+      "slots": 10,
+      "pct": 5.976
+    },
+    "StoneCliffs": {
+      "count": 1,
+      "assets": 1,
+      "near": 195890,
+      "last": 195890,
+      "slots": 2,
+      "pct": 2.066
+    },
+    "DICanopy": {
+      "count": 1,
+      "assets": 1,
+      "near": 48648,
+      "last": 48648,
+      "slots": 5,
+      "pct": 0.513
+    },
+    "DKPlants": {
+      "count": 1,
+      "assets": 1,
+      "near": 44488,
+      "last": 44488,
+      "slots": 7,
+      "pct": 0.469
+    },
+    "DKHeadland": {
+      "count": 1,
+      "assets": 1,
+      "near": 70314,
+      "last": 13567,
+      "slots": 2,
+      "pct": 0.742
+    },
+    "all": {
+      "count": 82,
+      "assets": 64,
+      "near": 9481125,
+      "last": 9369412,
+      "slots": 347,
+      "pct": 100.0
+    },
+    "mono": {
+      "count": 60,
+      "assets": 60,
+      "near": 9344071,
+      "last": 9344071,
+      "slots": 303,
+      "pct": 98.554
+    },
+    "multi": {
+      "count": 22,
+      "assets": 4,
+      "near": 137054,
+      "last": 25341,
+      "slots": 44,
+      "pct": 1.446
+    },
+    "shadow": {
+      "count": 81,
+      "assets": 63,
+      "near": 9465605,
+      "last": 9353892,
+      "slots": 346,
+      "pct": 99.836
+    },
+    "block": {
+      "count": 24,
+      "assets": 24,
+      "near": 2525043,
+      "last": 2468296,
+      "slots": 151,
+      "pct": 26.632
+    },
+    "repeated": {
+      "count": 21,
+      "assets": 3,
+      "near": 66740,
+      "last": 11774,
+      "slots": 42,
+      "pct": 0.704
+    },
+    "classics": {
+      "count": 5,
+      "assets": 5,
+      "near": 1461635,
+      "last": 1461635,
+      "slots": 70,
+      "pct": 15.416
+    },
+    "otherPlants": {
+      "count": 25,
+      "assets": 7,
+      "near": 396010,
+      "last": 341044,
+      "slots": 56,
+      "pct": 4.177
+    },
+    "allPlants": {
+      "count": 41,
+      "assets": 23,
+      "near": 5022577,
+      "last": 4967611,
+      "slots": 72,
+      "pct": 52.974
+    },
+    "bothGardens": {
+      "count": 5,
+      "assets": 5,
+      "near": 1127321,
+      "last": 1127321,
+      "slots": 5,
+      "pct": 11.89
+    }
+  },
+  "catalog": {
+    "packages": 88,
+    "kinds": {
+      "Material": 86,
+      "MaterialInstanceConstant": 1
+    },
+    "blends": {
+      "BLEND_Opaque": 85,
+      "BLEND_Masked": 1,
+      "": 1
+    },
+    "texDimensions": {
+      "4096x4096": 15,
+      "2048x2048": 20,
+      "8192x2048": 1,
+      "1024x1024": 52
+    },
+    "texDiskBytes": 366067265,
+    "meshDiskBytes": 629654851,
+    "shadowTypes": {
+      "PointLightComponent": 5,
+      "DirectionalLightComponent": 1,
+      "SkyLightComponent": 1
+    },
+    "componentTypes": {
+      "StaticMeshComponent": 82
+    },
+    "instances": 0
+  },
+  "measured_shore": [
+    {
+      "run": "DayBase",
+      "view": "03_ShoreRoad",
+      "match": "shore",
+      "frames": 60,
+      "fps": 53.579,
+      "mean_ms": 18.664,
+      "median_ms": 18.567,
+      "p95_ms": 30.107,
+      "over25ms": 12,
+      "over33ms": 0
+    },
+    {
+      "run": "RecheckBase",
+      "view": "03_ShoreRoad",
+      "match": "shore",
+      "frames": 60,
+      "fps": 54.238,
+      "mean_ms": 18.437,
+      "median_ms": 17.363,
+      "p95_ms": 29.197,
+      "over25ms": 11,
+      "over33ms": 0
+    },
+    {
+      "run": "Day",
+      "view": "03_ShoreRoad",
+      "match": "shore",
+      "frames": 60,
+      "fps": 54.388,
+      "mean_ms": 18.386,
+      "median_ms": 17.781,
+      "p95_ms": 30.895,
+      "over25ms": 10,
+      "over33ms": 1
+    },
+    {
+      "run": "RecheckDay",
+      "view": "03_ShoreRoad",
+      "match": "shore",
+      "frames": 60,
+      "fps": 54.824,
+      "mean_ms": 18.24,
+      "median_ms": 17.916,
+      "p95_ms": 29.851,
+      "over25ms": 9,
+      "over33ms": 0
+    },
+    {
+      "run": "High",
+      "view": "03_ShoreRoad",
+      "match": "shore",
+      "frames": 60,
+      "fps": 38.494,
+      "mean_ms": 25.978,
+      "median_ms": 30.274,
+      "p95_ms": 32.724,
+      "over25ms": 37,
+      "over33ms": 1
+    },
+    {
+      "run": "HighRecheck",
+      "view": "03_ShoreRoad",
+      "match": "shore",
+      "frames": 60,
+      "fps": 32.918,
+      "mean_ms": 30.379,
+      "median_ms": 31.099,
+      "p95_ms": 32.385,
+      "over25ms": 57,
+      "over33ms": 1
+    },
+    {
+      "run": "Zenith",
+      "view": "03_ShoreRoad",
+      "match": "shore",
+      "frames": 60,
+      "fps": 32.615,
+      "mean_ms": 30.66,
+      "median_ms": 31.191,
+      "p95_ms": 32.328,
+      "over25ms": 58,
+      "over33ms": 0
+    },
+    {
+      "run": "ZenithRecheck",
+      "view": "03_ShoreRoad",
+      "match": "shore",
+      "frames": 60,
+      "fps": 32.113,
+      "mean_ms": 31.14,
+      "median_ms": 31.063,
+      "p95_ms": 32.723,
+      "over25ms": 60,
+      "over33ms": 0
+    },
+    {
+      "run": "ShadowProbe",
+      "view": "03_ShoreRoad",
+      "match": "shore",
+      "frames": 60,
+      "fps": 34.737,
+      "mean_ms": 28.788,
+      "median_ms": 30.298,
+      "p95_ms": 34.627,
+      "over25ms": 51,
+      "over33ms": 6
+    },
+    {
+      "run": "ShadowProbe",
+      "view": "ShoreRepeat",
+      "match": "shore",
+      "frames": 60,
+      "fps": 32.286,
+      "mean_ms": 30.973,
+      "median_ms": 31.097,
+      "p95_ms": 32.175,
+      "over25ms": 60,
+      "over33ms": 1
+    },
+    {
+      "run": "Regions",
+      "view": "03_ShoreRoad",
+      "match": "shore",
+      "frames": 60,
+      "fps": 55.916,
+      "mean_ms": 17.884,
+      "median_ms": 17.416,
+      "p95_ms": 28.766,
+      "over25ms": 8,
+      "over33ms": 0
+    }
+  ],
+  "measured_terrace": [
+    {
+      "run": "DayBase",
+      "view": "DL_Sea",
+      "match": "terrace",
+      "frames": 60,
+      "fps": 56.038,
+      "mean_ms": 17.845,
+      "median_ms": 18.726,
+      "p95_ms": 32.025,
+      "over25ms": 9,
+      "over33ms": 3
+    },
+    {
+      "run": "RecheckBase",
+      "view": "DL_Sea_01",
+      "match": "terrace",
+      "frames": 60,
+      "fps": 55.058,
+      "mean_ms": 18.163,
+      "median_ms": 18.754,
+      "p95_ms": 34.159,
+      "over25ms": 12,
+      "over33ms": 4
+    },
+    {
+      "run": "RecheckBase",
+      "view": "DL_Sea_02",
+      "match": "terrace",
+      "frames": 60,
+      "fps": 54.286,
+      "mean_ms": 18.421,
+      "median_ms": 19.184,
+      "p95_ms": 32.821,
+      "over25ms": 10,
+      "over33ms": 1
+    },
+    {
+      "run": "RecheckBase",
+      "view": "DL_Sea_03",
+      "match": "terrace",
+      "frames": 60,
+      "fps": 57.331,
+      "mean_ms": 17.443,
+      "median_ms": 18.617,
+      "p95_ms": 33.118,
+      "over25ms": 10,
+      "over33ms": 3
+    },
+    {
+      "run": "Day",
+      "view": "DL_Sea",
+      "match": "terrace",
+      "frames": 60,
+      "fps": 41.843,
+      "mean_ms": 23.899,
+      "median_ms": 25.882,
+      "p95_ms": 35.643,
+      "over25ms": 32,
+      "over33ms": 11
+    },
+    {
+      "run": "RecheckDay",
+      "view": "DL_Sea_01",
+      "match": "terrace",
+      "frames": 60,
+      "fps": 40.963,
+      "mean_ms": 24.412,
+      "median_ms": 25.857,
+      "p95_ms": 34.587,
+      "over25ms": 34,
+      "over33ms": 13
+    },
+    {
+      "run": "RecheckDay",
+      "view": "DL_Sea_02",
+      "match": "terrace",
+      "frames": 60,
+      "fps": 37.841,
+      "mean_ms": 26.426,
+      "median_ms": 30.326,
+      "p95_ms": 35.604,
+      "over25ms": 41,
+      "over33ms": 20
+    },
+    {
+      "run": "RecheckDay",
+      "view": "DL_Sea_03",
+      "match": "terrace",
+      "frames": 60,
+      "fps": 40.455,
+      "mean_ms": 24.719,
+      "median_ms": 25.427,
+      "p95_ms": 34.828,
+      "over25ms": 31,
+      "over33ms": 16
+    },
+    {
+      "run": "High",
+      "view": "DL_Sea",
+      "match": "terrace",
+      "frames": 60,
+      "fps": 63.957,
+      "mean_ms": 15.636,
+      "median_ms": 17.509,
+      "p95_ms": 20.665,
+      "over25ms": 2,
+      "over33ms": 0
+    },
+    {
+      "run": "HighRecheck",
+      "view": "DL_Sea_01",
+      "match": "terrace",
+      "frames": 60,
+      "fps": 61.269,
+      "mean_ms": 16.322,
+      "median_ms": 18.196,
+      "p95_ms": 20.644,
+      "over25ms": 2,
+      "over33ms": 0
+    },
+    {
+      "run": "HighRecheck",
+      "view": "DL_Sea_02",
+      "match": "terrace",
+      "frames": 60,
+      "fps": 59.003,
+      "mean_ms": 16.948,
+      "median_ms": 18.249,
+      "p95_ms": 25.126,
+      "over25ms": 5,
+      "over33ms": 1
+    },
+    {
+      "run": "HighRecheck",
+      "view": "DL_Sea_03",
+      "match": "terrace",
+      "frames": 60,
+      "fps": 58.693,
+      "mean_ms": 17.038,
+      "median_ms": 18.053,
+      "p95_ms": 24.393,
+      "over25ms": 2,
+      "over33ms": 0
+    },
+    {
+      "run": "Zenith",
+      "view": "DL_Sea",
+      "match": "terrace",
+      "frames": 60,
+      "fps": 51.691,
+      "mean_ms": 19.346,
+      "median_ms": 19.024,
+      "p95_ms": 34.295,
+      "over25ms": 8,
+      "over33ms": 6
+    },
+    {
+      "run": "ZenithRecheck",
+      "view": "DL_Sea_01",
+      "match": "terrace",
+      "frames": 60,
+      "fps": 55.816,
+      "mean_ms": 17.916,
+      "median_ms": 18.061,
+      "p95_ms": 25.859,
+      "over25ms": 7,
+      "over33ms": 2
+    },
+    {
+      "run": "ZenithRecheck",
+      "view": "DL_Sea_02",
+      "match": "terrace",
+      "frames": 60,
+      "fps": 52.212,
+      "mean_ms": 19.153,
+      "median_ms": 18.538,
+      "p95_ms": 33.379,
+      "over25ms": 11,
+      "over33ms": 4
+    },
+    {
+      "run": "ZenithRecheck",
+      "view": "DL_Sea_03",
+      "match": "terrace",
+      "frames": 60,
+      "fps": 55.909,
+      "mean_ms": 17.886,
+      "median_ms": 18.435,
+      "p95_ms": 33.125,
+      "over25ms": 6,
+      "over33ms": 3
+    },
+    {
+      "run": "ShadowProbe",
+      "view": "DL_Sea",
+      "match": "terrace",
+      "frames": 60,
+      "fps": 41.045,
+      "mean_ms": 24.364,
+      "median_ms": 22.577,
+      "p95_ms": 36.706,
+      "over25ms": 25,
+      "over33ms": 16
+    },
+    {
+      "run": "Regions",
+      "view": "DL_Sea",
+      "match": "terrace",
+      "frames": 60,
+      "fps": 42.687,
+      "mean_ms": 23.426,
+      "median_ms": 23.857,
+      "p95_ms": 35.655,
+      "over25ms": 27,
+      "over33ms": 17
+    }
+  ],
+  "inputHashes": {
+    "DL_Meshes.json": "ece409a72049bfe00b172d8d4edac4f8651ef82dba446cffe354fb7eb7503229",
+    "DL_Materials.json": "bdf6789cf3307af0a0489486fa8153d20cc4ab9b6e5e4b0b236bb11dd8471d1a",
+    "Bounds.json": "ecad4f8b46e8b5da41f048dc9f15b3549fc8489b7ece285d5db67443051aa670",
+    "FinalAudit.json": "3e3b2614b2eb8d1a6318035a448639d2e9e4d7a95d5c8dd487c29bdf4e30e3c5"
+  }
+}

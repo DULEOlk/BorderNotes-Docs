@@ -1,0 +1,39 @@
+{
+  "basis": "DH_TownB.blend",
+  "asset": "DJCliff",
+  "mesh_count": 1,
+  "solidCount": 4735,
+  "triangles": 84740,
+  "materials": {
+    "RockDark": 10597,
+    "Rock": 13237,
+    "RockWarm": 7588,
+    "RockLight": 4480,
+    "Crack": 2350,
+    "Moss": 12576,
+    "Grass": 3120,
+    "LeafDeep": 5968,
+    "LeafMid": 10144,
+    "LeafLight": 4912,
+    "LeafSun": 1744,
+    "Branch": 8024
+  },
+  "minUvDoubleArea": 1.4458018995355815e-06,
+  "terrainContacts": 263,
+  "contactsOldRocks": 522,
+  "connected_to_scene": 4735,
+  "clearance": 4.696099281311035,
+  "routePoints": 1785,
+  "openSightlines": 24,
+  "minimum_xyz": [
+    9.424067497253418,
+    29.622819900512695,
+    51.547969818115234
+  ],
+  "maximum_xyz": [
+    70.70465087890625,
+    47.88762664794922,
+    84.03652954101562
+  ],
+  "sha256": "b73fd1c8bb0212636e320b1a7c59aa6b786c7f6bc613d233d4c7d27c79d3a8c6"
+}

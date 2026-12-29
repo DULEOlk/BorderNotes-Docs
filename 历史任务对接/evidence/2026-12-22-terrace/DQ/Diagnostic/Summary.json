@@ -1,0 +1,519 @@
+{
+  "date": "2026-12-28",
+  "scope": "DP final camera reconstruction, DQ reference and ablation comparison. Offline only.",
+  "method": [
+    "Projection uses measured nominal horizontal field-of-view tangent multiplied by 4/3 for 1600x900; calibrated on visible sky boundary.",
+    "First geometric intersections among the 15 audited rock, terrain and wet-shore mesh groups. Not UE scene depth. Mesh lookup: Inputs.json.",
+    "Pixel regions [x0, y0, x1, y1) start at upper left. LOD0. Trees, buildings, water overlays and postprocessing can obscure geometry.",
+    "Striated phase recreated with two BC mips, linear decoding and four subpixel samples. Correlations use only pixels with neighbors on the same triangle and secondary depth >3cm, excluding extremes.",
+    "Pearson correlation of predicted 0.29*feather-0.135*fleck with change in display luma (Only-Ref); camera-shift counterexample uses 1x nominal field tangent. Scores are not explained-variance percentages.",
+    "Riven plate analysis uses the actual first UV layer, green-channel weighted texture proxy and V-flip negative control. No equivalence to full engine lighting is claimed.",
+    "Duplicate triangles quantized to 0.1mm, per source mesh; crossing faces, blended edges and temporal shimmer are not ruled out."
+  ],
+  "footprint": [
+    {
+      "name": "FarmBack",
+      "roi": 0,
+      "bounds": [
+        290,
+        70,
+        1000,
+        380
+      ],
+      "area": 220100,
+      "counts": {
+        "StoneCliffs00__M_DO_Striated": 80000,
+        "GroundLand00__M_DO_Striated": 52335,
+        "DP | West strata__M_DO_Striated": 26800,
+        "GroundLand00__M_DP_Bank_TerrainEast": 9390,
+        "GroundLand00__M_DP_Bank_TerrainWest": 791
+      },
+      "close30mm": 1601,
+      "valid": 90836,
+      "pearson": 0.8031,
+      "uncalibrated_pearson": -0.0052,
+      "before": 0.2952,
+      "after": -0.02,
+      "projection": {
+        "Shoulder": 0.3565,
+        "Chalk": 0.2211,
+        "Freestone": 0.2636
+      }
+    },
+    {
+      "name": "FarmBack",
+      "roi": 1,
+      "bounds": [
+        1160,
+        64,
+        1510,
+        293
+      ],
+      "area": 80150,
+      "counts": {
+        "DO | Strata__M_DO_Striated": 62777,
+        "StoneCliffs00__M_DO_Striated": 17024,
+        "DP | West strata__M_DO_Striated": 349
+      },
+      "close30mm": 364,
+      "valid": 28961,
+      "pearson": 0.8033,
+      "uncalibrated_pearson": -0.0248,
+      "before": 0.242,
+      "after": -0.0139,
+      "projection": {
+        "Shoulder": 0.3296,
+        "Chalk": 0.2288,
+        "Freestone": 0.1892
+      }
+    },
+    {
+      "name": "DI_HighCascade",
+      "roi": 0,
+      "bounds": [
+        80,
+        11,
+        460,
+        348
+      ],
+      "area": 128060,
+      "counts": {
+        "DO | Strata__M_DO_Striated": 121213,
+        "StoneCliffs00__M_DO_Striated": 5773,
+        "DO | Wet shore__M_DO_Weather": 863,
+        "DO | Wet shore__MI_T_RockLight": 199,
+        "DO | Wet shore__M_DO_Lichen": 6,
+        "DO | Wet shore__M_DO_Heath": 6
+      },
+      "close30mm": 1412,
+      "valid": 90178,
+      "pearson": 0.9116,
+      "uncalibrated_pearson": 0.0092,
+      "before": 0.3163,
+      "after": -0.0216,
+      "projection": {
+        "Shoulder": 0.5652,
+        "Chalk": 0.3736,
+        "Freestone": 0.2882
+      }
+    },
+    {
+      "name": "DI_HighCascade",
+      "roi": 1,
+      "bounds": [
+        862,
+        148,
+        1181,
+        545
+      ],
+      "area": 126643,
+      "counts": {
+        "DO | Strata__M_DO_Striated": 112209,
+        "DO | Wet shore__M_DO_Weather": 5920,
+        "DO | Wet shore__MI_T_RockWarm": 3758,
+        "StoneCliffs00__M_DO_Striated": 2948,
+        "DO | Wet shore__MI_T_RockLight": 1696,
+        "DO | Wet shore__M_DO_Lichen": 54,
+        "DO | Wet shore__MI_T_RockDark": 20,
+        "DO | Islet__M_DO_Heath": 10,
+        "DO | Islet__M_DO_HeathGold": 10,
+        "DO | Wet shore__M_DO_Blade": 6,
+        "DO | Wet shore__M_DO_Heath": 6,
+        "GroundLand00__M_DP_Bank_TerrainEast": 3,
+        "DO | Islet__M_DO_HeathDark": 2,
+        "DO | Islet__M_DO_Bough": 1
+      },
+      "close30mm": 655,
+      "valid": 77714,
+      "pearson": 0.8317,
+      "uncalibrated_pearson": -0.0488,
+      "before": 0.1627,
+      "after": -0.0094,
+      "projection": {
+        "Shoulder": 0.4443,
+        "Chalk": 0.2778,
+        "Freestone": 0.2559
+      }
+    },
+    {
+      "name": "DL_Ridge",
+      "roi": 0,
+      "bounds": [
+        44,
+        312,
+        404,
+        492
+      ],
+      "area": 64800,
+      "counts": {
+        "DP | West strata__M_DO_Striated": 29357,
+        "GroundLand01__M_DP_Bank_TerrainWest": 16446,
+        "GroundLand01__M_DO_Striated": 15517,
+        "GroundLand01__M_DP_Bank_TerrainNW": 1725,
+        "StoneCliffs00__M_DO_Striated": 827,
+        "DP | Shelves__M_DO_Striated": 605,
+        "DP | Shelves__M_DP_Pigment": 247,
+        "StoneCliffs00__M_DP_Crest": 67,
+        "DP | West strata__M_DP_Crest": 9
+      },
+      "close30mm": 401,
+      "valid": 22628,
+      "pearson": 0.8511,
+      "uncalibrated_pearson": 0.0318,
+      "before": 0.4038,
+      "after": -0.0194,
+      "projection": {
+        "Shoulder": 0.5764,
+        "Chalk": 0.3768,
+        "Freestone": 0.3386
+      }
+    },
+    {
+      "name": "DL_Ridge",
+      "roi": 1,
+      "bounds": [
+        375,
+        292,
+        565,
+        420
+      ],
+      "area": 24320,
+      "counts": {
+        "DP | West strata__M_DO_Striated": 13051,
+        "StoneCliffs00__M_DO_Striated": 4589,
+        "GroundLand00__M_DO_Striated": 2117,
+        "GroundLand00__M_DP_Bank_TerrainWest": 1765,
+        "GroundLand01__M_DP_Bank_TerrainWest": 1084,
+        "GroundLand00__M_DP_Bank_TerrainEast": 591,
+        "DP | West strata__M_DP_Crest": 66,
+        "GroundLand01__M_DO_Striated": 3
+      },
+      "close30mm": 102,
+      "valid": 5296,
+      "pearson": 0.875,
+      "uncalibrated_pearson": 0.0119,
+      "before": 0.3753,
+      "after": -0.0159,
+      "projection": {
+        "Shoulder": 0.6641,
+        "Chalk": 0.4767,
+        "Freestone": 0.2712
+      }
+    },
+    {
+      "name": "29_Meadow",
+      "roi": 0,
+      "bounds": [
+        126,
+        33,
+        601,
+        299
+      ],
+      "area": 126350,
+      "counts": {
+        "StoneCliffs00__M_DO_Striated": 64662,
+        "DO | Strata__M_DO_Striated": 31407,
+        "GroundLand00__M_DO_Striated": 11473,
+        "GroundLand00__M_DP_Bank_TerrainEast": 6553,
+        "DP | West strata__M_DO_Striated": 4241,
+        "StoneCliffs00__M_DP_Crest": 31
+      },
+      "close30mm": 240,
+      "valid": 47020,
+      "pearson": 0.6522,
+      "uncalibrated_pearson": -0.0103,
+      "before": 0.1884,
+      "after": -0.0052,
+      "projection": {
+        "Shoulder": 0.3912,
+        "Chalk": 0.1174,
+        "Freestone": 0.1885
+      }
+    },
+    {
+      "name": "NorthForest",
+      "roi": 0,
+      "bounds": [
+        18,
+        12,
+        460,
+        331
+      ],
+      "area": 140998,
+      "counts": {
+        "StoneCliffs00__M_DO_Striated": 87319,
+        "DP | West strata__M_DO_Striated": 30078,
+        "GroundLand00__M_DO_Striated": 21052,
+        "GroundLand00__M_DP_Bank_TerrainEast": 1743,
+        "DP | Shelves__M_DO_Striated": 649,
+        "DP | Shelves__M_DP_Pigment": 157
+      },
+      "close30mm": 1225,
+      "valid": 102376,
+      "pearson": 0.8771,
+      "uncalibrated_pearson": -0.0207,
+      "before": 0.2022,
+      "after": -0.0075,
+      "projection": {
+        "Shoulder": 0.5713,
+        "Chalk": 0.3969,
+        "Freestone": 0.2715
+      }
+    },
+    {
+      "name": "NorthForest",
+      "roi": 1,
+      "bounds": [
+        760,
+        140,
+        1090,
+        351
+      ],
+      "area": 69630,
+      "counts": {
+        "DP | West strata__M_DO_Striated": 31236,
+        "DO | Strata__M_DO_Striated": 17337,
+        "GroundLand00__M_DP_Bank_TerrainEast": 10527,
+        "GroundLand00__M_DO_Striated": 5802,
+        "StoneCliffs00__M_DO_Striated": 4728
+      },
+      "close30mm": 221,
+      "valid": 31531,
+      "pearson": 0.8253,
+      "uncalibrated_pearson": 0.0172,
+      "before": 0.2684,
+      "after": -0.0096,
+      "projection": {
+        "Shoulder": 0.5379,
+        "Chalk": 0.352,
+        "Freestone": 0.3008
+      }
+    },
+    {
+      "name": "08_TwinArch",
+      "roi": 0,
+      "bounds": [
+        6,
+        375,
+        482,
+        846
+      ],
+      "area": 224196,
+      "counts": {
+        "DKHeadland__M_DL_Riven": 224196
+      },
+      "close30mm": 77
+    },
+    {
+      "name": "08_TwinArch",
+      "roi": 1,
+      "bounds": [
+        1104,
+        460,
+        1534,
+        783
+      ],
+      "area": 138890,
+      "counts": {
+        "DKHeadland__M_DL_Riven": 132106,
+        "DKHeadland__M_DK_ShelvedGneiss": 3829,
+        "GroundLand00__M_DO_Striated": 2916,
+        "GroundLand00__M_DP_Bank_TerrainWest": 39
+      },
+      "close30mm": 1149
+    }
+  ],
+  "calibration": [
+    {
+      "name": "FarmBack",
+      "tanScale": 1.0,
+      "columns": 103,
+      "median_abs_px": 73.0
+    },
+    {
+      "name": "FarmBack",
+      "tanScale": 1.3333333333333333,
+      "columns": 140,
+      "median_abs_px": 1.0
+    },
+    {
+      "name": "29_Meadow",
+      "tanScale": 1.0,
+      "columns": 40,
+      "median_abs_px": 24.0
+    },
+    {
+      "name": "29_Meadow",
+      "tanScale": 1.3333333333333333,
+      "columns": 58,
+      "median_abs_px": 1.0
+    }
+  ],
+  "geometry": {
+    "GroundLand00": {
+      "duplicate_faces": 0,
+      "visible_duplicates": 0,
+      "normal_magnitude": [
+        0.999999791056729,
+        1.0000002204880893
+      ]
+    },
+    "GroundLand01": {
+      "duplicate_faces": 0,
+      "visible_duplicates": 0,
+      "normal_magnitude": [
+        0.9999997985483705,
+        1.00000020315461
+      ]
+    },
+    "StoneCliffs00": {
+      "duplicate_faces": 0,
+      "visible_duplicates": 0,
+      "normal_magnitude": [
+        0.9999997768338333,
+        1.0000002102292629
+      ]
+    },
+    "DO | Strata": {
+      "duplicate_faces": 10,
+      "visible_duplicates": 0,
+      "normal_magnitude": [
+        0.9999998004346208,
+        1.0000002114856705
+      ]
+    },
+    "DP | West strata": {
+      "duplicate_faces": 0,
+      "visible_duplicates": 0,
+      "normal_magnitude": [
+        0.9999997947638455,
+        1.0000002019417107
+      ]
+    },
+    "DKHeadland": {
+      "duplicate_faces": 0,
+      "visible_duplicates": 0,
+      "normal_magnitude": [
+        0.9999997635110675,
+        1.00000022294204
+      ]
+    }
+  },
+  "chapel": {
+    "DJ_ChapelLedge": {
+      "roi": [
+        188,
+        310,
+        688,
+        619
+      ],
+      "rays": 154500,
+      "riven": 154500,
+      "thin3cm": 174,
+      "valid": 104418,
+      "source": {
+        "dry": 0.2668,
+        "prior": 0.3892,
+        "combined": 0.4729
+      },
+      "flip": {
+        "dry": -0.0007,
+        "prior": -0.0079,
+        "combined": -0.0069
+      }
+    },
+    "DL_CliffRoots": {
+      "roi": [
+        53,
+        135,
+        548,
+        556
+      ],
+      "rays": 208395,
+      "riven": 208395,
+      "thin3cm": 73,
+      "valid": 190667,
+      "source": {
+        "dry": 0.0356,
+        "prior": 0.1265,
+        "combined": 0.1091
+      },
+      "flip": {
+        "dry": 0.0052,
+        "prior": 0.0003,
+        "combined": 0.0044
+      }
+    },
+    "08_TwinArch": {
+      "roi": [
+        31,
+        437,
+        392,
+        798
+      ],
+      "rays": 130321,
+      "riven": 130321,
+      "thin3cm": 2,
+      "valid": 99902,
+      "source": {
+        "dry": 0.2063,
+        "prior": 0.2934,
+        "combined": 0.3594
+      },
+      "flip": {
+        "dry": 0.0005,
+        "prior": 0.0092,
+        "combined": 0.0069
+      }
+    },
+    "DI_PierShoe": {
+      "roi": [
+        135,
+        196,
+        478,
+        481
+      ],
+      "rays": 97755,
+      "riven": 97755,
+      "thin3cm": 0,
+      "valid": 87721,
+      "source": {
+        "dry": 0.1873,
+        "prior": 0.304,
+        "combined": 0.3425
+      },
+      "flip": {
+        "dry": 0.0056,
+        "prior": 0.0004,
+        "combined": 0.0049
+      }
+    }
+  },
+  "files": [
+    "Inputs.json",
+    "HitMap.json",
+    "Calibration.json",
+    "Geometry.json",
+    "Signal.json",
+    "ByAsset.csv",
+    "PlateSignal.json"
+  ],
+  "reproduction": [
+    "Blender -b --factory-startup --python-exit-code 1 -P <script>.py in sequence: hit, rays, frames, plates, shape",
+    "Python with NumPy: phase_test.py, check_plates.py, contrast.py, report.py. Inputs unchanged in the original evidence directory."
+  ],
+  "rgb_twin_check": {
+    "shape": [
+      1024,
+      1024,
+      3
+    ],
+    "Freestone_minus_Shoulder": [
+      28,
+      19,
+      15
+    ],
+    "mismatches": 0
+  },
+  "shader_ablated": "-.29*feather+.135*fleck"
+}

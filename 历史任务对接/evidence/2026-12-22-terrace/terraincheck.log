@@ -1,0 +1,15 @@
+00:05.797  blend            | Read blend: "F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\Headlands.blend"
+ground 347680 changed 40016 same xy True
+anchor 36 5 Coast 96.0
+anchor 23 52 Coast 83.9
+anchor 65 110 Coast 74.0
+anchor 5 101 Coast 69.0
+['Coast', 'Plane', '01 | Coastal buttresses', '02 | Split spurs', '03 | Ledges', '04 | Approach']
+01 | Coastal buttresses 76 floating 0 all vertices buried 2
+02 | Split spurs 219 floating 0 all vertices buried 9
+03 | Ledges 396 floating 0 all vertices buried 18
+04 | Approach 14 floating 0 all vertices buried 0
+PASS
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

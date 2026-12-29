@@ -1,0 +1,37 @@
+00:01.610  blend            | Read blend: "F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\B_Town.blend"
+0 Main 49.23 0 dz 0.08 obstacles 0 []
+1 Lane 50.98 0 dz 0.05 obstacles 0 []
+2 Lane 49.98 0 dz 0.0 obstacles 0 []
+3 Lower 25.04 0 dz 0.07 obstacles 0 []
+4 Lower 28.32 0 dz 0.06 obstacles 0 []
+5 Upper 17.86 0 dz 0.02 obstacles 0 []
+6 Alley 22.1 0 dz 0.0 obstacles 0 []
+7 Lower 42.52 0 dz 0.12 obstacles 0 []
+8 Alley 22.3 0 dz 0.03 obstacles 0 []
+9 Alley 13.11 0 dz 0.0 obstacles 0 []
+10 Upper 20.25 0 dz 0.04 obstacles 0 []
+11 Upper 8.06 0 dz 0.0 obstacles 0 []
+12 Road 13.0 0 dz 0.03 obstacles 0 []
+full_entry 76.45 0 dz 0.13 obstacles 0 []
+rise 35.15 0 dz 0.17 obstacles 0 []
+loop 84.62 0 dz 0.17 obstacles 0 []
+Gate_to_tree 54.23 0 dz 0.08 obstacles 0 []
+board 12.89 0 dz 0.0 obstacles 0 []
+Tavern 16.13 0 dz 0.02 obstacles 0 []
+lots 26
+gate clearance at 85 153 5.24
+gate clearance at 87 153 5.24
+gate clearance at 89 153 5.24
+gate clearance at 85 154 5.24
+gate clearance at 87 154 5.24
+gate clearance at 89 154 5.24
+gate clearance at 85 155 5.24
+gate clearance at 87 155 5.24
+gate clearance at 89 155 5.24
+gate clearance at 85 156 5.2
+gate clearance at 87 156 5.2
+gate clearance at 89 156 5.2
+square m2 421.0
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

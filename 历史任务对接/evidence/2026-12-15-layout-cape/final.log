@@ -1,0 +1,21 @@
+<string>:17: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+00:34.000  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-15-layout-cape\bare-bay.jpg'
+00:43.156  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-15-layout-cape\bay.jpg'
+00:52.984  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-15-layout-cape\path.jpg'
+01:03.266  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-15-layout-cape\route.jpg'
+01:13.766  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-15-layout-cape\meadow.jpg'
+F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-15-layout-cape\scene.py:103: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  S.world.use_nodes=True
+01:23.531  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-15-layout-cape\oblique.jpg'
+01:33.266  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-15-layout-cape\plan.jpg'
+01:43.141  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-15-layout-cape\ahead.jpg'
+01:52.875  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-15-layout-cape\lookback.jpg'
+02:03.063  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-15-layout-cape\across.jpg'
+02:13.078  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-15-layout-cape\flower.jpg'
+02:23.078  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-15-layout-cape\cape.jpg'
+02:32.797  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-15-layout-cape\spine.jpg'
+Woodland stems 253
+Info: Saved as "CapeRidge.blend"
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

@@ -1,0 +1,172 @@
+{
+  "batches": [
+    {
+      "file": "FoliageGardens00.fbx",
+      "source": 360000,
+      "kept": 342704,
+      "removed": 17296,
+      "removed_per_tree": {
+        "BV Flora | Golden linden": 13528,
+        "BV Flora | Italian cypress": 628,
+        "BV Flora | Italian cypress.001": 628,
+        "BV Flora | Italian cypress.002": 628,
+        "BV Flora | Italian cypress.003": 628,
+        "BV Flora | Italian cypress.004": 628,
+        "BV Flora | Italian cypress.005": 628
+      },
+      "source_sha256": "84a80d8221ed9037a5da08b30accbc528b933422b93fc6b9f6d304cf0f397882",
+      "sha256": "9387402c653fa1f177b8be0253c7271f8dac5eba25c32784a869c4d816be7823",
+      "slots": [
+        "Leaves"
+      ]
+    },
+    {
+      "file": "FoliageGardens01.fbx",
+      "source": 360000,
+      "kept": 342076,
+      "removed": 17924,
+      "removed_per_tree": {
+        "BX Flora | Golden linden": 13528,
+        "BX Flora | Italian cypress.011": 628,
+        "BX Flora | Italian cypress.012": 628,
+        "BX Flora | Italian cypress.013": 628,
+        "BX Flora | Italian cypress.014": 628,
+        "BX Flora | Italian cypress.015": 628,
+        "BX Flora | Italian cypress.016": 628,
+        "BX Flora | Italian cypress.019": 628
+      },
+      "source_sha256": "fc85aa842b0e09484f7b5ebdbddc3a5b4ec648c18432d72968eaeca157ef2bff",
+      "sha256": "482e829764e0d99a13c52ac38389f561bad213c048364dfa396e6b42cf83c4f3",
+      "slots": [
+        "Leaves"
+      ]
+    },
+    {
+      "file": "FoliageGardens02.fbx",
+      "source": 235124,
+      "kept": 235124,
+      "removed": 0,
+      "source_sha256": "312f5eec34549ec2068dad5f43e6d54c8fccfab74c9e37cb5b980faf15d6b898",
+      "sha256": "312f5eec34549ec2068dad5f43e6d54c8fccfab74c9e37cb5b980faf15d6b898",
+      "slots": [
+        "Leaves"
+      ]
+    },
+    {
+      "file": "DecoGrove00.fbx",
+      "source": 230000,
+      "kept": 156000,
+      "removed": 74000,
+      "removed_per_tree": {
+        "BV Flora | Golden linden": 15680,
+        "BV Flora | Italian cypress": 3280,
+        "BV Flora | Italian cypress.001": 3280,
+        "BV Flora | Italian cypress.002": 3280,
+        "BV Flora | Italian cypress.003": 3280,
+        "BV Flora | Italian cypress.004": 3280,
+        "BV Flora | Italian cypress.005": 3280,
+        "BX Flora | Golden linden": 15680,
+        "BX Flora | Italian cypress.011": 3280,
+        "BX Flora | Italian cypress.012": 3280,
+        "BX Flora | Italian cypress.013": 3280,
+        "BX Flora | Italian cypress.014": 3280,
+        "BX Flora | Italian cypress.015": 3280,
+        "BX Flora | Italian cypress.016": 3280,
+        "BX Flora | Italian cypress.019": 3280
+      },
+      "source_sha256": "d2c25fd26a980b9343219f93e7610b633d9bfac3a380b7c35d001b90b2747084",
+      "sha256": "a055c8b32976219d0fa54cedf4757bc40421a80b12dc3e4fe00c36a5228f561e",
+      "slots": [
+        "DHLeaf"
+      ]
+    },
+    {
+      "file": "DecoGrove01.fbx",
+      "source": 80134,
+      "kept": 80134,
+      "removed": 0,
+      "source_sha256": "0f59fb7a3c87009d62af0a745de7ece5e4f372c497545e49c13fc309a1bcd970",
+      "sha256": "0f59fb7a3c87009d62af0a745de7ece5e4f372c497545e49c13fc309a1bcd970",
+      "slots": [
+        "DHLeaf"
+      ]
+    },
+    {
+      "file": "DICanopy.fbx",
+      "source": 103272,
+      "kept": 48648,
+      "removed": 54624,
+      "removed_per_tree": {
+        "BV Flora | Golden linden": 14352,
+        "BV Flora | Italian cypress": 1512,
+        "BV Flora | Italian cypress.001": 1512,
+        "BV Flora | Italian cypress.002": 2304,
+        "BV Flora | Italian cypress.003": 1512,
+        "BX Flora | Golden linden": 26184,
+        "BX Flora | Italian cypress.011": 960,
+        "BX Flora | Italian cypress.012": 960,
+        "BX Flora | Italian cypress.015": 2304,
+        "BX Flora | Italian cypress.016": 1512,
+        "BX Flora | Italian cypress.019": 1512
+      },
+      "source_sha256": "a7ed4cf7a3679e05a1a78b9fd0703cb7fdb143a730a75f7f2dcd369a8a4c2e44",
+      "sha256": "57a818d12e1983d014b3138bb3c94ae29e3014c6a3cdb40728271f2e4746b64f",
+      "slots": [
+        "LeafDeep",
+        "LeafMid",
+        "LeafLight",
+        "LeafSun",
+        "Branch"
+      ]
+    }
+  ],
+  "parts": {
+    "base": {
+      "BV Flora | Golden linden": 13528,
+      "BV Flora | Italian cypress": 628,
+      "BV Flora | Italian cypress.001": 628,
+      "BV Flora | Italian cypress.002": 628,
+      "BV Flora | Italian cypress.003": 628,
+      "BV Flora | Italian cypress.004": 628,
+      "BV Flora | Italian cypress.005": 628,
+      "BX Flora | Golden linden": 13528,
+      "BX Flora | Italian cypress.011": 628,
+      "BX Flora | Italian cypress.012": 628,
+      "BX Flora | Italian cypress.013": 628,
+      "BX Flora | Italian cypress.014": 628,
+      "BX Flora | Italian cypress.015": 628,
+      "BX Flora | Italian cypress.016": 628,
+      "BX Flora | Italian cypress.019": 628
+    },
+    "dh": {
+      "BV Flora | Golden linden": 15680,
+      "BV Flora | Italian cypress": 3280,
+      "BV Flora | Italian cypress.001": 3280,
+      "BV Flora | Italian cypress.002": 3280,
+      "BV Flora | Italian cypress.003": 3280,
+      "BV Flora | Italian cypress.004": 3280,
+      "BV Flora | Italian cypress.005": 3280,
+      "BX Flora | Golden linden": 15680,
+      "BX Flora | Italian cypress.011": 3280,
+      "BX Flora | Italian cypress.012": 3280,
+      "BX Flora | Italian cypress.013": 3280,
+      "BX Flora | Italian cypress.014": 3280,
+      "BX Flora | Italian cypress.015": 3280,
+      "BX Flora | Italian cypress.016": 3280,
+      "BX Flora | Italian cypress.019": 3280
+    },
+    "di": {
+      "BV Flora | Golden linden": 14352,
+      "BV Flora | Italian cypress": 1512,
+      "BV Flora | Italian cypress.001": 1512,
+      "BV Flora | Italian cypress.002": 2304,
+      "BV Flora | Italian cypress.003": 1512,
+      "BX Flora | Golden linden": 26184,
+      "BX Flora | Italian cypress.011": 960,
+      "BX Flora | Italian cypress.012": 960,
+      "BX Flora | Italian cypress.015": 2304,
+      "BX Flora | Italian cypress.016": 1512,
+      "BX Flora | Italian cypress.019": 1512
+    }
+  }
+}

@@ -1,0 +1,46 @@
+00:04.719  blend            | Read blend: "F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\C_Town.blend"
+0 Main 49.23 0 dz 0.08 obstacles 0 []
+1 Lane 50.98 0 dz 0.05 obstacles 0 []
+2 Lane 49.98 0 dz 0.0 obstacles 0 []
+3 Lower 25.04 0 dz 0.07 obstacles 0 []
+4 Lower 28.32 0 dz 0.04 obstacles 0 []
+5 Upper 17.86 0 dz 0.03 obstacles 0 []
+6 Alley 22.1 0 dz 0.0 obstacles 0 []
+7 Lower 42.52 0 dz 0.04 obstacles 0 []
+8 Alley 22.3 0 dz 0.03 obstacles 0 []
+9 Alley 13.11 0 dz 0.0 obstacles 0 []
+10 Upper 20.25 0 dz 0.11 obstacles 0 []
+11 Upper 8.06 0 dz 0.0 obstacles 0 []
+12 Back 62.01 0 dz 0.05 obstacles 0 []
+13 Back 33.51 0 dz 0.04 obstacles 0 []
+14 Back 12.62 0 dz 0.06 obstacles 0 []
+15 Cliff 11.0 0 dz 0.02 obstacles 0 []
+16 Cliff 20.06 0 dz 0.03 obstacles 0 []
+17 Road 13.0 0 dz 0.03 obstacles 0 []
+full_entry 76.45 0 dz 0.15 obstacles 0 []
+rise 35.15 0 dz 0.17 obstacles 0 []
+loop 84.62 0 dz 0.21 obstacles 0 []
+Gate_to_tree 54.23 0 dz 0.08 obstacles 0 []
+board 12.89 0 dz 0.0 obstacles 0 []
+Tavern 16.13 0 dz 0.02 obstacles 0 []
+lots 26
+rear lane 31.86 0 dz 0.04 obstacles 0 []
+upper to chapel 132.03 0 dz 0.18 obstacles 0 []
+view 21.16 0 dz 0.19 obstacles 0 []
+rear door 11.97 0 dz 0.06 obstacles 0 []
+side return 45.77 0 dz 0.21 obstacles 0 []
+tavern loop 69.09 0 dz 0.12 obstacles 0 []
+cross lane 53.0 0 dz 0.17 obstacles 0 []
+gallery 8.4 0 dz 0.01 obstacles 0 []
+grade 65 110 74.0
+grade 5 101 78.5
+grade 23 52 83.9
+grade 36 5 96.0
+grade -11 100 78.5
+grade -16 100 66.5
+grade -19 100 57.17
+grade 61 29 85.0
+saved project F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\C_Town.blend
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

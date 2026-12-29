@@ -1,0 +1,133 @@
+{
+  "check": "two LOD projected disc envelopes against exact authored lane and survey polyline segments; values > 5 metres capped",
+  "groups": {
+    "DPVerge01": {
+      "plants": 704,
+      "road_edge_lower_bound_m": 0.08961214165880198,
+      "active_paths_lower_bound_m": 1.5662745239751075,
+      "reserve_margin_lower_bound_m": 0.3781914149895582,
+      "max_plant_radius_m": 0.32644160226758656
+    },
+    "DPVerge02": {
+      "plants": 1967,
+      "road_edge_lower_bound_m": 0.09178148621015352,
+      "active_paths_lower_bound_m": 1.9597438224613002,
+      "reserve_margin_lower_bound_m": 998.6346445217457,
+      "max_plant_radius_m": 0.3653554782542371
+    },
+    "DPVerge03": {
+      "plants": 1131,
+      "road_edge_lower_bound_m": 0.08114053075425309,
+      "active_paths_lower_bound_m": 2.0311390948781165,
+      "reserve_margin_lower_bound_m": 998.5815739197803,
+      "max_plant_radius_m": 0.41842608021968336
+    },
+    "DPVerge04": {
+      "plants": 2566,
+      "road_edge_lower_bound_m": 0.07950053423084909,
+      "active_paths_lower_bound_m": 4.566260840324313,
+      "reserve_margin_lower_bound_m": 998.5662608403243,
+      "max_plant_radius_m": 0.4337391596756873
+    },
+    "DPVerge05": {
+      "plants": 1558,
+      "road_edge_lower_bound_m": 0.0927658422307607,
+      "active_paths_lower_bound_m": 4.573536218731755,
+      "reserve_margin_lower_bound_m": 998.5735362187318,
+      "max_plant_radius_m": 0.4264637812682444
+    },
+    "DPVerge06": {
+      "plants": 1138,
+      "road_edge_lower_bound_m": 0.09076895768043383,
+      "active_paths_lower_bound_m": 3.3451219236523992,
+      "reserve_margin_lower_bound_m": 998.5989841717047,
+      "max_plant_radius_m": 0.40101582829524524
+    },
+    "DPVerge07": {
+      "plants": 1582,
+      "road_edge_lower_bound_m": 0.07180471663332558,
+      "active_paths_lower_bound_m": 2.1318069175533507,
+      "reserve_margin_lower_bound_m": 998.5746644817526,
+      "max_plant_radius_m": 0.4253355182473982
+    },
+    "DPVerge08": {
+      "plants": 2784,
+      "road_edge_lower_bound_m": 0.07799516911792959,
+      "active_paths_lower_bound_m": 1.9979929306526785,
+      "reserve_margin_lower_bound_m": 33.54624607906748,
+      "max_plant_radius_m": 0.44593043755553924
+    }
+  },
+  "road_segments": 8566,
+  "route_segments": 18959,
+  "road_edge_lower_bound_m": 0.07180471663332558,
+  "survey_clearance_lower_bound_m": 1.5662745239751075,
+  "reserve_margin_lower_bound_m": 0.3781914149895582,
+  "checked_stations": 13430,
+  "static_route_clear": true,
+  "water_overlap": false,
+  "root_detachments": 0,
+  "incidental_grass_contacts": [
+    {
+      "mesh": "DPVerge01",
+      "seed": 23120765,
+      "layer": "grass",
+      "location": [
+        87.13948059082031,
+        182.91702270507812,
+        64.97785949707031
+      ],
+      "edge_m": 0.34436,
+      "role": "three-dimensional grass tip only"
+    },
+    {
+      "mesh": "DPVerge01",
+      "seed": 645242532,
+      "layer": "grass",
+      "location": [
+        87.45748901367188,
+        182.5210418701172,
+        65.11810302734375
+      ],
+      "edge_m": 0.57639,
+      "role": "three-dimensional grass tip only"
+    },
+    {
+      "mesh": "DPVerge07",
+      "seed": 283709395,
+      "layer": "grass",
+      "location": [
+        139.1042022705078,
+        46.23028564453125,
+        24.226181030273438
+      ],
+      "edge_m": 3.52604,
+      "role": "three-dimensional grass tip only"
+    },
+    {
+      "mesh": "DPVerge08",
+      "seed": 346183156,
+      "layer": "grass",
+      "location": [
+        79.48030090332031,
+        229.9481201171875,
+        58.071533203125
+      ],
+      "edge_m": 0.67485,
+      "role": "three-dimensional grass tip only"
+    },
+    {
+      "mesh": "DPVerge08",
+      "seed": 481212960,
+      "layer": "grass",
+      "location": [
+        125.83133697509766,
+        246.70240783691406,
+        41.67362976074219
+      ],
+      "edge_m": 0.39914,
+      "role": "three-dimensional grass tip only"
+    }
+  ],
+  "unreal_walk_measured": false
+}

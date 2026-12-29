@@ -1,0 +1,66 @@
+{
+ "preDI": {
+  "verified": 3275,
+  "different": []
+ },
+ "DI": {
+  "verified": 310,
+  "different": []
+ },
+ "DJ": {
+  "verified": 37,
+  "different": []
+ },
+ "DK": {
+  "verified": 27,
+  "different": []
+ },
+ "DL": {
+  "verified": 15,
+  "different": []
+ },
+ "DM": {
+  "verified": 31,
+  "different": []
+ },
+ "DN": {
+  "verified": 58,
+  "different": []
+ },
+ "DO": {
+  "verified": 77,
+  "different": []
+ },
+ "DP": {
+  "verified": 60,
+  "different": []
+ },
+ "DQ": {
+  "verified": 45,
+  "different": []
+ },
+ "DR": {
+  "added": 17,
+  "bytes": 27592578,
+  "sha256": "6e1d1c09d17ff013e19c28c3f4ba54bc4f95cdd2a84403a6e69dce9d63d46ea8",
+  "files": {
+   "Content/InletDR/Data/Contour.uasset": "9fdca4edf9d0bef25b5d79598ddb8d4ccaeaf77e42c1fcc0f832b68a4c06d71b",
+   "Content/InletDR/L_Reach.umap": "e01a1ef22b4b9eb7dd4543596c6457a458a269c0fd4a7c4ea6606eb27b149514",
+   "Content/InletDR/Materials/M_DR_Channel.uasset": "5b95e3e8538f4b4facff4c6b520484dbe7803c6150e7e25a950fff626775fb08",
+   "Content/InletDR/Materials/M_DR_Gneiss.uasset": "ac8df668e1b74de3d93ba7d30589c9fa09bcddadd8c935e28c4b0407bab8d5c9",
+   "Content/InletDR/Materials/M_DR_Ledge.uasset": "d2156f897ccf687c3293beeade5796ddef3ff814803a19f5b885a509b0b554a9",
+   "Content/InletDR/Materials/M_DR_LowShrub.uasset": "347bca5e445ed4878de41959ae0f50c31a5311c7848e01e9901dfb22dd572b45",
+   "Content/InletDR/Materials/M_DR_Moss.uasset": "e7eb59e5cca1f80a31860cc9304555a165b3eb837837b7486710f0d85a7a8810",
+   "Content/InletDR/Materials/M_DR_PourCrest.uasset": "42f096cd9b588dd4031bf59d5b8309583dc1407851e54c36e4b4edc9879f2990",
+   "Content/InletDR/Materials/M_DR_PourPlume.uasset": "43b1752b5cdc11e531eced3314784b3882f1332e9351e2051f9c187c85d2a93e",
+   "Content/InletDR/Materials/M_DR_Soil_TerrainEast.uasset": "f4cda4f82efeaff92d99e12f4618bfc6c328f08206835a534a00e538e5e5785f",
+   "Content/InletDR/Materials/M_DR_Soil_TerrainWest.uasset": "d00acebc708570671631766cf6b14db7f465748ccfcd6d4bb6f2329517b7a7ac",
+   "Content/InletDR/Materials/M_DR_WashFoam.uasset": "b06cada0f5f06c1c3b7e756ab574dbbd1142b8f408543a3c8db3b4e16c181e3b",
+   "Content/InletDR/Materials/M_DR_WashSpray.uasset": "1a2e2b4915968d5ecfa8b6506913c4cd617aeb1850f8b3b395f2f23cf9532ca9",
+   "Content/InletDR/Mouth/DRMouth.uasset": "cbf4cd8bcff07f7b17099364897cf9f5d79023dfb1647c61f284f7305f91ce29",
+   "Content/InletDR/North/DRNorth.uasset": "f6b4833432bf7916591b816f80ba9e30eabfee1723c68cc8bd098db757d44ee6",
+   "Content/InletDR/West/DRFoot.uasset": "3c3ea6ee9d5fc16dc26714e7b8261ca80efd53332475769858350f0fa10e8857",
+   "Content/InletDR/West/DRSpur.uasset": "d8ec16fb0f98f53973540da4ce2e90db4905088757a2d1b56b9c662e95c0cdaf"
+  }
+ }
+}

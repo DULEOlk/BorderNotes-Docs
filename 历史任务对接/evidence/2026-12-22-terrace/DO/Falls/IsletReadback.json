@@ -1,0 +1,58 @@
+{
+  "DOIslet": {
+    "object": "DOIslet",
+    "vertices": 40046,
+    "triangles": 67552,
+    "min_normal": 0.9999997769482185,
+    "min_tangent": 0.9999998297498532,
+    "colors": "CORNER",
+    "minimumRGB": [
+      0.0,
+      0.04970657452940941,
+      0.039546236395835876,
+      1.0
+    ],
+    "maximumRGB": [
+      1.0,
+      1.0,
+      0.871367335319519,
+      1.0
+    ],
+    "original_route_probes": 1864,
+    "min_original_route_m": 68.3474349975586,
+    "vertices_at_origin": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open_edges": 0
+  },
+  "DOFringe": {
+    "object": "DOFringe",
+    "vertices": 12530,
+    "triangles": 18752,
+    "min_normal": 0.9999997913837215,
+    "min_tangent": 0.9999998462662798,
+    "colors": "CORNER",
+    "minimumRGB": [
+      0.0,
+      0.04970657452940941,
+      0.039546236395835876,
+      1.0
+    ],
+    "maximumRGB": [
+      1.0,
+      1.0,
+      0.8631573915481567,
+      1.0
+    ],
+    "original_route_probes": 1864,
+    "min_original_route_m": 67.91400146484375,
+    "vertices_at_origin": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open_edges": 0
+  }
+}

@@ -1,0 +1,637 @@
+{
+ "project": "F:\\Epic Games\\Unreal Projects\\Dispatch\\Dispatch.uproject",
+ "levels": {
+  "/Game/SolsticeDM/L_Matte": {
+   "total": 82,
+   "lighting": {
+    "exposure": 0.17000000178813934,
+    "sun": 3.5799999237060547,
+    "pitch": -58.00000000000001,
+    "yaw": 149.99999999999997,
+    "auto_exposure_method": "<AutoExposureMethod.AEM_MANUAL: 2>",
+    "dynamic_global_illumination_method": "<DynamicGlobalIlluminationMethod.SCREEN_SPACE: 2>",
+    "reflection_method": "<ReflectionMethod.SCREEN_SPACE: 2>",
+    "ambient_occlusion_intensity": "0.6000000238418579",
+    "ambient_occlusion_radius": "64.0",
+    "screen_space_reflection_quality": "50.0",
+    "bloom_intensity": "0.1899999976158142",
+    "shadow": 0.7350000143051147,
+    "spec": 0.1599999964237213,
+    "angle": 8.199999809265137,
+    "contact": 7.0,
+    "range": 31500.0,
+    "cascades": 4,
+    "Sun": [
+     3.5799999237060547,
+     255,
+     231,
+     192
+    ],
+    "CloudFill": [
+     1.149999976158142,
+     206,
+     223,
+     255
+    ],
+    "ValleyBounce": [
+     0.5600000023841858,
+     244,
+     215,
+     202
+    ],
+    "Hemispherical skylight": [
+     0.8999999761581421,
+     231,
+     225,
+     255
+    ],
+    "tone": [
+     0.550000011920929,
+     0.8799999952316284,
+     0.25999999046325684
+    ],
+    "layers": []
+   },
+   "faces": 9481125
+  },
+  "/Game/AsterDN/L_Air": {
+   "total": 82,
+   "lighting": {
+    "exposure": 0.17000000178813934,
+    "sun": 4.139999866485596,
+    "pitch": -58.00000000000001,
+    "yaw": 149.99999999999997,
+    "auto_exposure_method": "<AutoExposureMethod.AEM_MANUAL: 2>",
+    "dynamic_global_illumination_method": "<DynamicGlobalIlluminationMethod.SCREEN_SPACE: 2>",
+    "reflection_method": "<ReflectionMethod.SCREEN_SPACE: 2>",
+    "ambient_occlusion_intensity": "0.6000000238418579",
+    "ambient_occlusion_radius": "64.0",
+    "screen_space_reflection_quality": "50.0",
+    "bloom_intensity": "0.28999999165534973",
+    "shadow": 0.8500000238418579,
+    "spec": 0.1599999964237213,
+    "angle": 8.199999809265137,
+    "contact": 7.0,
+    "range": 31500.0,
+    "cascades": 4,
+    "Sun": [
+     4.139999866485596,
+     255,
+     237,
+     204
+    ],
+    "CloudFill": [
+     1.0800000429153442,
+     192,
+     218,
+     255
+    ],
+    "ValleyBounce": [
+     0.6499999761581421,
+     255,
+     214,
+     178
+    ],
+    "Hemispherical skylight": [
+     0.800000011920929,
+     214,
+     231,
+     255
+    ],
+    "tone": [
+     0.4749999940395355,
+     0.8500000238418579,
+     0.28600001335144043
+    ],
+    "layers": [
+     "/Game/AsterDN/Materials/M_DN_Atmosphere.M_DN_Atmosphere"
+    ]
+   },
+   "faces": 9481125
+  },
+  "/Game/AsterDN/L_Garden": {
+   "total": 84,
+   "lighting": {
+    "exposure": 0.17000000178813934,
+    "sun": 3.5799999237060547,
+    "pitch": -58.00000000000001,
+    "yaw": 149.99999999999997,
+    "auto_exposure_method": "<AutoExposureMethod.AEM_MANUAL: 2>",
+    "dynamic_global_illumination_method": "<DynamicGlobalIlluminationMethod.SCREEN_SPACE: 2>",
+    "reflection_method": "<ReflectionMethod.SCREEN_SPACE: 2>",
+    "ambient_occlusion_intensity": "0.6000000238418579",
+    "ambient_occlusion_radius": "64.0",
+    "screen_space_reflection_quality": "50.0",
+    "bloom_intensity": "0.1899999976158142",
+    "shadow": 0.7350000143051147,
+    "spec": 0.1599999964237213,
+    "angle": 8.199999809265137,
+    "contact": 7.0,
+    "range": 31500.0,
+    "cascades": 4,
+    "Sun": [
+     3.5799999237060547,
+     255,
+     231,
+     192
+    ],
+    "CloudFill": [
+     1.149999976158142,
+     206,
+     223,
+     255
+    ],
+    "ValleyBounce": [
+     0.5600000023841858,
+     244,
+     215,
+     202
+    ],
+    "Hemispherical skylight": [
+     0.8999999761581421,
+     231,
+     225,
+     255
+    ],
+    "tone": [
+     0.550000011920929,
+     0.8799999952316284,
+     0.25999999046325684
+    ],
+    "layers": []
+   },
+   "faces": 9244460
+  },
+  "/Game/AsterDN/L_Day": {
+   "total": 84,
+   "lighting": {
+    "exposure": 0.17000000178813934,
+    "sun": 4.139999866485596,
+    "pitch": -58.00000000000001,
+    "yaw": 149.99999999999997,
+    "auto_exposure_method": "<AutoExposureMethod.AEM_MANUAL: 2>",
+    "dynamic_global_illumination_method": "<DynamicGlobalIlluminationMethod.SCREEN_SPACE: 2>",
+    "reflection_method": "<ReflectionMethod.SCREEN_SPACE: 2>",
+    "ambient_occlusion_intensity": "0.6000000238418579",
+    "ambient_occlusion_radius": "64.0",
+    "screen_space_reflection_quality": "50.0",
+    "bloom_intensity": "0.28999999165534973",
+    "shadow": 0.8500000238418579,
+    "spec": 0.1599999964237213,
+    "angle": 8.199999809265137,
+    "contact": 7.0,
+    "range": 31500.0,
+    "cascades": 4,
+    "Sun": [
+     4.139999866485596,
+     255,
+     237,
+     204
+    ],
+    "CloudFill": [
+     1.0800000429153442,
+     192,
+     218,
+     255
+    ],
+    "ValleyBounce": [
+     0.6499999761581421,
+     255,
+     214,
+     178
+    ],
+    "Hemispherical skylight": [
+     0.800000011920929,
+     214,
+     231,
+     255
+    ],
+    "tone": [
+     0.4749999940395355,
+     0.8500000238418579,
+     0.28600001335144043
+    ],
+    "layers": [
+     "/Game/AsterDN/Materials/M_DN_Atmosphere.M_DN_Atmosphere"
+    ]
+   },
+   "faces": 9244460
+  },
+  "/Game/AsterDN/L_Stamp": {
+   "total": 84,
+   "lighting": {
+    "exposure": 0.17000000178813934,
+    "sun": 4.139999866485596,
+    "pitch": -58.00000000000001,
+    "yaw": 149.99999999999997,
+    "auto_exposure_method": "<AutoExposureMethod.AEM_MANUAL: 2>",
+    "dynamic_global_illumination_method": "<DynamicGlobalIlluminationMethod.SCREEN_SPACE: 2>",
+    "reflection_method": "<ReflectionMethod.SCREEN_SPACE: 2>",
+    "ambient_occlusion_intensity": "0.6000000238418579",
+    "ambient_occlusion_radius": "64.0",
+    "screen_space_reflection_quality": "50.0",
+    "bloom_intensity": "0.28999999165534973",
+    "shadow": 0.8500000238418579,
+    "spec": 0.1599999964237213,
+    "angle": 8.199999809265137,
+    "contact": 7.0,
+    "range": 31500.0,
+    "cascades": 4,
+    "Sun": [
+     4.139999866485596,
+     255,
+     237,
+     204
+    ],
+    "CloudFill": [
+     1.0800000429153442,
+     192,
+     218,
+     255
+    ],
+    "ValleyBounce": [
+     0.6499999761581421,
+     255,
+     214,
+     178
+    ],
+    "Hemispherical skylight": [
+     0.800000011920929,
+     214,
+     231,
+     255
+    ],
+    "tone": [
+     0.4749999940395355,
+     0.8500000238418579,
+     0.28600001335144043
+    ],
+    "layers": [
+     "/Game/AsterDN/Materials/M_DN_Atmosphere.M_DN_Atmosphere"
+    ]
+   },
+   "faces": 9244460
+  },
+  "/Game/AsterDN/L_Cape": {
+   "total": 84,
+   "lighting": {
+    "exposure": 0.17000000178813934,
+    "sun": 4.139999866485596,
+    "pitch": -58.00000000000001,
+    "yaw": 149.99999999999997,
+    "auto_exposure_method": "<AutoExposureMethod.AEM_MANUAL: 2>",
+    "dynamic_global_illumination_method": "<DynamicGlobalIlluminationMethod.SCREEN_SPACE: 2>",
+    "reflection_method": "<ReflectionMethod.SCREEN_SPACE: 2>",
+    "ambient_occlusion_intensity": "0.6000000238418579",
+    "ambient_occlusion_radius": "64.0",
+    "screen_space_reflection_quality": "50.0",
+    "bloom_intensity": "0.28999999165534973",
+    "shadow": 0.8500000238418579,
+    "spec": 0.1599999964237213,
+    "angle": 8.199999809265137,
+    "contact": 7.0,
+    "range": 31500.0,
+    "cascades": 4,
+    "Sun": [
+     4.139999866485596,
+     255,
+     237,
+     204
+    ],
+    "CloudFill": [
+     1.0800000429153442,
+     192,
+     218,
+     255
+    ],
+    "ValleyBounce": [
+     0.6499999761581421,
+     255,
+     214,
+     178
+    ],
+    "Hemispherical skylight": [
+     0.800000011920929,
+     214,
+     231,
+     255
+    ],
+    "tone": [
+     0.4749999940395355,
+     0.8500000238418579,
+     0.28600001335144043
+    ],
+    "layers": [
+     "/Game/AsterDN/Materials/M_DN_AtmosphereHigh.M_DN_AtmosphereHigh"
+    ]
+   },
+   "faces": 9244460
+  }
+ },
+ "surfaceBindings": 131,
+ "planting": {
+  "FoliageRoad02": {
+   "lods": [
+    357340
+   ],
+   "shadow": true,
+   "path": "/Game/AsterDN/Meadow/Trim/FoliageRoad02.FoliageRoad02",
+   "count": 357340,
+   "materials": [
+    "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_Leaves.M_Leaves"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "FoliageRoad04": {
+   "lods": [
+    226418
+   ],
+   "shadow": true,
+   "path": "/Game/AsterDN/Meadow/Trim/FoliageRoad04.FoliageRoad04",
+   "count": 226418,
+   "materials": [
+    "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_Leaves.M_Leaves"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "FoliageMeadow00": {
+   "lods": [
+    63859
+   ],
+   "shadow": true,
+   "path": "/Game/AsterDN/Meadow/Trim/FoliageMeadow00.FoliageMeadow00",
+   "count": 63859,
+   "materials": [
+    "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_Leaves.M_Leaves"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "FoliageMeadow01": {
+   "lods": [
+    6699
+   ],
+   "shadow": true,
+   "path": "/Game/AsterDN/Meadow/Trim/FoliageMeadow01.FoliageMeadow01",
+   "count": 6699,
+   "materials": [
+    "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_Leaves.M_Leaves"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "FoliageWild00": {
+   "lods": [
+    320030
+   ],
+   "shadow": true,
+   "path": "/Game/AsterDN/Trees/Trim/FoliageWild00.FoliageWild00",
+   "count": 320030,
+   "materials": [
+    "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_Leaves.M_Leaves"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DJLinden7": {
+   "lods": [
+    15802,
+    2712
+   ],
+   "shadow": true,
+   "path": "/Game/AsterDN/Trees/DNLinden.DNLinden",
+   "count": 15802,
+   "materials": [
+    "/Game/AsterDN/Materials/M_DN_Bark.M_DN_Bark",
+    "/Game/AsterDN/Materials/M_DN_Crown.M_DN_Crown"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    6100.0,
+    -10800.0,
+    7457.0,
+    0.0,
+    -75.0,
+    0.0,
+    0.96133,
+    0.96133,
+    1.00399
+   ]
+  },
+  "DN | Wildflower slope": {
+   "lods": [
+    296350,
+    74126
+   ],
+   "shadow": true,
+   "path": "/Game/AsterDN/Meadow/DNMeadow.DNMeadow",
+   "count": 296350,
+   "materials": [
+    "/Game/AsterDN/Materials/M_DN_DNGrass.M_DN_DNGrass",
+    "/Game/AsterDN/Materials/M_DN_DNPetal.M_DN_DNPetal",
+    "/Game/AsterDN/Materials/M_DN_DNStem.M_DN_DNStem"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  "DN | Hill orchard": {
+   "lods": [
+    10296,
+    1948
+   ],
+   "shadow": true,
+   "path": "/Game/AsterDN/Trees/DNGale.DNGale",
+   "count": 10296,
+   "materials": [
+    "/Game/AsterDN/Materials/M_DN_Bark.M_DN_Bark",
+    "/Game/AsterDN/Materials/M_DN_Crown.M_DN_Crown"
+   ],
+   "collision": "NoCollision",
+   "placement": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ },
+ "matchedLightOnly": 81,
+ "matchedArtOnly": 83,
+ "capeMaterials": {
+  "GroundLand00": [
+   0,
+   2,
+   3,
+   4
+  ],
+  "GroundLand01": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "StoneGate00": [
+   0,
+   1
+  ],
+  "WallsFarm00": [
+   0
+  ],
+  "WaterSea00": [
+   0
+  ],
+  "WaterStreams00": [
+   0,
+   3,
+   4,
+   5
+  ],
+  "FoliageTree00": [
+   0
+  ],
+  "FoliageTree01": [
+   0
+  ],
+  "FoliageTree02": [
+   0
+  ],
+  "FoliageWild01": [
+   0
+  ],
+  "FoliageWild02": [
+   0
+  ],
+  "DICascade": [
+   0,
+   2,
+   3,
+   4
+  ]
+ },
+ "audits": {
+  "/Game/AsterDN/L_Cape": {
+   "lods": [
+    70314,
+    13567
+   ],
+   "transition": [
+    1.0,
+    0.4699999988079071
+   ],
+   "total": 5807,
+   "floors": 2781,
+   "bedrock_overlap": [],
+   "clearance": [],
+   "no_floor": [],
+   "arch_blocked": [],
+   "arch_rays": 24,
+   "pierRays": 357,
+   "pierOnBedrock": 357
+  },
+  "/Game/AsterDN/L_Day": {
+   "lods": [
+    70314,
+    13567
+   ],
+   "transition": [
+    1.0,
+    0.4699999988079071
+   ],
+   "total": 5807,
+   "floors": 2781,
+   "bedrock_overlap": [],
+   "clearance": [],
+   "no_floor": [],
+   "arch_blocked": [],
+   "arch_rays": 24,
+   "pierRays": 357,
+   "pierOnBedrock": 357
+  },
+  "/Game/AsterDN/L_Garden": {
+   "lods": [
+    70314,
+    13567
+   ],
+   "transition": [
+    1.0,
+    0.4699999988079071
+   ],
+   "total": 5807,
+   "floors": 2781,
+   "bedrock_overlap": [],
+   "clearance": [],
+   "no_floor": [],
+   "arch_blocked": [],
+   "arch_rays": 24,
+   "pierRays": 357,
+   "pierOnBedrock": 357
+  }
+ }
+}

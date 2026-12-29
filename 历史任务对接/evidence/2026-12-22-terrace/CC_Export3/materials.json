@@ -1,0 +1,94 @@
+{
+  "Terrain": {
+    "base": "#c6a378",
+    "roughness": 0.81,
+    "albedo": "Terrain_BC.png",
+    "normal": "Terrain_N.png",
+    "rough": "Terrain_R.png"
+  },
+  "Rock": {
+    "base": "#857967",
+    "roughness": 0.81,
+    "albedo": "Rock_BC.png",
+    "normal": "Rock_N.png",
+    "rough": "Rock_R.png"
+  },
+  "Grass": {
+    "base": "#7b873c",
+    "roughness": 0.81,
+    "albedo": "Grass_BC.png",
+    "normal": "Grass_N.png",
+    "rough": "Grass_R.png"
+  },
+  "Dirt": {
+    "base": "#b99466",
+    "roughness": 0.81,
+    "albedo": "Dirt_BC.png",
+    "normal": "Dirt_N.png",
+    "rough": "Dirt_R.png"
+  },
+  "Leaves": {
+    "base": "#ffffff",
+    "roughness": 0.81
+  },
+  "Cream": {
+    "base": "#f1dfbf",
+    "roughness": 0.81
+  },
+  "Ashlar": {
+    "base": "#cdb99a",
+    "roughness": 0.81
+  },
+  "Coping": {
+    "base": "#eed7b2",
+    "roughness": 0.81
+  },
+  "Masonry": {
+    "base": "#ae997a",
+    "roughness": 0.81
+  },
+  "Paving": {
+    "base": "#d6c3a9",
+    "roughness": 0.81
+  },
+  "Limewash": {
+    "base": "#e6cdaa",
+    "roughness": 0.81
+  },
+  "Slate": {
+    "base": "#34516a",
+    "roughness": 0.81
+  },
+  "SlateLight": {
+    "base": "#466780",
+    "roughness": 0.81
+  },
+  "Terracotta": {
+    "base": "#b45b34",
+    "roughness": 0.81
+  },
+  "Brick": {
+    "base": "#9f4b2b",
+    "roughness": 0.81
+  },
+  "Oak": {
+    "base": "#865037",
+    "roughness": 0.81
+  },
+  "Eaves": {
+    "base": "#50301e",
+    "roughness": 0.81
+  },
+  "Shutters": {
+    "base": "#275347",
+    "roughness": 0.81
+  },
+  "Metal": {
+    "base": "#363438",
+    "roughness": 0.43
+  },
+  "Lantern": {
+    "base": "#ffb355",
+    "roughness": 0.81
+  }
+}

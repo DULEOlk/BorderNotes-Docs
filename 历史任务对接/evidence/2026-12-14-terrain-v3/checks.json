@@ -1,0 +1,32 @@
+{
+  "source_sha256": "d8a3384d0b2acac6199b542993d981996c021b768e3df3586d85b2eadbdb25e4",
+  "source_unchanged": true,
+  "candidate_sha256": "d3ec2ac30ed5934cf91ac9c1395f7a7c10b0564abc72e750c109083e8c59998e",
+  "all_finite": true,
+  "water_classification_changes": 0,
+  "strict_core_max_error_m": 0.0,
+  "road_core_max_error_m": 0.0,
+  "candidate_peak_m": 117.7265625,
+  "changed_land_area_over_1m_ha": 21.978096,
+  "ue_loaded": false,
+  "hydraulic_erosion_run": false,
+  "candidate_valley_profiles": {
+    "向入口海侧排水": {
+      "maximum_uphill_step_at_2m_m": 12.637886860532054,
+      "end_height_m": -57.24999999999998
+    },
+    "花海北侧短谷": {
+      "maximum_uphill_step_at_2m_m": 0.8114741017935643,
+      "end_height_m": -256.0
+    },
+    "岬角内湾短谷": {
+      "maximum_uphill_step_at_2m_m": 2.108540921580957,
+      "end_height_m": -53.1484375
+    },
+    "后山外坡短谷": {
+      "maximum_uphill_step_at_2m_m": 0.0,
+      "end_height_m": -99.08984374999993
+    }
+  },
+  "known_missing_border_samples_untouched": true
+}

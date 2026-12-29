@@ -1,0 +1,2043 @@
+{
+ "graph": {
+  "/Game/Town/Maps/L_Town": [
+   "/Engine/EditorResources/LightIcons/S_LightError",
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Game/Town/Materials/Instances/MI_Dust_ChurchPaving",
+   "/Game/Town/Materials/Instances/MI_Dust_ChurchStone",
+   "/Game/Town/Materials/Instances/MI_Dust_Coping",
+   "/Game/Town/Materials/Instances/MI_Dust_Court",
+   "/Game/Town/Materials/Instances/MI_Dust_Cream",
+   "/Game/Town/Materials/Instances/MI_Dust_Eaves",
+   "/Game/Town/Materials/Instances/MI_Dust_Finish_Bridge",
+   "/Game/Town/Materials/Instances/MI_Dust_Limewash",
+   "/Game/Town/Materials/Instances/MI_Dust_Oak",
+   "/Game/Town/Materials/Instances/MI_Dust_Shutters",
+   "/Game/Town/Materials/Instances/MI_Summer",
+   "/Game/Town/Materials/Instances/MI_TarnCrack",
+   "/Game/Town/Materials/Instances/MI_TarnRockDark",
+   "/Game/Town/Materials/Instances/MI_TarnRockLight",
+   "/Game/Town/Materials/Instances/MI_TarnRockWarm",
+   "/Game/Town/Materials/M_Blossom01",
+   "/Game/Town/Materials/M_Blossom02",
+   "/Game/Town/Materials/M_Blossom03",
+   "/Game/Town/Materials/M_Blossom04",
+   "/Game/Town/Materials/M_Coping",
+   "/Game/Town/Materials/M_DHGlow",
+   "/Game/Town/Materials/M_DHLeaf",
+   "/Game/Town/Materials/M_DHMetal",
+   "/Game/Town/Materials/M_DHStone",
+   "/Game/Town/Materials/M_DHTrim",
+   "/Game/Town/Materials/M_DHWood",
+   "/Game/Town/Materials/M_DI_Ashlar",
+   "/Game/Town/Materials/M_DI_Branch",
+   "/Game/Town/Materials/M_DI_Coping",
+   "/Game/Town/Materials/M_DI_LeafDeep",
+   "/Game/Town/Materials/M_DI_LeafLight",
+   "/Game/Town/Materials/M_DI_LeafMid",
+   "/Game/Town/Materials/M_DI_LeafSun",
+   "/Game/Town/Materials/M_DI_Window",
+   "/Game/Town/Materials/M_DJ_Brass",
+   "/Game/Town/Materials/M_DJ_Bronze",
+   "/Game/Town/Materials/M_DJ_Copper",
+   "/Game/Town/Materials/M_DJ_FineSpray",
+   "/Game/Town/Materials/M_DJ_Iron",
+   "/Game/Town/Materials/M_DJ_LindenBark",
+   "/Game/Town/Materials/M_DJ_RockLight",
+   "/Game/Town/Materials/M_DJ_RockWarm",
+   "/Game/Town/Materials/M_DK_Blade",
+   "/Game/Town/Materials/M_DK_BladeDark",
+   "/Game/Town/Materials/M_DK_BladeTip",
+   "/Game/Town/Materials/M_DK_Gold",
+   "/Game/Town/Materials/M_DK_Petal",
+   "/Game/Town/Materials/M_DN_DNGrass",
+   "/Game/Town/Materials/M_DN_DNStem",
+   "/Game/Town/Materials/M_DN_Gouache_Ashlar",
+   "/Game/Town/Materials/M_DN_Gouache_Brick",
+   "/Game/Town/Materials/M_DN_Gouache_Coping",
+   "/Game/Town/Materials/M_DN_Gouache_Cream",
+   "/Game/Town/Materials/M_DN_Gouache_Eaves",
+   "/Game/Town/Materials/M_DN_Gouache_Limewash",
+   "/Game/Town/Materials/M_DN_Gouache_M_DJ_Casement",
+   "/Game/Town/Materials/M_DN_Gouache_M_DJ_Heartwood",
+   "/Game/Town/Materials/M_DN_Gouache_M_DJ_OldStone",
+   "/Game/Town/Materials/M_DN_Gouache_M_DJ_Wash",
+   "/Game/Town/Materials/M_DN_Gouache_Masonry",
+   "/Game/Town/Materials/M_DN_Gouache_Oak",
+   "/Game/Town/Materials/M_DN_Gouache_Shutters",
+   "/Game/Town/Materials/M_DN_Gouache_Slate",
+   "/Game/Town/Materials/M_DN_Gouache_SlateLight",
+   "/Game/Town/Materials/M_DN_Gouache_Stair",
+   "/Game/Town/Materials/M_DN_Gouache_Terracotta",
+   "/Game/Town/Materials/M_DN_SeaPine",
+   "/Game/Town/Materials/M_DO_Bark",
+   "/Game/Town/Materials/M_DO_Blade",
+   "/Game/Town/Materials/M_DO_Bough",
+   "/Game/Town/Materials/M_DO_Crown",
+   "/Game/Town/Materials/M_DO_DNPetal",
+   "/Game/Town/Materials/M_DO_DNRock",
+   "/Game/Town/Materials/M_DO_Heath",
+   "/Game/Town/Materials/M_DO_HeathDark",
+   "/Game/Town/Materials/M_DO_HeathEdge",
+   "/Game/Town/Materials/M_DO_HeathGold",
+   "/Game/Town/Materials/M_DO_Lichen",
+   "/Game/Town/Materials/M_DO_Spray",
+   "/Game/Town/Materials/M_DP_Channel",
+   "/Game/Town/Materials/M_DP_Field",
+   "/Game/Town/Materials/M_DP_LaceCrest",
+   "/Game/Town/Materials/M_DP_LacePlume",
+   "/Game/Town/Materials/M_DP_LaceVeil",
+   "/Game/Town/Materials/M_DP_Pigment",
+   "/Game/Town/Materials/M_DP_Sea",
+   "/Game/Town/Materials/M_DP_WashFoam",
+   "/Game/Town/Materials/M_DP_WashSpray",
+   "/Game/Town/Materials/M_DQ_Chapel",
+   "/Game/Town/Materials/M_DQ_Cleft",
+   "/Game/Town/Materials/M_DQ_DQIron",
+   "/Game/Town/Materials/M_DQ_DQMasonry",
+   "/Game/Town/Materials/M_DQ_DQWood",
+   "/Game/Town/Materials/M_DQ_FieldsAir",
+   "/Game/Town/Materials/M_DQ_Gneiss",
+   "/Game/Town/Materials/M_DQ_Mill1",
+   "/Game/Town/Materials/M_DQ_Mill2",
+   "/Game/Town/Materials/M_DQ_Mill3",
+   "/Game/Town/Materials/M_DQ_Mill7",
+   "/Game/Town/Materials/M_DQ_Mill8",
+   "/Game/Town/Materials/M_DQ_Mill9",
+   "/Game/Town/Materials/M_DQ_MillShade",
+   "/Game/Town/Materials/M_DQ_Pennant",
+   "/Game/Town/Materials/M_DQ_PourVeil",
+   "/Game/Town/Materials/M_DQ_Rampart0",
+   "/Game/Town/Materials/M_DQ_Rampart1",
+   "/Game/Town/Materials/M_DQ_Rampart2",
+   "/Game/Town/Materials/M_DQ_Soil_Terrain",
+   "/Game/Town/Materials/M_DQ_Soil_TerrainNW",
+   "/Game/Town/Materials/M_DQ_Soil_TerrainShore",
+   "/Game/Town/Materials/M_DQ_Tarn",
+   "/Game/Town/Materials/M_DR_Channel",
+   "/Game/Town/Materials/M_DR_Gneiss",
+   "/Game/Town/Materials/M_DR_Ledge",
+   "/Game/Town/Materials/M_DR_LowShrub",
+   "/Game/Town/Materials/M_DR_Moss",
+   "/Game/Town/Materials/M_DR_PourCrest",
+   "/Game/Town/Materials/M_DR_PourPlume",
+   "/Game/Town/Materials/M_DR_Soil_TerrainEast",
+   "/Game/Town/Materials/M_DR_Soil_TerrainWest",
+   "/Game/Town/Materials/M_DR_WashFoam",
+   "/Game/Town/Materials/M_DR_WashSpray",
+   "/Game/Town/Materials/M_DS_Approach",
+   "/Game/Town/Materials/M_DS_Burnished",
+   "/Game/Town/Materials/M_DS_Flank",
+   "/Game/Town/Materials/M_DS_Turf",
+   "/Game/Town/Materials/M_Daylight",
+   "/Game/Town/Materials/M_Dirt",
+   "/Game/Town/Materials/M_Eaves",
+   "/Game/Town/Materials/M_Garden01",
+   "/Game/Town/Materials/M_Garden02",
+   "/Game/Town/Materials/M_Garden03",
+   "/Game/Town/Materials/M_Grass",
+   "/Game/Town/Materials/M_Honey",
+   "/Game/Town/Materials/M_Ink",
+   "/Game/Town/Materials/M_Iron",
+   "/Game/Town/Materials/M_Lantern",
+   "/Game/Town/Materials/M_Lantern_Office",
+   "/Game/Town/Materials/M_Leaves",
+   "/Game/Town/Materials/M_Limewash",
+   "/Game/Town/Materials/M_Linen",
+   "/Game/Town/Materials/M_Oak",
+   "/Game/Town/Materials/M_Paper",
+   "/Game/Town/Materials/M_Paving",
+   "/Game/Town/Materials/M_Planks",
+   "/Game/Town/Materials/M_Runner",
+   "/Game/Town/Materials/M_Shutters",
+   "/Game/Town/Materials/M_Vault",
+   "/Game/Town/Materials/M_Vellum",
+   "/Game/Town/Materials/M_Wax",
+   "/Game/Town/Materials/M_Window",
+   "/Game/Town/Meshes/AddedStone00",
+   "/Game/Town/Meshes/BridgeChapel00",
+   "/Game/Town/Meshes/BridgeEntry00",
+   "/Game/Town/Meshes/DIAbutment",
+   "/Game/Town/Meshes/DICanopy",
+   "/Game/Town/Meshes/DICascade",
+   "/Game/Town/Meshes/DJBox",
+   "/Game/Town/Meshes/DJCypress",
+   "/Game/Town/Meshes/DJJoinery",
+   "/Game/Town/Meshes/DJLinden",
+   "/Game/Town/Meshes/DJSeat",
+   "/Game/Town/Meshes/DJSetts",
+   "/Game/Town/Meshes/DLCleft",
+   "/Game/Town/Meshes/DLHeath",
+   "/Game/Town/Meshes/DLSkyDome",
+   "/Game/Town/Meshes/DOFallsWater",
+   "/Game/Town/Meshes/DOFir",
+   "/Game/Town/Meshes/DOFringe",
+   "/Game/Town/Meshes/DOGale",
+   "/Game/Town/Meshes/DOIslet",
+   "/Game/Town/Meshes/DOLinden",
+   "/Game/Town/Meshes/DOMeadow01",
+   "/Game/Town/Meshes/DOMeadow02",
+   "/Game/Town/Meshes/DOMeadow03",
+   "/Game/Town/Meshes/DOMeadow04",
+   "/Game/Town/Meshes/DOMeadow05",
+   "/Game/Town/Meshes/DOOak",
+   "/Game/Town/Meshes/DOSecure",
+   "/Game/Town/Meshes/DOThrift",
+   "/Game/Town/Meshes/DPBreakwater",
+   "/Game/Town/Meshes/DPCape",
+   "/Game/Town/Meshes/DPHeadbank",
+   "/Game/Town/Meshes/DPLandings",
+   "/Game/Town/Meshes/DPLantern",
+   "/Game/Town/Meshes/DPMortar",
+   "/Game/Town/Meshes/DPSpurs",
+   "/Game/Town/Meshes/DPVerge02",
+   "/Game/Town/Meshes/DPVerge03",
+   "/Game/Town/Meshes/DPVerge04",
+   "/Game/Town/Meshes/DPVerge05",
+   "/Game/Town/Meshes/DPVerge06",
+   "/Game/Town/Meshes/DPVerge07",
+   "/Game/Town/Meshes/DPVerge08",
+   "/Game/Town/Meshes/DPWaterFlow",
+   "/Game/Town/Meshes/DPWaterNeighbour",
+   "/Game/Town/Meshes/DPWood01",
+   "/Game/Town/Meshes/DPWood02",
+   "/Game/Town/Meshes/DPWood03",
+   "/Game/Town/Meshes/DPWood04",
+   "/Game/Town/Meshes/DPWood05",
+   "/Game/Town/Meshes/DPWood06",
+   "/Game/Town/Meshes/DPWood07",
+   "/Game/Town/Meshes/DPWood08",
+   "/Game/Town/Meshes/DPWood09",
+   "/Game/Town/Meshes/DPWood10",
+   "/Game/Town/Meshes/DPWood11",
+   "/Game/Town/Meshes/DQGateFeet",
+   "/Game/Town/Meshes/DQMillB",
+   "/Game/Town/Meshes/DRFoot",
+   "/Game/Town/Meshes/DRMouth",
+   "/Game/Town/Meshes/DRNorth",
+   "/Game/Town/Meshes/DSBivouac",
+   "/Game/Town/Meshes/DSDPVerge01",
+   "/Game/Town/Meshes/DSDPWood00",
+   "/Game/Town/Meshes/DSDepot",
+   "/Game/Town/Meshes/DSDress",
+   "/Game/Town/Meshes/DSFittings",
+   "/Game/Town/Meshes/DSFoliageWild00",
+   "/Game/Town/Meshes/DSGroundLand00",
+   "/Game/Town/Meshes/DSHearth",
+   "/Game/Town/Meshes/DSRailsPerimeter00",
+   "/Game/Town/Meshes/DSStalls",
+   "/Game/Town/Meshes/DSTimber",
+   "/Game/Town/Meshes/DSWagon",
+   "/Game/Town/Meshes/DSWallsFarm00",
+   "/Game/Town/Meshes/DecoCourts00",
+   "/Game/Town/Meshes/DecoFront00",
+   "/Game/Town/Meshes/DecoFruit00",
+   "/Game/Town/Meshes/DecoGrove00",
+   "/Game/Town/Meshes/DecoGrove01",
+   "/Game/Town/Meshes/DecoHouses00",
+   "/Game/Town/Meshes/DecoHouses01",
+   "/Game/Town/Meshes/DecoHouses02",
+   "/Game/Town/Meshes/DecoOffice00",
+   "/Game/Town/Meshes/DecoRiser00",
+   "/Game/Town/Meshes/DecoRoof00",
+   "/Game/Town/Meshes/DecoRoof01",
+   "/Game/Town/Meshes/FallsBase",
+   "/Game/Town/Meshes/FoliageGardens00",
+   "/Game/Town/Meshes/FoliageGardens01",
+   "/Game/Town/Meshes/FoliageGardens02",
+   "/Game/Town/Meshes/FoliageMeadow00",
+   "/Game/Town/Meshes/FoliageMeadow01",
+   "/Game/Town/Meshes/FoliageTree00",
+   "/Game/Town/Meshes/FoliageTree01",
+   "/Game/Town/Meshes/FoliageTree02",
+   "/Game/Town/Meshes/FoliageWild01",
+   "/Game/Town/Meshes/FoliageWild02",
+   "/Game/Town/Meshes/GateEntry00",
+   "/Game/Town/Meshes/GroundAbbey00",
+   "/Game/Town/Meshes/GroundTown00",
+   "/Game/Town/Meshes/Market00",
+   "/Game/Town/Meshes/OfficeEntrance00",
+   "/Game/Town/Meshes/OfficeMain00",
+   "/Game/Town/Meshes/OfficeProps00",
+   "/Game/Town/Meshes/PropsTown00",
+   "/Game/Town/Meshes/StoneCliffs00",
+   "/Game/Town/Meshes/StoneGate00",
+   "/Game/Town/Meshes/Trail00",
+   "/Game/Town/Meshes/Trail01",
+   "/Game/Town/Meshes/Trail02",
+   "/Game/Town/Meshes/Trail03",
+   "/Game/Town/Meshes/Trail04",
+   "/Game/Town/Meshes/Trail05",
+   "/Game/Town/Meshes/Trail06",
+   "/Game/Town/Meshes/Trail07",
+   "/Game/Town/Meshes/Trail08",
+   "/Game/Town/Meshes/Trail09",
+   "/Game/Town/Meshes/Trail10",
+   "/Game/Town/Meshes/Trail11",
+   "/Game/Town/Meshes/Trail12",
+   "/Game/Town/Meshes/Trail13",
+   "/Game/Town/Meshes/Trail14",
+   "/Game/Town/Meshes/Trail15",
+   "/Game/Town/Meshes/Trail16",
+   "/Game/Town/Meshes/WallsAbbey00",
+   "/Game/Town/Meshes/WallsAbbey01",
+   "/Game/Town/Meshes/WallsChurch00",
+   "/Game/Town/Meshes/WallsHouses00",
+   "/Game/Town/Meshes/WallsTown00",
+   "/Game/Town/Meshes/WaterSea00",
+   "/Game/Town/Meshes/WaterStreams00",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/WaterStreams00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/WaterSea00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/WallsTown00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/WallsHouses00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/WallsChurch00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/WallsAbbey01": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/WallsAbbey00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/Trail16": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/Trail15": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/Trail14": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/Trail13": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/Trail12": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/Trail11": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/Trail10": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/Trail09": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/Trail08": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/Trail07": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/Trail06": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/Trail05": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/Trail04": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/Trail03": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/Trail02": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/Trail01": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/Trail00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/StoneGate00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/StoneCliffs00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/PropsTown00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/OfficeProps00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/OfficeMain00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/OfficeEntrance00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/Market00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/GroundTown00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/GroundAbbey00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/GateEntry00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/FoliageWild02": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/FoliageWild01": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/FoliageTree02": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/FoliageTree01": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/FoliageTree00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/FoliageMeadow01": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/FoliageMeadow00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/FoliageGardens02": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/FoliageGardens01": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/FoliageGardens00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/FallsBase": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DecoRoof01": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DecoRoof00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DecoRiser00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DecoOffice00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DecoHouses02": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DecoHouses01": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DecoHouses00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DecoGrove01": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DecoGrove00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DecoFruit00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DecoFront00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DecoCourts00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DSWallsFarm00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DSWagon": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DSTimber": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DSStalls": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DSRailsPerimeter00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DSHearth": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DSGroundLand00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DSFoliageWild00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DSFittings": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DSDress": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DSDepot": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DSDPWood00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DSDPVerge01": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DSBivouac": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DRNorth": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DRMouth": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DRFoot": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DQMillB": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DQGateFeet": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DPWood11": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DPWood10": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DPWood09": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DPWood08": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DPWood07": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DPWood06": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DPWood05": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DPWood04": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DPWood03": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DPWood02": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DPWood01": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DPWaterNeighbour": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DPWaterFlow": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DPVerge08": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DPVerge07": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DPVerge06": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DPVerge05": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DPVerge04": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DPVerge03": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DPVerge02": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DPSpurs": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DPMortar": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DPLantern": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DPLandings": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DPHeadbank": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DPCape": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DPBreakwater": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DOThrift": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DOSecure": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DOOak": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DOMeadow05": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DOMeadow04": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DOMeadow03": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DOMeadow02": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DOMeadow01": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DOLinden": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DOIslet": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DOGale": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DOFringe": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DOFir": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DOFallsWater": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DLSkyDome": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DLHeath": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DLCleft": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DJSetts": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DJSeat": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DJLinden": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DJJoinery": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DJCypress": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DJBox": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DICascade": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DICanopy": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/DIAbutment": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/BridgeEntry00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/BridgeChapel00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Meshes/AddedStone00": [
+   "/Engine/EngineMaterials/WorldGridMaterial",
+   "/Script/NavigationSystem"
+  ],
+  "/Game/Town/Materials/M_Window": [],
+  "/Game/Town/Materials/M_Wax": [],
+  "/Game/Town/Materials/M_Vellum": [],
+  "/Game/Town/Materials/M_Vault": [
+   "/Game/Town/Textures/Vault_BC",
+   "/Game/Town/Textures/Vault_N",
+   "/Game/Town/Textures/Vault_R"
+  ],
+  "/Game/Town/Textures/Vault_R": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/Vault_N": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/Vault_BC": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Materials/M_Shutters": [],
+  "/Game/Town/Materials/M_Runner": [],
+  "/Game/Town/Materials/M_Planks": [
+   "/Game/Town/Textures/Deck_BC",
+   "/Game/Town/Textures/Deck_N",
+   "/Game/Town/Textures/Deck_R"
+  ],
+  "/Game/Town/Textures/Deck_R": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/Deck_N": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/Deck_BC": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Materials/M_Paving": [
+   "/Game/Town/Textures/Paving_BC",
+   "/Game/Town/Textures/Paving_N",
+   "/Game/Town/Textures/Paving_R"
+  ],
+  "/Game/Town/Textures/Paving_R": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/Paving_N": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/Paving_BC": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Materials/M_Paper": [],
+  "/Game/Town/Materials/M_Oak": [],
+  "/Game/Town/Materials/M_Linen": [],
+  "/Game/Town/Materials/M_Limewash": [],
+  "/Game/Town/Materials/M_Leaves": [],
+  "/Game/Town/Materials/M_Lantern_Office": [],
+  "/Game/Town/Materials/M_Lantern": [],
+  "/Game/Town/Materials/M_Iron": [],
+  "/Game/Town/Materials/M_Ink": [],
+  "/Game/Town/Materials/M_Honey": [],
+  "/Game/Town/Materials/M_Grass": [
+   "/Game/Town/Textures/Grass_BC",
+   "/Game/Town/Textures/Grass_N",
+   "/Game/Town/Textures/Grass_R"
+  ],
+  "/Game/Town/Textures/Grass_R": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/Grass_N": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/Grass_BC": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Materials/M_Garden03": [],
+  "/Game/Town/Materials/M_Garden02": [],
+  "/Game/Town/Materials/M_Garden01": [],
+  "/Game/Town/Materials/M_Eaves": [],
+  "/Game/Town/Materials/M_Dirt": [
+   "/Game/Town/Textures/Dirt_BC",
+   "/Game/Town/Textures/Dirt_N",
+   "/Game/Town/Textures/Dirt_R"
+  ],
+  "/Game/Town/Textures/Dirt_R": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/Dirt_N": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/Dirt_BC": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Materials/M_Daylight": [],
+  "/Game/Town/Materials/M_DS_Turf": [
+   "/Game/Town/Textures/DI_Chalk_BC",
+   "/Game/Town/Textures/DI_Freestone_BC",
+   "/Game/Town/Textures/DI_Shoulder_BC",
+   "/Game/Town/Textures/DI_Trail_BC",
+   "/Game/Town/Textures/DI_Trail_N",
+   "/Game/Town/Textures/LimeCloud",
+   "/Game/Town/Textures/Paths",
+   "/Game/Town/Textures/SlateChip",
+   "/Game/Town/Textures/StableYard",
+   "/Game/Town/Textures/Terrain_BC"
+  ],
+  "/Game/Town/Textures/Terrain_BC": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/StableYard": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/SlateChip": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/Paths": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/LimeCloud": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/DI_Trail_N": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/DI_Trail_BC": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/DI_Shoulder_BC": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/DI_Freestone_BC": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/DI_Chalk_BC": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Materials/M_DS_Flank": [
+   "/Game/Town/Textures/Contour",
+   "/Game/Town/Textures/DI_Chalk_BC",
+   "/Game/Town/Textures/DI_Shoulder_BC",
+   "/Game/Town/Textures/LimeCloud",
+   "/Game/Town/Textures/Seams",
+   "/Game/Town/Textures/SlateChip",
+   "/Game/Town/Textures/StableYard"
+  ],
+  "/Game/Town/Textures/Seams": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/Contour": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Materials/M_DS_Burnished": [
+   "/Game/Town/Textures/LimeCloud",
+   "/Game/Town/Textures/SlateChip"
+  ],
+  "/Game/Town/Materials/M_DS_Approach": [
+   "/Game/Town/Textures/Contour",
+   "/Game/Town/Textures/DI_Chalk_BC",
+   "/Game/Town/Textures/DI_Freestone_BC",
+   "/Game/Town/Textures/DI_Shoulder_BC",
+   "/Game/Town/Textures/DI_Trail_BC",
+   "/Game/Town/Textures/DI_Trail_N",
+   "/Game/Town/Textures/LimeCloud",
+   "/Game/Town/Textures/Paths",
+   "/Game/Town/Textures/SlateChip",
+   "/Game/Town/Textures/StableYard",
+   "/Game/Town/Textures/TerrainEast_BC"
+  ],
+  "/Game/Town/Textures/TerrainEast_BC": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Materials/M_DR_WashSpray": [
+   "/Game/Town/Textures/DI_Whitewater_BC",
+   "/Game/Town/Textures/LimeCloud",
+   "/Game/Town/Textures/SlateChip"
+  ],
+  "/Game/Town/Textures/DI_Whitewater_BC": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Materials/M_DR_WashFoam": [
+   "/Game/Town/Textures/DI_Whitewater_BC"
+  ],
+  "/Game/Town/Materials/M_DR_Soil_TerrainWest": [
+   "/Game/Town/Textures/Contour",
+   "/Game/Town/Textures/DI_Freestone_BC",
+   "/Game/Town/Textures/DI_Trail_BC",
+   "/Game/Town/Textures/DI_Trail_N",
+   "/Game/Town/Textures/LimeCloud",
+   "/Game/Town/Textures/Paths",
+   "/Game/Town/Textures/SlateChip",
+   "/Game/Town/Textures/TerrainWest_BC"
+  ],
+  "/Game/Town/Textures/TerrainWest_BC": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Materials/M_DR_Soil_TerrainEast": [
+   "/Game/Town/Textures/Contour",
+   "/Game/Town/Textures/DI_Freestone_BC",
+   "/Game/Town/Textures/DI_Trail_BC",
+   "/Game/Town/Textures/DI_Trail_N",
+   "/Game/Town/Textures/LimeCloud",
+   "/Game/Town/Textures/Paths",
+   "/Game/Town/Textures/SlateChip",
+   "/Game/Town/Textures/TerrainEast_BC"
+  ],
+  "/Game/Town/Materials/M_DR_PourPlume": [
+   "/Game/Town/Textures/LimeCloud",
+   "/Game/Town/Textures/SlateChip"
+  ],
+  "/Game/Town/Materials/M_DR_PourCrest": [
+   "/Game/Town/Textures/LimeCloud",
+   "/Game/Town/Textures/SlateChip"
+  ],
+  "/Game/Town/Materials/M_DR_Moss": [
+   "/Game/Town/Textures/Contour",
+   "/Game/Town/Textures/DI_Freestone_BC",
+   "/Game/Town/Textures/DI_Shoulder_BC",
+   "/Game/Town/Textures/LimeCloud",
+   "/Game/Town/Textures/SlateChip"
+  ],
+  "/Game/Town/Materials/M_DR_LowShrub": [],
+  "/Game/Town/Materials/M_DR_Ledge": [
+   "/Game/Town/Textures/Contour",
+   "/Game/Town/Textures/LimeCloud",
+   "/Game/Town/Textures/Seams",
+   "/Game/Town/Textures/SlateChip"
+  ],
+  "/Game/Town/Materials/M_DR_Gneiss": [
+   "/Game/Town/Textures/Contour",
+   "/Game/Town/Textures/LimeCloud",
+   "/Game/Town/Textures/Seams",
+   "/Game/Town/Textures/SlateChip"
+  ],
+  "/Game/Town/Materials/M_DR_Channel": [
+   "/Game/Town/Textures/Bathymetry",
+   "/Game/Town/Textures/Current",
+   "/Game/Town/Textures/DI_Whitewater_BC",
+   "/Game/Town/Textures/LimeCloud",
+   "/Game/Town/Textures/SlateChip"
+  ],
+  "/Game/Town/Textures/Current": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/Bathymetry": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Materials/M_DQ_Tarn": [
+   "/Game/Town/Textures/LimeCloud",
+   "/Game/Town/Textures/Seams",
+   "/Game/Town/Textures/SlateChip"
+  ],
+  "/Game/Town/Materials/M_DQ_Soil_TerrainShore": [
+   "/Game/Town/Textures/DI_Freestone_BC",
+   "/Game/Town/Textures/DI_Trail_BC",
+   "/Game/Town/Textures/DI_Trail_N",
+   "/Game/Town/Textures/LimeCloud",
+   "/Game/Town/Textures/Paths",
+   "/Game/Town/Textures/SlateChip",
+   "/Game/Town/Textures/TerrainShore_BC"
+  ],
+  "/Game/Town/Textures/TerrainShore_BC": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Materials/M_DQ_Soil_TerrainNW": [
+   "/Game/Town/Textures/DI_Freestone_BC",
+   "/Game/Town/Textures/DI_Trail_BC",
+   "/Game/Town/Textures/DI_Trail_N",
+   "/Game/Town/Textures/LimeCloud",
+   "/Game/Town/Textures/Paths",
+   "/Game/Town/Textures/SlateChip",
+   "/Game/Town/Textures/TerrainNW_BC"
+  ],
+  "/Game/Town/Textures/TerrainNW_BC": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Materials/M_DQ_Soil_Terrain": [
+   "/Game/Town/Textures/DI_Freestone_BC",
+   "/Game/Town/Textures/DI_Trail_BC",
+   "/Game/Town/Textures/DI_Trail_N",
+   "/Game/Town/Textures/LimeCloud",
+   "/Game/Town/Textures/Paths",
+   "/Game/Town/Textures/SlateChip",
+   "/Game/Town/Textures/Terrain_BC"
+  ],
+  "/Game/Town/Materials/M_DQ_Rampart2": [
+   "/Game/Town/Textures/DI_Freestone_BC",
+   "/Game/Town/Textures/DI_Freestone_N",
+   "/Game/Town/Textures/DI_Freestone_R",
+   "/Game/Town/Textures/LimeCloud",
+   "/Game/Town/Textures/SlateChip"
+  ],
+  "/Game/Town/Textures/DI_Freestone_R": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/DI_Freestone_N": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Materials/M_DQ_Rampart1": [
+   "/Game/Town/Textures/DI_Freestone_BC",
+   "/Game/Town/Textures/DI_Stair_BC",
+   "/Game/Town/Textures/DI_Stair_N",
+   "/Game/Town/Textures/DI_Stair_R",
+   "/Game/Town/Textures/LimeCloud",
+   "/Game/Town/Textures/SlateChip"
+  ],
+  "/Game/Town/Textures/DI_Stair_R": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/DI_Stair_N": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/DI_Stair_BC": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Materials/M_DQ_Rampart0": [
+   "/Game/Town/Textures/DI_Freestone_BC",
+   "/Game/Town/Textures/DI_Freestone_N",
+   "/Game/Town/Textures/DI_Freestone_R",
+   "/Game/Town/Textures/LimeCloud",
+   "/Game/Town/Textures/SlateChip"
+  ],
+  "/Game/Town/Materials/M_DQ_PourVeil": [
+   "/Game/Town/Textures/LimeCloud",
+   "/Game/Town/Textures/SlateChip"
+  ],
+  "/Game/Town/Materials/M_DQ_Pennant": [
+   "/Game/Town/Textures/LimeCloud",
+   "/Game/Town/Textures/SlateChip"
+  ],
+  "/Game/Town/Materials/M_DQ_MillShade": [],
+  "/Game/Town/Materials/M_DQ_Mill9": [
+   "/Game/Town/Textures/DI_Heartwood_BC",
+   "/Game/Town/Textures/DI_Heartwood_N",
+   "/Game/Town/Textures/DI_Heartwood_R",
+   "/Game/Town/Textures/LimeCloud",
+   "/Game/Town/Textures/SlateChip"
+  ],
+  "/Game/Town/Textures/DI_Heartwood_R": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/DI_Heartwood_N": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/DI_Heartwood_BC": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Materials/M_DQ_Mill8": [
+   "/Game/Town/Textures/DI_Heartwood_BC",
+   "/Game/Town/Textures/DI_Heartwood_N",
+   "/Game/Town/Textures/DI_Heartwood_R",
+   "/Game/Town/Textures/LimeCloud",
+   "/Game/Town/Textures/SlateChip"
+  ],
+  "/Game/Town/Materials/M_DQ_Mill7": [
+   "/Game/Town/Textures/DI_Fired_BC",
+   "/Game/Town/Textures/DI_Fired_N",
+   "/Game/Town/Textures/DI_Fired_R",
+   "/Game/Town/Textures/DI_Freestone_BC",
+   "/Game/Town/Textures/LimeCloud",
+   "/Game/Town/Textures/SlateChip"
+  ],
+  "/Game/Town/Textures/DI_Fired_R": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/DI_Fired_N": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/DI_Fired_BC": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Materials/M_DQ_Mill3": [
+   "/Game/Town/Textures/DI_Chalk_BC",
+   "/Game/Town/Textures/DI_Chalk_N",
+   "/Game/Town/Textures/DI_Chalk_R",
+   "/Game/Town/Textures/DI_Freestone_BC",
+   "/Game/Town/Textures/LimeCloud",
+   "/Game/Town/Textures/SlateChip"
+  ],
+  "/Game/Town/Textures/DI_Chalk_R": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/DI_Chalk_N": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Materials/M_DQ_Mill2": [
+   "/Game/Town/Textures/DI_Freestone_BC",
+   "/Game/Town/Textures/DI_Stair_BC",
+   "/Game/Town/Textures/DI_Stair_N",
+   "/Game/Town/Textures/DI_Stair_R",
+   "/Game/Town/Textures/LimeCloud",
+   "/Game/Town/Textures/SlateChip"
+  ],
+  "/Game/Town/Materials/M_DQ_Mill1": [
+   "/Game/Town/Textures/DI_Chalk_BC",
+   "/Game/Town/Textures/DI_Chalk_N",
+   "/Game/Town/Textures/DI_Chalk_R",
+   "/Game/Town/Textures/DI_Freestone_BC",
+   "/Game/Town/Textures/LimeCloud",
+   "/Game/Town/Textures/SlateChip"
+  ],
+  "/Game/Town/Materials/M_DQ_Gneiss": [
+   "/Game/Town/Textures/LimeCloud",
+   "/Game/Town/Textures/Seams",
+   "/Game/Town/Textures/SlateChip"
+  ],
+  "/Game/Town/Materials/M_DQ_FieldsAir": [],
+  "/Game/Town/Materials/M_DQ_DQWood": [
+   "/Game/Town/Textures/DI_Heartwood_BC",
+   "/Game/Town/Textures/LimeCloud"
+  ],
+  "/Game/Town/Materials/M_DQ_DQMasonry": [
+   "/Game/Town/Textures/LimeCloud"
+  ],
+  "/Game/Town/Materials/M_DQ_DQIron": [
+   "/Game/Town/Textures/DI_Heartwood_BC"
+  ],
+  "/Game/Town/Materials/M_DQ_Cleft": [
+   "/Game/Town/Textures/LimeCloud",
+   "/Game/Town/Textures/Seams",
+   "/Game/Town/Textures/SlateChip"
+  ],
+  "/Game/Town/Materials/M_DQ_Chapel": [
+   "/Game/Town/Textures/LimeCloud",
+   "/Game/Town/Textures/Seams",
+   "/Game/Town/Textures/SlateChip"
+  ],
+  "/Game/Town/Materials/M_DP_WashSpray": [
+   "/Game/Town/Textures/DI_Whitewater_BC"
+  ],
+  "/Game/Town/Materials/M_DP_WashFoam": [
+   "/Game/Town/Textures/DI_Whitewater_BC"
+  ],
+  "/Game/Town/Materials/M_DP_Sea": [
+   "/Game/Town/Textures/Current",
+   "/Game/Town/Textures/DI_Whitewater_BC"
+  ],
+  "/Game/Town/Materials/M_DP_Pigment": [],
+  "/Game/Town/Materials/M_DP_LaceVeil": [],
+  "/Game/Town/Materials/M_DP_LacePlume": [],
+  "/Game/Town/Materials/M_DP_LaceCrest": [],
+  "/Game/Town/Materials/M_DP_Field": [
+   "/Game/Town/Textures/Current",
+   "/Game/Town/Textures/DI_Whitewater_BC"
+  ],
+  "/Game/Town/Materials/M_DP_Channel": [
+   "/Game/Town/Textures/Bathymetry",
+   "/Game/Town/Textures/Current",
+   "/Game/Town/Textures/DI_Whitewater_BC"
+  ],
+  "/Game/Town/Materials/M_DO_Spray": [
+   "/Game/Town/Textures/DOLeaves"
+  ],
+  "/Game/Town/Textures/DOLeaves": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Materials/M_DO_Lichen": [],
+  "/Game/Town/Materials/M_DO_HeathGold": [],
+  "/Game/Town/Materials/M_DO_HeathEdge": [],
+  "/Game/Town/Materials/M_DO_HeathDark": [],
+  "/Game/Town/Materials/M_DO_Heath": [],
+  "/Game/Town/Materials/M_DO_DNRock": [
+   "/Game/Town/Textures/DI_Shoulder_BC"
+  ],
+  "/Game/Town/Materials/M_DO_DNPetal": [],
+  "/Game/Town/Materials/M_DO_Crown": [],
+  "/Game/Town/Materials/M_DO_Bough": [],
+  "/Game/Town/Materials/M_DO_Blade": [],
+  "/Game/Town/Materials/M_DO_Bark": [
+   "/Game/Town/Textures/DI_Freestone_BC"
+  ],
+  "/Game/Town/Materials/M_DN_SeaPine": [],
+  "/Game/Town/Materials/M_DN_Gouache_Terracotta": [
+   "/Game/Town/Textures/DI_Fired_BC",
+   "/Game/Town/Textures/DI_Fired_N",
+   "/Game/Town/Textures/DI_Fired_R",
+   "/Game/Town/Textures/DI_Freestone_BC"
+  ],
+  "/Game/Town/Materials/M_DN_Gouache_Stair": [
+   "/Game/Town/Textures/DI_Freestone_BC",
+   "/Game/Town/Textures/DI_Stair_BC",
+   "/Game/Town/Textures/DI_Stair_N",
+   "/Game/Town/Textures/DI_Stair_R"
+  ],
+  "/Game/Town/Materials/M_DN_Gouache_SlateLight": [
+   "/Game/Town/Textures/DI_BlueSlate_BC",
+   "/Game/Town/Textures/DI_BlueSlate_N",
+   "/Game/Town/Textures/DI_BlueSlate_R",
+   "/Game/Town/Textures/DI_Freestone_BC"
+  ],
+  "/Game/Town/Textures/DI_BlueSlate_R": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/DI_BlueSlate_N": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/DI_BlueSlate_BC": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Materials/M_DN_Gouache_Slate": [
+   "/Game/Town/Textures/DI_BlueSlate_BC",
+   "/Game/Town/Textures/DI_BlueSlate_N",
+   "/Game/Town/Textures/DI_BlueSlate_R",
+   "/Game/Town/Textures/DI_Freestone_BC"
+  ],
+  "/Game/Town/Materials/M_DN_Gouache_Shutters": [
+   "/Game/Town/Textures/DI_Heartwood_BC",
+   "/Game/Town/Textures/DI_Heartwood_N",
+   "/Game/Town/Textures/DI_Heartwood_R"
+  ],
+  "/Game/Town/Materials/M_DN_Gouache_Oak": [
+   "/Game/Town/Textures/DI_Heartwood_BC",
+   "/Game/Town/Textures/DI_Heartwood_N",
+   "/Game/Town/Textures/DI_Heartwood_R"
+  ],
+  "/Game/Town/Materials/M_DN_Gouache_Masonry": [
+   "/Game/Town/Textures/DI_Freestone_BC",
+   "/Game/Town/Textures/DI_Freestone_N",
+   "/Game/Town/Textures/DI_Freestone_R"
+  ],
+  "/Game/Town/Materials/M_DN_Gouache_M_DJ_Wash": [
+   "/Game/Town/Textures/DI_Chalk_BC",
+   "/Game/Town/Textures/DI_Chalk_N",
+   "/Game/Town/Textures/DI_Chalk_R",
+   "/Game/Town/Textures/DI_Freestone_BC",
+   "/Game/Town/Textures/DI_Shoulder_BC"
+  ],
+  "/Game/Town/Materials/M_DN_Gouache_M_DJ_OldStone": [
+   "/Game/Town/Textures/DH_Edge_BC",
+   "/Game/Town/Textures/DI_Freestone_BC",
+   "/Game/Town/Textures/DI_Lane_BC",
+   "/Game/Town/Textures/DI_Square_BC",
+   "/Game/Town/Textures/DJ_Lane_BC",
+   "/Game/Town/Textures/DJ_Lane_N",
+   "/Game/Town/Textures/DJ_Lane_R",
+   "/Game/Town/Textures/DJ_Square_BC",
+   "/Game/Town/Textures/DJ_Square_N",
+   "/Game/Town/Textures/DJ_Square_R"
+  ],
+  "/Game/Town/Textures/DJ_Square_R": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/DJ_Square_N": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/DJ_Square_BC": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/DJ_Lane_R": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/DJ_Lane_N": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/DJ_Lane_BC": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/DI_Square_BC": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/DI_Lane_BC": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/DH_Edge_BC": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Materials/M_DN_Gouache_M_DJ_Heartwood": [
+   "/Game/Town/Textures/DI_Heartwood_BC",
+   "/Game/Town/Textures/DI_Heartwood_N",
+   "/Game/Town/Textures/DI_Heartwood_R"
+  ],
+  "/Game/Town/Materials/M_DN_Gouache_M_DJ_Casement": [
+   "/Game/Town/Textures/DI_Chalk_BC",
+   "/Game/Town/Textures/DI_Chalk_N"
+  ],
+  "/Game/Town/Materials/M_DN_Gouache_Limewash": [
+   "/Game/Town/Textures/DI_Chalk_BC",
+   "/Game/Town/Textures/DI_Chalk_N",
+   "/Game/Town/Textures/DI_Chalk_R",
+   "/Game/Town/Textures/DI_Freestone_BC"
+  ],
+  "/Game/Town/Materials/M_DN_Gouache_Eaves": [
+   "/Game/Town/Textures/DI_Heartwood_BC",
+   "/Game/Town/Textures/DI_Heartwood_N",
+   "/Game/Town/Textures/DI_Heartwood_R"
+  ],
+  "/Game/Town/Materials/M_DN_Gouache_Cream": [
+   "/Game/Town/Textures/DI_Chalk_BC",
+   "/Game/Town/Textures/DI_Chalk_N",
+   "/Game/Town/Textures/DI_Chalk_R",
+   "/Game/Town/Textures/DI_Freestone_BC"
+  ],
+  "/Game/Town/Materials/M_DN_Gouache_Coping": [
+   "/Game/Town/Textures/DI_Freestone_BC",
+   "/Game/Town/Textures/DI_Stair_BC",
+   "/Game/Town/Textures/DI_Stair_N",
+   "/Game/Town/Textures/DI_Stair_R"
+  ],
+  "/Game/Town/Materials/M_DN_Gouache_Brick": [
+   "/Game/Town/Textures/DI_Fired_BC",
+   "/Game/Town/Textures/DI_Fired_N",
+   "/Game/Town/Textures/DI_Fired_R",
+   "/Game/Town/Textures/DI_Freestone_BC"
+  ],
+  "/Game/Town/Materials/M_DN_Gouache_Ashlar": [
+   "/Game/Town/Textures/DI_Freestone_BC",
+   "/Game/Town/Textures/DI_Freestone_N",
+   "/Game/Town/Textures/DI_Freestone_R"
+  ],
+  "/Game/Town/Materials/M_DN_DNStem": [],
+  "/Game/Town/Materials/M_DN_DNGrass": [],
+  "/Game/Town/Materials/M_DK_Petal": [],
+  "/Game/Town/Materials/M_DK_Gold": [],
+  "/Game/Town/Materials/M_DK_BladeTip": [],
+  "/Game/Town/Materials/M_DK_BladeDark": [],
+  "/Game/Town/Materials/M_DK_Blade": [],
+  "/Game/Town/Materials/M_DJ_RockWarm": [
+   "/Game/Town/Textures/DI_Shoulder_BC",
+   "/Game/Town/Textures/DI_Shoulder_N",
+   "/Game/Town/Textures/DI_Shoulder_R",
+   "/Game/Town/Textures/Rock_BC"
+  ],
+  "/Game/Town/Textures/Rock_BC": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/DI_Shoulder_R": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/DI_Shoulder_N": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Materials/M_DJ_RockLight": [
+   "/Game/Town/Textures/DI_Shoulder_BC",
+   "/Game/Town/Textures/DI_Shoulder_N",
+   "/Game/Town/Textures/DI_Shoulder_R",
+   "/Game/Town/Textures/Rock_BC"
+  ],
+  "/Game/Town/Materials/M_DJ_LindenBark": [
+   "/Game/Town/Textures/DI_Heartwood_BC",
+   "/Game/Town/Textures/DI_Heartwood_N"
+  ],
+  "/Game/Town/Materials/M_DJ_Iron": [],
+  "/Game/Town/Materials/M_DJ_FineSpray": [
+   "/Game/Town/Textures/DJ_Fans"
+  ],
+  "/Game/Town/Textures/DJ_Fans": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Materials/M_DJ_Copper": [],
+  "/Game/Town/Materials/M_DJ_Bronze": [],
+  "/Game/Town/Materials/M_DJ_Brass": [],
+  "/Game/Town/Materials/M_DI_Window": [
+   "/Game/Town/Textures/DI_Chalk_R"
+  ],
+  "/Game/Town/Materials/M_DI_LeafSun": [],
+  "/Game/Town/Materials/M_DI_LeafMid": [],
+  "/Game/Town/Materials/M_DI_LeafLight": [],
+  "/Game/Town/Materials/M_DI_LeafDeep": [],
+  "/Game/Town/Materials/M_DI_Coping": [
+   "/Game/Town/Textures/DI_Freestone_BC",
+   "/Game/Town/Textures/DI_Stair_BC",
+   "/Game/Town/Textures/DI_Stair_N",
+   "/Game/Town/Textures/DI_Stair_R"
+  ],
+  "/Game/Town/Materials/M_DI_Branch": [],
+  "/Game/Town/Materials/M_DI_Ashlar": [
+   "/Game/Town/Textures/DI_Freestone_BC",
+   "/Game/Town/Textures/DI_Freestone_N",
+   "/Game/Town/Textures/DI_Freestone_R"
+  ],
+  "/Game/Town/Materials/M_DHWood": [
+   "/Game/Town/Textures/DH_WoodGrain_BC",
+   "/Game/Town/Textures/DH_WoodGrain_N",
+   "/Game/Town/Textures/DH_WoodGrain_R"
+  ],
+  "/Game/Town/Textures/DH_WoodGrain_R": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/DH_WoodGrain_N": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/DH_WoodGrain_BC": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Materials/M_DHTrim": [],
+  "/Game/Town/Materials/M_DHStone": [
+   "/Game/Town/Textures/DH_WarmStone_BC",
+   "/Game/Town/Textures/DH_WarmStone_N",
+   "/Game/Town/Textures/DH_WarmStone_R"
+  ],
+  "/Game/Town/Textures/DH_WarmStone_R": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/DH_WarmStone_N": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/DH_WarmStone_BC": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Materials/M_DHMetal": [],
+  "/Game/Town/Materials/M_DHLeaf": [],
+  "/Game/Town/Materials/M_DHGlow": [],
+  "/Game/Town/Materials/M_Coping": [
+   "/Game/Town/Textures/Coping_BC",
+   "/Game/Town/Textures/Coping_N",
+   "/Game/Town/Textures/Coping_R"
+  ],
+  "/Game/Town/Textures/Coping_R": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/Coping_N": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/Coping_BC": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Materials/M_Blossom04": [],
+  "/Game/Town/Materials/M_Blossom03": [],
+  "/Game/Town/Materials/M_Blossom02": [],
+  "/Game/Town/Materials/M_Blossom01": [],
+  "/Game/Town/Materials/Instances/MI_TarnRockWarm": [
+   "/Game/Town/Materials/M_DQ_Tarn"
+  ],
+  "/Game/Town/Materials/Instances/MI_TarnRockLight": [
+   "/Game/Town/Materials/M_DQ_Tarn"
+  ],
+  "/Game/Town/Materials/Instances/MI_TarnRockDark": [
+   "/Game/Town/Materials/M_DQ_Tarn"
+  ],
+  "/Game/Town/Materials/Instances/MI_TarnCrack": [
+   "/Game/Town/Materials/M_DQ_Tarn"
+  ],
+  "/Game/Town/Materials/Instances/MI_Summer": [
+   "/Game/Town/Materials/M_DL_MaritimeSky",
+   "/Game/Town/Textures/Summer"
+  ],
+  "/Game/Town/Textures/Summer": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Materials/M_DL_MaritimeSky": [
+   "/Game/Town/Textures/MaritimeNoon"
+  ],
+  "/Game/Town/Textures/MaritimeNoon": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Materials/Instances/MI_Dust_Shutters": [
+   "/Game/Town/Materials/M_DI_Shutters"
+  ],
+  "/Game/Town/Materials/M_DI_Shutters": [
+   "/Game/Town/Textures/DI_Heartwood_BC",
+   "/Game/Town/Textures/DI_Heartwood_N",
+   "/Game/Town/Textures/DI_Heartwood_R"
+  ],
+  "/Game/Town/Materials/Instances/MI_Dust_Oak": [
+   "/Game/Town/Materials/M_DI_Oak"
+  ],
+  "/Game/Town/Materials/M_DI_Oak": [
+   "/Game/Town/Textures/DI_Heartwood_BC",
+   "/Game/Town/Textures/DI_Heartwood_N",
+   "/Game/Town/Textures/DI_Heartwood_R"
+  ],
+  "/Game/Town/Materials/Instances/MI_Dust_Limewash": [
+   "/Game/Town/Materials/M_DI_Limewash"
+  ],
+  "/Game/Town/Materials/M_DI_Limewash": [
+   "/Game/Town/Textures/DI_Chalk_BC",
+   "/Game/Town/Textures/DI_Chalk_N",
+   "/Game/Town/Textures/DI_Chalk_R",
+   "/Game/Town/Textures/DI_Freestone_BC"
+  ],
+  "/Game/Town/Materials/Instances/MI_Dust_Finish_Bridge": [
+   "/Game/Town/Materials/M_DI_Finish_Bridge"
+  ],
+  "/Game/Town/Materials/M_DI_Finish_Bridge": [
+   "/Game/Town/Textures/DI_Square_BC",
+   "/Game/Town/Textures/DI_Square_N",
+   "/Game/Town/Textures/DI_Square_R",
+   "/Game/Town/Textures/DI_Stair_BC",
+   "/Game/Town/Textures/DI_Stair_N",
+   "/Game/Town/Textures/DI_Stair_R"
+  ],
+  "/Game/Town/Textures/DI_Square_R": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/DI_Square_N": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Materials/Instances/MI_Dust_Eaves": [
+   "/Game/Town/Materials/M_DI_Eaves"
+  ],
+  "/Game/Town/Materials/M_DI_Eaves": [
+   "/Game/Town/Textures/DI_Heartwood_BC",
+   "/Game/Town/Textures/DI_Heartwood_N",
+   "/Game/Town/Textures/DI_Heartwood_R"
+  ],
+  "/Game/Town/Materials/Instances/MI_Dust_Cream": [
+   "/Game/Town/Materials/M_DI_Cream"
+  ],
+  "/Game/Town/Materials/M_DI_Cream": [
+   "/Game/Town/Textures/DI_Chalk_BC",
+   "/Game/Town/Textures/DI_Chalk_N",
+   "/Game/Town/Textures/DI_Chalk_R",
+   "/Game/Town/Textures/DI_Freestone_BC"
+  ],
+  "/Game/Town/Materials/Instances/MI_Dust_Court": [
+   "/Game/Town/Materials/M_DI_Court"
+  ],
+  "/Game/Town/Materials/M_DI_Court": [
+   "/Game/Town/Textures/DH_Edge_BC",
+   "/Game/Town/Textures/DI_Freestone_BC",
+   "/Game/Town/Textures/DI_Lane_BC",
+   "/Game/Town/Textures/DI_Lane_N",
+   "/Game/Town/Textures/DI_Lane_R",
+   "/Game/Town/Textures/DI_Square_BC",
+   "/Game/Town/Textures/DI_Square_N",
+   "/Game/Town/Textures/DI_Square_R"
+  ],
+  "/Game/Town/Textures/DI_Lane_R": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Textures/DI_Lane_N": [
+   "/Script/InterchangeEngine"
+  ],
+  "/Game/Town/Materials/Instances/MI_Dust_Coping": [
+   "/Game/Town/Materials/M_DI_Coping"
+  ],
+  "/Game/Town/Materials/Instances/MI_Dust_ChurchStone": [
+   "/Game/Town/Materials/M_DI_ChurchStone"
+  ],
+  "/Game/Town/Materials/M_DI_ChurchStone": [
+   "/Game/Town/Textures/DI_Freestone_BC",
+   "/Game/Town/Textures/DI_Stair_BC",
+   "/Game/Town/Textures/DI_Stair_N",
+   "/Game/Town/Textures/DI_Stair_R"
+  ],
+  "/Game/Town/Materials/Instances/MI_Dust_ChurchPaving": [
+   "/Game/Town/Materials/M_DI_ChurchPaving"
+  ],
+  "/Game/Town/Materials/M_DI_ChurchPaving": [
+   "/Game/Town/Textures/DH_Edge_BC",
+   "/Game/Town/Textures/DI_Freestone_BC",
+   "/Game/Town/Textures/DI_Square_BC",
+   "/Game/Town/Textures/DI_Square_N",
+   "/Game/Town/Textures/DI_Square_R"
+  ]
+ },
+ "types": {
+  "/Game/Town/Maps/L_Town": "World",
+  "/Game/Town/Meshes/WaterStreams00": "StaticMesh",
+  "/Game/Town/Meshes/WaterSea00": "StaticMesh",
+  "/Game/Town/Meshes/WallsTown00": "StaticMesh",
+  "/Game/Town/Meshes/WallsHouses00": "StaticMesh",
+  "/Game/Town/Meshes/WallsChurch00": "StaticMesh",
+  "/Game/Town/Meshes/WallsAbbey01": "StaticMesh",
+  "/Game/Town/Meshes/WallsAbbey00": "StaticMesh",
+  "/Game/Town/Meshes/Trail16": "StaticMesh",
+  "/Game/Town/Meshes/Trail15": "StaticMesh",
+  "/Game/Town/Meshes/Trail14": "StaticMesh",
+  "/Game/Town/Meshes/Trail13": "StaticMesh",
+  "/Game/Town/Meshes/Trail12": "StaticMesh",
+  "/Game/Town/Meshes/Trail11": "StaticMesh",
+  "/Game/Town/Meshes/Trail10": "StaticMesh",
+  "/Game/Town/Meshes/Trail09": "StaticMesh",
+  "/Game/Town/Meshes/Trail08": "StaticMesh",
+  "/Game/Town/Meshes/Trail07": "StaticMesh",
+  "/Game/Town/Meshes/Trail06": "StaticMesh",
+  "/Game/Town/Meshes/Trail05": "StaticMesh",
+  "/Game/Town/Meshes/Trail04": "StaticMesh",
+  "/Game/Town/Meshes/Trail03": "StaticMesh",
+  "/Game/Town/Meshes/Trail02": "StaticMesh",
+  "/Game/Town/Meshes/Trail01": "StaticMesh",
+  "/Game/Town/Meshes/Trail00": "StaticMesh",
+  "/Game/Town/Meshes/StoneGate00": "StaticMesh",
+  "/Game/Town/Meshes/StoneCliffs00": "StaticMesh",
+  "/Game/Town/Meshes/PropsTown00": "StaticMesh",
+  "/Game/Town/Meshes/OfficeProps00": "StaticMesh",
+  "/Game/Town/Meshes/OfficeMain00": "StaticMesh",
+  "/Game/Town/Meshes/OfficeEntrance00": "StaticMesh",
+  "/Game/Town/Meshes/Market00": "StaticMesh",
+  "/Game/Town/Meshes/GroundTown00": "StaticMesh",
+  "/Game/Town/Meshes/GroundAbbey00": "StaticMesh",
+  "/Game/Town/Meshes/GateEntry00": "StaticMesh",
+  "/Game/Town/Meshes/FoliageWild02": "StaticMesh",
+  "/Game/Town/Meshes/FoliageWild01": "StaticMesh",
+  "/Game/Town/Meshes/FoliageTree02": "StaticMesh",
+  "/Game/Town/Meshes/FoliageTree01": "StaticMesh",
+  "/Game/Town/Meshes/FoliageTree00": "StaticMesh",
+  "/Game/Town/Meshes/FoliageMeadow01": "StaticMesh",
+  "/Game/Town/Meshes/FoliageMeadow00": "StaticMesh",
+  "/Game/Town/Meshes/FoliageGardens02": "StaticMesh",
+  "/Game/Town/Meshes/FoliageGardens01": "StaticMesh",
+  "/Game/Town/Meshes/FoliageGardens00": "StaticMesh",
+  "/Game/Town/Meshes/FallsBase": "StaticMesh",
+  "/Game/Town/Meshes/DecoRoof01": "StaticMesh",
+  "/Game/Town/Meshes/DecoRoof00": "StaticMesh",
+  "/Game/Town/Meshes/DecoRiser00": "StaticMesh",
+  "/Game/Town/Meshes/DecoOffice00": "StaticMesh",
+  "/Game/Town/Meshes/DecoHouses02": "StaticMesh",
+  "/Game/Town/Meshes/DecoHouses01": "StaticMesh",
+  "/Game/Town/Meshes/DecoHouses00": "StaticMesh",
+  "/Game/Town/Meshes/DecoGrove01": "StaticMesh",
+  "/Game/Town/Meshes/DecoGrove00": "StaticMesh",
+  "/Game/Town/Meshes/DecoFruit00": "StaticMesh",
+  "/Game/Town/Meshes/DecoFront00": "StaticMesh",
+  "/Game/Town/Meshes/DecoCourts00": "StaticMesh",
+  "/Game/Town/Meshes/DSWallsFarm00": "StaticMesh",
+  "/Game/Town/Meshes/DSWagon": "StaticMesh",
+  "/Game/Town/Meshes/DSTimber": "StaticMesh",
+  "/Game/Town/Meshes/DSStalls": "StaticMesh",
+  "/Game/Town/Meshes/DSRailsPerimeter00": "StaticMesh",
+  "/Game/Town/Meshes/DSHearth": "StaticMesh",
+  "/Game/Town/Meshes/DSGroundLand00": "StaticMesh",
+  "/Game/Town/Meshes/DSFoliageWild00": "StaticMesh",
+  "/Game/Town/Meshes/DSFittings": "StaticMesh",
+  "/Game/Town/Meshes/DSDress": "StaticMesh",
+  "/Game/Town/Meshes/DSDepot": "StaticMesh",
+  "/Game/Town/Meshes/DSDPWood00": "StaticMesh",
+  "/Game/Town/Meshes/DSDPVerge01": "StaticMesh",
+  "/Game/Town/Meshes/DSBivouac": "StaticMesh",
+  "/Game/Town/Meshes/DRNorth": "StaticMesh",
+  "/Game/Town/Meshes/DRMouth": "StaticMesh",
+  "/Game/Town/Meshes/DRFoot": "StaticMesh",
+  "/Game/Town/Meshes/DQMillB": "StaticMesh",
+  "/Game/Town/Meshes/DQGateFeet": "StaticMesh",
+  "/Game/Town/Meshes/DPWood11": "StaticMesh",
+  "/Game/Town/Meshes/DPWood10": "StaticMesh",
+  "/Game/Town/Meshes/DPWood09": "StaticMesh",
+  "/Game/Town/Meshes/DPWood08": "StaticMesh",
+  "/Game/Town/Meshes/DPWood07": "StaticMesh",
+  "/Game/Town/Meshes/DPWood06": "StaticMesh",
+  "/Game/Town/Meshes/DPWood05": "StaticMesh",
+  "/Game/Town/Meshes/DPWood04": "StaticMesh",
+  "/Game/Town/Meshes/DPWood03": "StaticMesh",
+  "/Game/Town/Meshes/DPWood02": "StaticMesh",
+  "/Game/Town/Meshes/DPWood01": "StaticMesh",
+  "/Game/Town/Meshes/DPWaterNeighbour": "StaticMesh",
+  "/Game/Town/Meshes/DPWaterFlow": "StaticMesh",
+  "/Game/Town/Meshes/DPVerge08": "StaticMesh",
+  "/Game/Town/Meshes/DPVerge07": "StaticMesh",
+  "/Game/Town/Meshes/DPVerge06": "StaticMesh",
+  "/Game/Town/Meshes/DPVerge05": "StaticMesh",
+  "/Game/Town/Meshes/DPVerge04": "StaticMesh",
+  "/Game/Town/Meshes/DPVerge03": "StaticMesh",
+  "/Game/Town/Meshes/DPVerge02": "StaticMesh",
+  "/Game/Town/Meshes/DPSpurs": "StaticMesh",
+  "/Game/Town/Meshes/DPMortar": "StaticMesh",
+  "/Game/Town/Meshes/DPLantern": "StaticMesh",
+  "/Game/Town/Meshes/DPLandings": "StaticMesh",
+  "/Game/Town/Meshes/DPHeadbank": "StaticMesh",
+  "/Game/Town/Meshes/DPCape": "StaticMesh",
+  "/Game/Town/Meshes/DPBreakwater": "StaticMesh",
+  "/Game/Town/Meshes/DOThrift": "StaticMesh",
+  "/Game/Town/Meshes/DOSecure": "StaticMesh",
+  "/Game/Town/Meshes/DOOak": "StaticMesh",
+  "/Game/Town/Meshes/DOMeadow05": "StaticMesh",
+  "/Game/Town/Meshes/DOMeadow04": "StaticMesh",
+  "/Game/Town/Meshes/DOMeadow03": "StaticMesh",
+  "/Game/Town/Meshes/DOMeadow02": "StaticMesh",
+  "/Game/Town/Meshes/DOMeadow01": "StaticMesh",
+  "/Game/Town/Meshes/DOLinden": "StaticMesh",
+  "/Game/Town/Meshes/DOIslet": "StaticMesh",
+  "/Game/Town/Meshes/DOGale": "StaticMesh",
+  "/Game/Town/Meshes/DOFringe": "StaticMesh",
+  "/Game/Town/Meshes/DOFir": "StaticMesh",
+  "/Game/Town/Meshes/DOFallsWater": "StaticMesh",
+  "/Game/Town/Meshes/DLSkyDome": "StaticMesh",
+  "/Game/Town/Meshes/DLHeath": "StaticMesh",
+  "/Game/Town/Meshes/DLCleft": "StaticMesh",
+  "/Game/Town/Meshes/DJSetts": "StaticMesh",
+  "/Game/Town/Meshes/DJSeat": "StaticMesh",
+  "/Game/Town/Meshes/DJLinden": "StaticMesh",
+  "/Game/Town/Meshes/DJJoinery": "StaticMesh",
+  "/Game/Town/Meshes/DJCypress": "StaticMesh",
+  "/Game/Town/Meshes/DJBox": "StaticMesh",
+  "/Game/Town/Meshes/DICascade": "StaticMesh",
+  "/Game/Town/Meshes/DICanopy": "StaticMesh",
+  "/Game/Town/Meshes/DIAbutment": "StaticMesh",
+  "/Game/Town/Meshes/BridgeEntry00": "StaticMesh",
+  "/Game/Town/Meshes/BridgeChapel00": "StaticMesh",
+  "/Game/Town/Meshes/AddedStone00": "StaticMesh",
+  "/Game/Town/Materials/M_Window": "Material",
+  "/Game/Town/Materials/M_Wax": "Material",
+  "/Game/Town/Materials/M_Vellum": "Material",
+  "/Game/Town/Materials/M_Vault": "Material",
+  "/Game/Town/Textures/Vault_R": "Texture2D",
+  "/Game/Town/Textures/Vault_N": "Texture2D",
+  "/Game/Town/Textures/Vault_BC": "Texture2D",
+  "/Game/Town/Materials/M_Shutters": "Material",
+  "/Game/Town/Materials/M_Runner": "Material",
+  "/Game/Town/Materials/M_Planks": "Material",
+  "/Game/Town/Textures/Deck_R": "Texture2D",
+  "/Game/Town/Textures/Deck_N": "Texture2D",
+  "/Game/Town/Textures/Deck_BC": "Texture2D",
+  "/Game/Town/Materials/M_Paving": "Material",
+  "/Game/Town/Textures/Paving_R": "Texture2D",
+  "/Game/Town/Textures/Paving_N": "Texture2D",
+  "/Game/Town/Textures/Paving_BC": "Texture2D",
+  "/Game/Town/Materials/M_Paper": "Material",
+  "/Game/Town/Materials/M_Oak": "Material",
+  "/Game/Town/Materials/M_Linen": "Material",
+  "/Game/Town/Materials/M_Limewash": "Material",
+  "/Game/Town/Materials/M_Leaves": "Material",
+  "/Game/Town/Materials/M_Lantern_Office": "Material",
+  "/Game/Town/Materials/M_Lantern": "Material",
+  "/Game/Town/Materials/M_Iron": "Material",
+  "/Game/Town/Materials/M_Ink": "Material",
+  "/Game/Town/Materials/M_Honey": "Material",
+  "/Game/Town/Materials/M_Grass": "Material",
+  "/Game/Town/Textures/Grass_R": "Texture2D",
+  "/Game/Town/Textures/Grass_N": "Texture2D",
+  "/Game/Town/Textures/Grass_BC": "Texture2D",
+  "/Game/Town/Materials/M_Garden03": "Material",
+  "/Game/Town/Materials/M_Garden02": "Material",
+  "/Game/Town/Materials/M_Garden01": "Material",
+  "/Game/Town/Materials/M_Eaves": "Material",
+  "/Game/Town/Materials/M_Dirt": "Material",
+  "/Game/Town/Textures/Dirt_R": "Texture2D",
+  "/Game/Town/Textures/Dirt_N": "Texture2D",
+  "/Game/Town/Textures/Dirt_BC": "Texture2D",
+  "/Game/Town/Materials/M_Daylight": "Material",
+  "/Game/Town/Materials/M_DS_Turf": "Material",
+  "/Game/Town/Textures/Terrain_BC": "Texture2D",
+  "/Game/Town/Textures/StableYard": "Texture2D",
+  "/Game/Town/Textures/SlateChip": "Texture2D",
+  "/Game/Town/Textures/Paths": "Texture2D",
+  "/Game/Town/Textures/LimeCloud": "Texture2D",
+  "/Game/Town/Textures/DI_Trail_N": "Texture2D",
+  "/Game/Town/Textures/DI_Trail_BC": "Texture2D",
+  "/Game/Town/Textures/DI_Shoulder_BC": "Texture2D",
+  "/Game/Town/Textures/DI_Freestone_BC": "Texture2D",
+  "/Game/Town/Textures/DI_Chalk_BC": "Texture2D",
+  "/Game/Town/Materials/M_DS_Flank": "Material",
+  "/Game/Town/Textures/Seams": "Texture2D",
+  "/Game/Town/Textures/Contour": "Texture2D",
+  "/Game/Town/Materials/M_DS_Burnished": "Material",
+  "/Game/Town/Materials/M_DS_Approach": "Material",
+  "/Game/Town/Textures/TerrainEast_BC": "Texture2D",
+  "/Game/Town/Materials/M_DR_WashSpray": "Material",
+  "/Game/Town/Textures/DI_Whitewater_BC": "Texture2D",
+  "/Game/Town/Materials/M_DR_WashFoam": "Material",
+  "/Game/Town/Materials/M_DR_Soil_TerrainWest": "Material",
+  "/Game/Town/Textures/TerrainWest_BC": "Texture2D",
+  "/Game/Town/Materials/M_DR_Soil_TerrainEast": "Material",
+  "/Game/Town/Materials/M_DR_PourPlume": "Material",
+  "/Game/Town/Materials/M_DR_PourCrest": "Material",
+  "/Game/Town/Materials/M_DR_Moss": "Material",
+  "/Game/Town/Materials/M_DR_LowShrub": "Material",
+  "/Game/Town/Materials/M_DR_Ledge": "Material",
+  "/Game/Town/Materials/M_DR_Gneiss": "Material",
+  "/Game/Town/Materials/M_DR_Channel": "Material",
+  "/Game/Town/Textures/Current": "Texture2D",
+  "/Game/Town/Textures/Bathymetry": "Texture2D",
+  "/Game/Town/Materials/M_DQ_Tarn": "Material",
+  "/Game/Town/Materials/M_DQ_Soil_TerrainShore": "Material",
+  "/Game/Town/Textures/TerrainShore_BC": "Texture2D",
+  "/Game/Town/Materials/M_DQ_Soil_TerrainNW": "Material",
+  "/Game/Town/Textures/TerrainNW_BC": "Texture2D",
+  "/Game/Town/Materials/M_DQ_Soil_Terrain": "Material",
+  "/Game/Town/Materials/M_DQ_Rampart2": "Material",
+  "/Game/Town/Textures/DI_Freestone_R": "Texture2D",
+  "/Game/Town/Textures/DI_Freestone_N": "Texture2D",
+  "/Game/Town/Materials/M_DQ_Rampart1": "Material",
+  "/Game/Town/Textures/DI_Stair_R": "Texture2D",
+  "/Game/Town/Textures/DI_Stair_N": "Texture2D",
+  "/Game/Town/Textures/DI_Stair_BC": "Texture2D",
+  "/Game/Town/Materials/M_DQ_Rampart0": "Material",
+  "/Game/Town/Materials/M_DQ_PourVeil": "Material",
+  "/Game/Town/Materials/M_DQ_Pennant": "Material",
+  "/Game/Town/Materials/M_DQ_MillShade": "Material",
+  "/Game/Town/Materials/M_DQ_Mill9": "Material",
+  "/Game/Town/Textures/DI_Heartwood_R": "Texture2D",
+  "/Game/Town/Textures/DI_Heartwood_N": "Texture2D",
+  "/Game/Town/Textures/DI_Heartwood_BC": "Texture2D",
+  "/Game/Town/Materials/M_DQ_Mill8": "Material",
+  "/Game/Town/Materials/M_DQ_Mill7": "Material",
+  "/Game/Town/Textures/DI_Fired_R": "Texture2D",
+  "/Game/Town/Textures/DI_Fired_N": "Texture2D",
+  "/Game/Town/Textures/DI_Fired_BC": "Texture2D",
+  "/Game/Town/Materials/M_DQ_Mill3": "Material",
+  "/Game/Town/Textures/DI_Chalk_R": "Texture2D",
+  "/Game/Town/Textures/DI_Chalk_N": "Texture2D",
+  "/Game/Town/Materials/M_DQ_Mill2": "Material",
+  "/Game/Town/Materials/M_DQ_Mill1": "Material",
+  "/Game/Town/Materials/M_DQ_Gneiss": "Material",
+  "/Game/Town/Materials/M_DQ_FieldsAir": "Material",
+  "/Game/Town/Materials/M_DQ_DQWood": "Material",
+  "/Game/Town/Materials/M_DQ_DQMasonry": "Material",
+  "/Game/Town/Materials/M_DQ_DQIron": "Material",
+  "/Game/Town/Materials/M_DQ_Cleft": "Material",
+  "/Game/Town/Materials/M_DQ_Chapel": "Material",
+  "/Game/Town/Materials/M_DP_WashSpray": "Material",
+  "/Game/Town/Materials/M_DP_WashFoam": "Material",
+  "/Game/Town/Materials/M_DP_Sea": "Material",
+  "/Game/Town/Materials/M_DP_Pigment": "Material",
+  "/Game/Town/Materials/M_DP_LaceVeil": "Material",
+  "/Game/Town/Materials/M_DP_LacePlume": "Material",
+  "/Game/Town/Materials/M_DP_LaceCrest": "Material",
+  "/Game/Town/Materials/M_DP_Field": "Material",
+  "/Game/Town/Materials/M_DP_Channel": "Material",
+  "/Game/Town/Materials/M_DO_Spray": "Material",
+  "/Game/Town/Textures/DOLeaves": "Texture2D",
+  "/Game/Town/Materials/M_DO_Lichen": "Material",
+  "/Game/Town/Materials/M_DO_HeathGold": "Material",
+  "/Game/Town/Materials/M_DO_HeathEdge": "Material",
+  "/Game/Town/Materials/M_DO_HeathDark": "Material",
+  "/Game/Town/Materials/M_DO_Heath": "Material",
+  "/Game/Town/Materials/M_DO_DNRock": "Material",
+  "/Game/Town/Materials/M_DO_DNPetal": "Material",
+  "/Game/Town/Materials/M_DO_Crown": "Material",
+  "/Game/Town/Materials/M_DO_Bough": "Material",
+  "/Game/Town/Materials/M_DO_Blade": "Material",
+  "/Game/Town/Materials/M_DO_Bark": "Material",
+  "/Game/Town/Materials/M_DN_SeaPine": "Material",
+  "/Game/Town/Materials/M_DN_Gouache_Terracotta": "Material",
+  "/Game/Town/Materials/M_DN_Gouache_Stair": "Material",
+  "/Game/Town/Materials/M_DN_Gouache_SlateLight": "Material",
+  "/Game/Town/Textures/DI_BlueSlate_R": "Texture2D",
+  "/Game/Town/Textures/DI_BlueSlate_N": "Texture2D",
+  "/Game/Town/Textures/DI_BlueSlate_BC": "Texture2D",
+  "/Game/Town/Materials/M_DN_Gouache_Slate": "Material",
+  "/Game/Town/Materials/M_DN_Gouache_Shutters": "Material",
+  "/Game/Town/Materials/M_DN_Gouache_Oak": "Material",
+  "/Game/Town/Materials/M_DN_Gouache_Masonry": "Material",
+  "/Game/Town/Materials/M_DN_Gouache_M_DJ_Wash": "Material",
+  "/Game/Town/Materials/M_DN_Gouache_M_DJ_OldStone": "Material",
+  "/Game/Town/Textures/DJ_Square_R": "Texture2D",
+  "/Game/Town/Textures/DJ_Square_N": "Texture2D",
+  "/Game/Town/Textures/DJ_Square_BC": "Texture2D",
+  "/Game/Town/Textures/DJ_Lane_R": "Texture2D",
+  "/Game/Town/Textures/DJ_Lane_N": "Texture2D",
+  "/Game/Town/Textures/DJ_Lane_BC": "Texture2D",
+  "/Game/Town/Textures/DI_Square_BC": "Texture2D",
+  "/Game/Town/Textures/DI_Lane_BC": "Texture2D",
+  "/Game/Town/Textures/DH_Edge_BC": "Texture2D",
+  "/Game/Town/Materials/M_DN_Gouache_M_DJ_Heartwood": "Material",
+  "/Game/Town/Materials/M_DN_Gouache_M_DJ_Casement": "Material",
+  "/Game/Town/Materials/M_DN_Gouache_Limewash": "Material",
+  "/Game/Town/Materials/M_DN_Gouache_Eaves": "Material",
+  "/Game/Town/Materials/M_DN_Gouache_Cream": "Material",
+  "/Game/Town/Materials/M_DN_Gouache_Coping": "Material",
+  "/Game/Town/Materials/M_DN_Gouache_Brick": "Material",
+  "/Game/Town/Materials/M_DN_Gouache_Ashlar": "Material",
+  "/Game/Town/Materials/M_DN_DNStem": "Material",
+  "/Game/Town/Materials/M_DN_DNGrass": "Material",
+  "/Game/Town/Materials/M_DK_Petal": "Material",
+  "/Game/Town/Materials/M_DK_Gold": "Material",
+  "/Game/Town/Materials/M_DK_BladeTip": "Material",
+  "/Game/Town/Materials/M_DK_BladeDark": "Material",
+  "/Game/Town/Materials/M_DK_Blade": "Material",
+  "/Game/Town/Materials/M_DJ_RockWarm": "Material",
+  "/Game/Town/Textures/Rock_BC": "Texture2D",
+  "/Game/Town/Textures/DI_Shoulder_R": "Texture2D",
+  "/Game/Town/Textures/DI_Shoulder_N": "Texture2D",
+  "/Game/Town/Materials/M_DJ_RockLight": "Material",
+  "/Game/Town/Materials/M_DJ_LindenBark": "Material",
+  "/Game/Town/Materials/M_DJ_Iron": "Material",
+  "/Game/Town/Materials/M_DJ_FineSpray": "Material",
+  "/Game/Town/Textures/DJ_Fans": "Texture2D",
+  "/Game/Town/Materials/M_DJ_Copper": "Material",
+  "/Game/Town/Materials/M_DJ_Bronze": "Material",
+  "/Game/Town/Materials/M_DJ_Brass": "Material",
+  "/Game/Town/Materials/M_DI_Window": "Material",
+  "/Game/Town/Materials/M_DI_LeafSun": "Material",
+  "/Game/Town/Materials/M_DI_LeafMid": "Material",
+  "/Game/Town/Materials/M_DI_LeafLight": "Material",
+  "/Game/Town/Materials/M_DI_LeafDeep": "Material",
+  "/Game/Town/Materials/M_DI_Coping": "Material",
+  "/Game/Town/Materials/M_DI_Branch": "Material",
+  "/Game/Town/Materials/M_DI_Ashlar": "Material",
+  "/Game/Town/Materials/M_DHWood": "Material",
+  "/Game/Town/Textures/DH_WoodGrain_R": "Texture2D",
+  "/Game/Town/Textures/DH_WoodGrain_N": "Texture2D",
+  "/Game/Town/Textures/DH_WoodGrain_BC": "Texture2D",
+  "/Game/Town/Materials/M_DHTrim": "Material",
+  "/Game/Town/Materials/M_DHStone": "Material",
+  "/Game/Town/Textures/DH_WarmStone_R": "Texture2D",
+  "/Game/Town/Textures/DH_WarmStone_N": "Texture2D",
+  "/Game/Town/Textures/DH_WarmStone_BC": "Texture2D",
+  "/Game/Town/Materials/M_DHMetal": "Material",
+  "/Game/Town/Materials/M_DHLeaf": "Material",
+  "/Game/Town/Materials/M_DHGlow": "Material",
+  "/Game/Town/Materials/M_Coping": "Material",
+  "/Game/Town/Textures/Coping_R": "Texture2D",
+  "/Game/Town/Textures/Coping_N": "Texture2D",
+  "/Game/Town/Textures/Coping_BC": "Texture2D",
+  "/Game/Town/Materials/M_Blossom04": "Material",
+  "/Game/Town/Materials/M_Blossom03": "Material",
+  "/Game/Town/Materials/M_Blossom02": "Material",
+  "/Game/Town/Materials/M_Blossom01": "Material",
+  "/Game/Town/Materials/Instances/MI_TarnRockWarm": "MaterialInstanceConstant",
+  "/Game/Town/Materials/Instances/MI_TarnRockLight": "MaterialInstanceConstant",
+  "/Game/Town/Materials/Instances/MI_TarnRockDark": "MaterialInstanceConstant",
+  "/Game/Town/Materials/Instances/MI_TarnCrack": "MaterialInstanceConstant",
+  "/Game/Town/Materials/Instances/MI_Summer": "MaterialInstanceConstant",
+  "/Game/Town/Textures/Summer": "Texture2D",
+  "/Game/Town/Materials/M_DL_MaritimeSky": "Material",
+  "/Game/Town/Textures/MaritimeNoon": "Texture2D",
+  "/Game/Town/Materials/Instances/MI_Dust_Shutters": "MaterialInstanceConstant",
+  "/Game/Town/Materials/M_DI_Shutters": "Material",
+  "/Game/Town/Materials/Instances/MI_Dust_Oak": "MaterialInstanceConstant",
+  "/Game/Town/Materials/M_DI_Oak": "Material",
+  "/Game/Town/Materials/Instances/MI_Dust_Limewash": "MaterialInstanceConstant",
+  "/Game/Town/Materials/M_DI_Limewash": "Material",
+  "/Game/Town/Materials/Instances/MI_Dust_Finish_Bridge": "MaterialInstanceConstant",
+  "/Game/Town/Materials/M_DI_Finish_Bridge": "Material",
+  "/Game/Town/Textures/DI_Square_R": "Texture2D",
+  "/Game/Town/Textures/DI_Square_N": "Texture2D",
+  "/Game/Town/Materials/Instances/MI_Dust_Eaves": "MaterialInstanceConstant",
+  "/Game/Town/Materials/M_DI_Eaves": "Material",
+  "/Game/Town/Materials/Instances/MI_Dust_Cream": "MaterialInstanceConstant",
+  "/Game/Town/Materials/M_DI_Cream": "Material",
+  "/Game/Town/Materials/Instances/MI_Dust_Court": "MaterialInstanceConstant",
+  "/Game/Town/Materials/M_DI_Court": "Material",
+  "/Game/Town/Textures/DI_Lane_R": "Texture2D",
+  "/Game/Town/Textures/DI_Lane_N": "Texture2D",
+  "/Game/Town/Materials/Instances/MI_Dust_Coping": "MaterialInstanceConstant",
+  "/Game/Town/Materials/Instances/MI_Dust_ChurchStone": "MaterialInstanceConstant",
+  "/Game/Town/Materials/M_DI_ChurchStone": "Material",
+  "/Game/Town/Materials/Instances/MI_Dust_ChurchPaving": "MaterialInstanceConstant",
+  "/Game/Town/Materials/M_DI_ChurchPaving": "Material"
+ },
+ "missing": {},
+ "external": [
+  "/Engine/EditorResources/LightIcons/S_LightError",
+  "/Engine/EngineMaterials/WorldGridMaterial",
+  "/Script/InterchangeEngine",
+  "/Script/NavigationSystem"
+ ],
+ "softs": {}
+}

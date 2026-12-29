@@ -1,0 +1,81 @@
+{
+  "entries": [
+    {
+      "file": "GroundLand00.fbx",
+      "source": 360000,
+      "kept": 356095,
+      "removed": 3905,
+      "removed_per_tree": {
+        "surface": 3905
+      },
+      "source_sha256": "16c39778d6d0c86f3e01123e9c255ac225aa29d81164d69f4684d0732bf7f32d",
+      "sha256": "87a8f9170250cb11d93e245ed7532f58ee0c990203310138667a9b03ef3c0706",
+      "slots": [
+        "Terrain",
+        "Rock",
+        "TerrainWest",
+        "TerrainEast",
+        "TerrainShore"
+      ]
+    },
+    {
+      "file": "GroundLand01.fbx",
+      "source": 210898,
+      "kept": 210530,
+      "removed": 368,
+      "removed_per_tree": {
+        "surface": 368
+      },
+      "source_sha256": "882494f72e3f5409a7aa30a7271db9234937c696a816fcfdcddef6bd5c278f42",
+      "sha256": "50cba7e12e0c285b2cfd97e0357c87c37e53297503385f915e2baaa429718a27",
+      "slots": [
+        "Rock",
+        "TerrainWest",
+        "TerrainEast",
+        "TerrainNW",
+        "TerrainShore"
+      ]
+    },
+    {
+      "file": "StoneCliffs00.fbx",
+      "source": 206401,
+      "kept": 195890,
+      "removed": 10511,
+      "removed_per_tree": {
+        "surface": 10511
+      },
+      "source_sha256": "17ca8b174fe7fa57a8fe9c516bd3e7b57505a7f9ce0098626c9573e309f3bed8",
+      "sha256": "5a0db7b2f764f5641370f5e3203d74f101c514b46e10c832c45ef9950140e182",
+      "slots": [
+        "Rock",
+        "Grass"
+      ]
+    },
+    {
+      "file": "DJSeat.fbx",
+      "source": 11878,
+      "kept": 2720,
+      "removed": 9158,
+      "removed_per_tree": {
+        "surface": 9158
+      },
+      "source_sha256": "780dae984fffbef5539325a1fc6f3199e670ee8254910f7725b4d7dc8ffa4aae",
+      "sha256": "c832a4c8a3676753aefa0dc2e536b9dfcd796d510dfdf657c6c9ec5dc9dcbf6d",
+      "slots": [
+        "RockDark",
+        "Rock",
+        "RockWarm",
+        "RockLight",
+        "Ashlar",
+        "Coping"
+      ]
+    }
+  ],
+  "stone_parts": 151,
+  "range_m": [
+    5,
+    106.5,
+    -8.5,
+    53.7
+  ]
+}

@@ -1,0 +1,587 @@
+{
+  "checks": {
+    "DPVerge01": {
+      "arms": 7046,
+      "detached_blades": 0,
+      "highest_blade_anchored_end_m": -0.031707763671875,
+      "highest_stem_m": -0.035858154296875,
+      "normalZ_min": 0.8515828251838684,
+      "wind_x": [
+        0.0,
+        0.8799999952316284
+      ],
+      "anchor_error_m": 0.0,
+      "nominal_edge_min_m": 0.0906365162440297,
+      "nearest_width_determining_road_center_m": 2.04063651624403,
+      "surveyed_centerline_min_m": 1.5662856295983343,
+      "contacts": {
+        "WallsFarm00": 0,
+        "BridgeEntry00": 0,
+        "GateEntry00": 0,
+        "StoneGate00": 0,
+        "StoneCliffs00": 0,
+        "DO | Strata": 0,
+        "DO | Wet shore": 0,
+        "DO | Islet": 0,
+        "GroundTown00": 0,
+        "WallsTown00": 0,
+        "RailsPerimeter00": 4
+      },
+      "water": [
+        0,
+        0,
+        0
+      ],
+      "rock_count": 3,
+      "minimum_embed_m": 0.05738067626953125,
+      "minimum_reveal_m": 0.0695037841796875
+    },
+    "DPVerge01_Far": {
+      "arms": 3068,
+      "detached_blades": 0,
+      "highest_blade_anchored_end_m": -0.032123565673828125,
+      "highest_stem_m": -0.0351409912109375,
+      "normalZ_min": 0.8515851497650146,
+      "wind_x": [
+        0.0,
+        0.8799999952316284
+      ],
+      "anchor_error_m": 0.0,
+      "nominal_edge_min_m": 0.09373552199680965,
+      "nearest_width_determining_road_center_m": 2.0437355219968096,
+      "surveyed_centerline_min_m": 1.5857306116425587,
+      "contacts": {
+        "WallsFarm00": 0,
+        "BridgeEntry00": 0,
+        "GateEntry00": 0,
+        "StoneGate00": 0,
+        "StoneCliffs00": 0,
+        "DO | Strata": 0,
+        "DO | Wet shore": 0,
+        "DO | Islet": 0,
+        "GroundTown00": 0,
+        "WallsTown00": 0,
+        "RailsPerimeter00": 0
+      },
+      "water": [
+        0,
+        0,
+        0
+      ],
+      "rock_count": 3,
+      "minimum_embed_m": 0.05738067626953125,
+      "minimum_reveal_m": 0.0695037841796875
+    },
+    "DPVerge02": {
+      "arms": 20468,
+      "detached_blades": 0,
+      "highest_blade_anchored_end_m": -0.031597137451171875,
+      "highest_stem_m": -0.0330963134765625,
+      "normalZ_min": 0.8485211133956909,
+      "wind_x": [
+        0.0,
+        0.8799999952316284
+      ],
+      "anchor_error_m": 0.0,
+      "nominal_edge_min_m": 0.09209318215479896,
+      "nearest_width_determining_road_center_m": 1.542093182154799,
+      "surveyed_centerline_min_m": 1.96531557926151,
+      "contacts": {
+        "WallsFarm00": 0,
+        "BridgeEntry00": 0,
+        "GateEntry00": 0,
+        "StoneGate00": 0,
+        "StoneCliffs00": 0,
+        "DO | Strata": 0,
+        "DO | Wet shore": 0,
+        "DO | Islet": 0,
+        "GroundTown00": 0,
+        "WallsTown00": 0,
+        "RailsPerimeter00": 0
+      },
+      "water": [
+        0,
+        0,
+        0
+      ],
+      "rock_count": 19,
+      "minimum_embed_m": 0.02254486083984375,
+      "minimum_reveal_m": 0.02428436279296875
+    },
+    "DPVerge02_Far": {
+      "arms": 9176,
+      "detached_blades": 0,
+      "highest_blade_anchored_end_m": -0.0317230224609375,
+      "highest_stem_m": -0.0317840576171875,
+      "normalZ_min": 0.8515851497650146,
+      "wind_x": [
+        0.0,
+        0.8799999952316284
+      ],
+      "anchor_error_m": 0.0,
+      "nominal_edge_min_m": 0.0970479152873929,
+      "nearest_width_determining_road_center_m": 1.5470479152873928,
+      "surveyed_centerline_min_m": 1.9598985092008832,
+      "contacts": {
+        "WallsFarm00": 0,
+        "BridgeEntry00": 0,
+        "GateEntry00": 0,
+        "StoneGate00": 0,
+        "StoneCliffs00": 0,
+        "DO | Strata": 0,
+        "DO | Wet shore": 0,
+        "DO | Islet": 0,
+        "GroundTown00": 0,
+        "WallsTown00": 0,
+        "RailsPerimeter00": 0
+      },
+      "water": [
+        0,
+        0,
+        0
+      ],
+      "rock_count": 19,
+      "minimum_embed_m": 0.02254486083984375,
+      "minimum_reveal_m": 0.02428436279296875
+    },
+    "DPVerge03": {
+      "arms": 11664,
+      "detached_blades": 0,
+      "highest_blade_anchored_end_m": -0.03191375732421875,
+      "highest_stem_m": -0.0348358154296875,
+      "normalZ_min": 0.8515838980674744,
+      "wind_x": [
+        0.0,
+        0.8799999952316284
+      ],
+      "anchor_error_m": 0.0,
+      "nominal_edge_min_m": 0.08162721982233162,
+      "nearest_width_determining_road_center_m": 1.4486613194885214,
+      "surveyed_centerline_min_m": 2.0316272198223317,
+      "contacts": {
+        "WallsFarm00": 0,
+        "BridgeEntry00": 0,
+        "GateEntry00": 0,
+        "StoneGate00": 0,
+        "StoneCliffs00": 0,
+        "DO | Strata": 0,
+        "DO | Wet shore": 0,
+        "DO | Islet": 0,
+        "GroundTown00": 0,
+        "WallsTown00": 0,
+        "RailsPerimeter00": 0
+      },
+      "water": [
+        0,
+        0,
+        0
+      ],
+      "rock_count": 5,
+      "minimum_embed_m": 0.02593994140625,
+      "minimum_reveal_m": 0.0286865234375
+    },
+    "DPVerge03_Far": {
+      "arms": 5190,
+      "detached_blades": 0,
+      "highest_blade_anchored_end_m": -0.03179931640625,
+      "highest_stem_m": -0.0339202880859375,
+      "normalZ_min": 0.8515843152999878,
+      "wind_x": [
+        0.0,
+        0.8799999952316284
+      ],
+      "anchor_error_m": 0.0,
+      "nominal_edge_min_m": 0.09836562156440895,
+      "nearest_width_determining_road_center_m": 1.4518585438436329,
+      "surveyed_centerline_min_m": 2.0483653831458297,
+      "contacts": {
+        "WallsFarm00": 0,
+        "BridgeEntry00": 0,
+        "GateEntry00": 0,
+        "StoneGate00": 0,
+        "StoneCliffs00": 0,
+        "DO | Strata": 0,
+        "DO | Wet shore": 0,
+        "DO | Islet": 0,
+        "GroundTown00": 0,
+        "WallsTown00": 0,
+        "RailsPerimeter00": 0
+      },
+      "water": [
+        0,
+        0,
+        0
+      ],
+      "rock_count": 5,
+      "minimum_embed_m": 0.02593994140625,
+      "minimum_reveal_m": 0.0286865234375
+    },
+    "DPVerge04": {
+      "arms": 26204,
+      "detached_blades": 0,
+      "highest_blade_anchored_end_m": -0.031951904296875,
+      "highest_stem_m": -0.03521728515625,
+      "normalZ_min": 0.8452161550521851,
+      "wind_x": [
+        0.0,
+        0.8799999952316284
+      ],
+      "anchor_error_m": 0.0,
+      "nominal_edge_min_m": 0.07958437862958458,
+      "nearest_width_determining_road_center_m": 2.2695843786295846,
+      "surveyed_centerline_min_m": 137.26199695337723,
+      "contacts": {
+        "WallsFarm00": 0,
+        "BridgeEntry00": 0,
+        "GateEntry00": 0,
+        "StoneGate00": 0,
+        "StoneCliffs00": 0,
+        "DO | Strata": 0,
+        "DO | Wet shore": 0,
+        "DO | Islet": 0,
+        "GroundTown00": 0,
+        "WallsTown00": 0,
+        "RailsPerimeter00": 0
+      },
+      "water": [
+        0,
+        0,
+        0
+      ],
+      "rock_count": 18,
+      "minimum_embed_m": 0.02207183837890625,
+      "minimum_reveal_m": 0.02545928955078125
+    },
+    "DPVerge04_Far": {
+      "arms": 11522,
+      "detached_blades": 0,
+      "highest_blade_anchored_end_m": -0.03171539306640625,
+      "highest_stem_m": -0.0343780517578125,
+      "normalZ_min": 0.8515863418579102,
+      "wind_x": [
+        0.0,
+        0.8799999952316284
+      ],
+      "anchor_error_m": 0.0,
+      "nominal_edge_min_m": 0.08508789345462231,
+      "nearest_width_determining_road_center_m": 2.2750878934546224,
+      "surveyed_centerline_min_m": 137.29818766266783,
+      "contacts": {
+        "WallsFarm00": 0,
+        "BridgeEntry00": 0,
+        "GateEntry00": 0,
+        "StoneGate00": 0,
+        "StoneCliffs00": 0,
+        "DO | Strata": 0,
+        "DO | Wet shore": 0,
+        "DO | Islet": 0,
+        "GroundTown00": 0,
+        "WallsTown00": 0,
+        "RailsPerimeter00": 0
+      },
+      "water": [
+        0,
+        0,
+        0
+      ],
+      "rock_count": 18,
+      "minimum_embed_m": 0.02207183837890625,
+      "minimum_reveal_m": 0.02545928955078125
+    },
+    "DPVerge05": {
+      "arms": 15596,
+      "detached_blades": 0,
+      "highest_blade_anchored_end_m": -0.0314483642578125,
+      "highest_stem_m": -0.03521728515625,
+      "normalZ_min": 0.851586103439331,
+      "wind_x": [
+        0.0,
+        0.8799999952316284
+      ],
+      "anchor_error_m": 0.0,
+      "nominal_edge_min_m": 0.09283352889712046,
+      "nearest_width_determining_road_center_m": 2.2828335288971204,
+      "surveyed_centerline_min_m": 113.62565129853013,
+      "contacts": {
+        "WallsFarm00": 0,
+        "BridgeEntry00": 0,
+        "GateEntry00": 0,
+        "StoneGate00": 0,
+        "StoneCliffs00": 0,
+        "DO | Strata": 0,
+        "DO | Wet shore": 0,
+        "DO | Islet": 0,
+        "GroundTown00": 0,
+        "WallsTown00": 0,
+        "RailsPerimeter00": 0
+      },
+      "water": [
+        0,
+        0,
+        0
+      ],
+      "rock_count": 7,
+      "minimum_embed_m": 0.0348358154296875,
+      "minimum_reveal_m": 0.03784942626953125
+    },
+    "DPVerge05_Far": {
+      "arms": 6722,
+      "detached_blades": 0,
+      "highest_blade_anchored_end_m": -0.03220367431640625,
+      "highest_stem_m": -0.03436279296875,
+      "normalZ_min": 0.851585328578949,
+      "wind_x": [
+        0.0,
+        0.8799999952316284
+      ],
+      "anchor_error_m": 0.0,
+      "nominal_edge_min_m": 0.09519062691324606,
+      "nearest_width_determining_road_center_m": 2.285190626913246,
+      "surveyed_centerline_min_m": 113.62814024462722,
+      "contacts": {
+        "WallsFarm00": 0,
+        "BridgeEntry00": 0,
+        "GateEntry00": 0,
+        "StoneGate00": 0,
+        "StoneCliffs00": 0,
+        "DO | Strata": 0,
+        "DO | Wet shore": 0,
+        "DO | Islet": 0,
+        "GroundTown00": 0,
+        "WallsTown00": 0,
+        "RailsPerimeter00": 0
+      },
+      "water": [
+        0,
+        0,
+        0
+      ],
+      "rock_count": 7,
+      "minimum_embed_m": 0.0348358154296875,
+      "minimum_reveal_m": 0.03784942626953125
+    },
+    "DPVerge06": {
+      "arms": 10994,
+      "detached_blades": 0,
+      "highest_blade_anchored_end_m": -0.032169342041015625,
+      "highest_stem_m": -0.036163330078125,
+      "normalZ_min": 0.8456365466117859,
+      "wind_x": [
+        0.0,
+        0.8799999952316284
+      ],
+      "anchor_error_m": 0.0,
+      "nominal_edge_min_m": 0.09081448208830503,
+      "nearest_width_determining_road_center_m": 2.280814482088305,
+      "surveyed_centerline_min_m": 3.345121917268066,
+      "contacts": {
+        "WallsFarm00": 0,
+        "BridgeEntry00": 0,
+        "GateEntry00": 0,
+        "StoneGate00": 0,
+        "StoneCliffs00": 0,
+        "DO | Strata": 0,
+        "DO | Wet shore": 0,
+        "DO | Islet": 0,
+        "GroundTown00": 0,
+        "WallsTown00": 0,
+        "RailsPerimeter00": 0
+      },
+      "water": [
+        0,
+        0,
+        0
+      ],
+      "rock_count": 9,
+      "minimum_embed_m": 0.026004791259765625,
+      "minimum_reveal_m": 0.026073455810546875
+    },
+    "DPVerge06_Far": {
+      "arms": 4472,
+      "detached_blades": 0,
+      "highest_blade_anchored_end_m": -0.032192230224609375,
+      "highest_stem_m": -0.0355224609375,
+      "normalZ_min": 0.8515862822532654,
+      "wind_x": [
+        0.0,
+        0.8799999952316284
+      ],
+      "anchor_error_m": 0.0,
+      "nominal_edge_min_m": 0.09863108981242213,
+      "nearest_width_determining_road_center_m": 2.288631089812422,
+      "surveyed_centerline_min_m": 3.3625568168501867,
+      "contacts": {
+        "WallsFarm00": 0,
+        "BridgeEntry00": 0,
+        "GateEntry00": 0,
+        "StoneGate00": 0,
+        "StoneCliffs00": 0,
+        "DO | Strata": 0,
+        "DO | Wet shore": 0,
+        "DO | Islet": 0,
+        "GroundTown00": 0,
+        "WallsTown00": 0,
+        "RailsPerimeter00": 0
+      },
+      "water": [
+        0,
+        0,
+        0
+      ],
+      "rock_count": 9,
+      "minimum_embed_m": 0.026004791259765625,
+      "minimum_reveal_m": 0.026073455810546875
+    },
+    "DPVerge07": {
+      "arms": 15886,
+      "detached_blades": 0,
+      "highest_blade_anchored_end_m": -0.03182411193847656,
+      "highest_stem_m": -0.03800773620605469,
+      "normalZ_min": 0.8515864610671997,
+      "wind_x": [
+        0.0,
+        0.8799999952316284
+      ],
+      "anchor_error_m": 0.0,
+      "nominal_edge_min_m": 0.07450393559736442,
+      "nearest_width_determining_road_center_m": 2.1345039355973645,
+      "surveyed_centerline_min_m": 2.13181695821089,
+      "contacts": {
+        "WallsFarm00": 0,
+        "BridgeEntry00": 0,
+        "GateEntry00": 0,
+        "StoneGate00": 0,
+        "StoneCliffs00": 2,
+        "DO | Strata": 0,
+        "DO | Wet shore": 0,
+        "DO | Islet": 0,
+        "GroundTown00": 0,
+        "WallsTown00": 0,
+        "RailsPerimeter00": 0
+      },
+      "water": [
+        0,
+        0,
+        0
+      ],
+      "rock_count": 5,
+      "minimum_embed_m": 0.030794143676757812,
+      "minimum_reveal_m": 0.03487396240234375
+    },
+    "DPVerge07_Far": {
+      "arms": 6748,
+      "detached_blades": 0,
+      "highest_blade_anchored_end_m": -0.031829833984375,
+      "highest_stem_m": -0.03777885437011719,
+      "normalZ_min": 0.8515859246253967,
+      "wind_x": [
+        0.0,
+        0.8799999952316284
+      ],
+      "anchor_error_m": 0.0,
+      "nominal_edge_min_m": 0.08094047529513822,
+      "nearest_width_determining_road_center_m": 2.1409404752951384,
+      "surveyed_centerline_min_m": 2.138253497908664,
+      "contacts": {
+        "WallsFarm00": 0,
+        "BridgeEntry00": 0,
+        "GateEntry00": 0,
+        "StoneGate00": 0,
+        "StoneCliffs00": 0,
+        "DO | Strata": 0,
+        "DO | Wet shore": 0,
+        "DO | Islet": 0,
+        "GroundTown00": 0,
+        "WallsTown00": 0,
+        "RailsPerimeter00": 0
+      },
+      "water": [
+        0,
+        0,
+        0
+      ],
+      "rock_count": 5,
+      "minimum_embed_m": 0.030794143676757812,
+      "minimum_reveal_m": 0.03487396240234375
+    },
+    "DPVerge08": {
+      "arms": 28368,
+      "detached_blades": 0,
+      "highest_blade_anchored_end_m": -0.031711578369140625,
+      "highest_stem_m": -0.034423828125,
+      "normalZ_min": 0.851418137550354,
+      "wind_x": [
+        0.0,
+        0.8799999952316284
+      ],
+      "anchor_error_m": 0.0,
+      "nominal_edge_min_m": 0.07977401748060937,
+      "nearest_width_determining_road_center_m": 1.9997740174806093,
+      "surveyed_centerline_min_m": 1.9979994679963564,
+      "contacts": {
+        "WallsFarm00": 0,
+        "BridgeEntry00": 0,
+        "GateEntry00": 0,
+        "StoneGate00": 0,
+        "StoneCliffs00": 0,
+        "DO | Strata": 0,
+        "DO | Wet shore": 0,
+        "DO | Islet": 0,
+        "GroundTown00": 0,
+        "WallsTown00": 0,
+        "RailsPerimeter00": 4
+      },
+      "water": [
+        0,
+        0,
+        0
+      ],
+      "rock_count": 15,
+      "minimum_embed_m": 0.02774810791015625,
+      "minimum_reveal_m": 0.033355712890625
+    },
+    "DPVerge08_Far": {
+      "arms": 12432,
+      "detached_blades": 0,
+      "highest_blade_anchored_end_m": -0.032077789306640625,
+      "highest_stem_m": -0.0334014892578125,
+      "normalZ_min": 0.8515846133232117,
+      "wind_x": [
+        0.0,
+        0.8799999952316284
+      ],
+      "anchor_error_m": 0.0,
+      "nominal_edge_min_m": 0.0809783569264903,
+      "nearest_width_determining_road_center_m": 2.008870758273272,
+      "surveyed_centerline_min_m": 2.008870758273272,
+      "contacts": {
+        "WallsFarm00": 0,
+        "BridgeEntry00": 0,
+        "GateEntry00": 0,
+        "StoneGate00": 0,
+        "StoneCliffs00": 0,
+        "DO | Strata": 0,
+        "DO | Wet shore": 0,
+        "DO | Islet": 0,
+        "GroundTown00": 0,
+        "WallsTown00": 0,
+        "RailsPerimeter00": 0
+      },
+      "water": [
+        0,
+        0,
+        0
+      ],
+      "rock_count": 15,
+      "minimum_embed_m": 0.02774810791015625,
+      "minimum_reveal_m": 0.033355712890625
+    }
+  },
+  "anchor_error_m": 0,
+  "minimum_edge_clearance_m": 0.07450393559736442,
+  "total_blade_bases": 195556,
+  "minimum_rock_socket_m": 0.02207183837890625,
+  "minimum_rock_reveal_m": 0.02428436279296875,
+  "minimum_route_clearance_m": 1.5662856295983343,
+  "all_pass": false
+}

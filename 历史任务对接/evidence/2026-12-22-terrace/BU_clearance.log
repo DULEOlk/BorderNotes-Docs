@@ -1,0 +1,9 @@
+00:01.735  blend            | Read blend: "F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BU_Chapel.blend"
+Model BU_Chapel.blend Route [(56.5, 23), (56.5, 15), (54.65, 12), (54.65, 8.25)] Pitch <= 0.05 m, offsets -0.5..0.5 m
+Floor sample count 1545 min/max 85.14600372314453 85.16000366210938 minimum overhead m 2.567737426757816
+Width at heights 0.2,1,1.8 m 18 cross sections 1.7999992370605469 1.8110008239746094
+Errors 0 []
+BU_CLEARANCE_PASS
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

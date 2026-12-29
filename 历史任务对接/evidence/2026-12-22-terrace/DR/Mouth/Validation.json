@@ -1,0 +1,32 @@
+{
+  "DRMouth": {
+    "slots": [
+      "DNGrass",
+      "DNPetal",
+      "DNStem",
+      "DNRock"
+    ],
+    "triangles": 80704,
+    "water_contacts": 0,
+    "min_route": 7.647062301635742,
+    "groups": 1351,
+    "missed": [],
+    "roots": 30296,
+    "max_root_height": -0.027702808380126953
+  },
+  "DRMouth_Far": {
+    "slots": [
+      "DNGrass",
+      "DNPetal",
+      "DNStem",
+      "DNRock"
+    ],
+    "triangles": 13882,
+    "water_contacts": 0,
+    "min_route": 7.758355617523193,
+    "groups": 1351,
+    "missed": [],
+    "roots": 15056,
+    "max_root_height": -0.02698516845703125
+  }
+}

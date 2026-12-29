@@ -1,0 +1,239 @@
+00:01.735  blend            | Read blend: "F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BW8_Foundations.blend"
+BW_FOOTING_INPUT BW8_Foundations.blend
+RIM bridge n 465 drop m 1.8 6.74 11.34 near 0 points []
+RIM far abutment n 475 drop m 4.63 7.71 17.29 near 0 points []
+RIM seaward n 1825 drop m 0.66 5.0 10.58 near 0 points []
+RIM uphill n 840 drop m 1.82 4.06 6.14 near 0 points []
+RIM gate n 835 drop m 3.16 5.57 18.5 near 0 points []
+Deepest change [(11.69, (81.0, 76.0, 75.08)), (11.68, (101.0, 107.0, 74.33)), (11.59, (101.0, 106.0, 73.79)), (11.58, (81.0, 77.0, 74.79))]
+DECK_GRID 206009 above 22
+INTRUSION ('Coast', 'BW Terraces | 05 | Bridge approaches') 19 [(-0.14, 57.67, 0.454, 80.2), (0.46, 57.47, 0.454, 80.2), (1.06, 57.27, 0.454, 80.2), (5.46, 52.27, 2.047, 79.38), (5.46, 52.47, 2.072, 79.38), (5.46, 56.27, 1.024, 79.63), (5.66, 56.07, 1.024, 79.63), (5.86, 55.67, 1.035, 79.61), (28.26, 42.67, 0.631, 78.64), (29.06, 42.87, 0.583, 78.65), (29.26, 42.87, 0.54, 78.64), (34.06, 43.87, 1.108, 74.39), (34.66, 44.07, 1.316, 74.39), (35.06, 44.27, 1.175, 74.38), (40.86, 48.67, 2.352, 74.93), (41.26, 48.67, 2.242, 74.93), (41.46, 49.07, 2.289, 74.93), (41.66, 49.27, 2.219, 74.92), (41.86, 49.67, 2.21, 74.93)]
+INTRUSION ('02 | Split spurs', 'BW Terraces | 05 | Bridge approaches') 2 [(6.46, 45.47, 2.01, 74.66), (6.66, 45.07, 1.932, 74.66)]
+INTRUSION ('01 | Coastal buttresses', 'BW Terraces | 05 | Bridge approaches') 1 [(7.46, 44.87, 1.762, 74.65)]
+PIER ground overlap 189 2.0951461791992188 6.883995056152344
+OPEN CROSSING 31.83 78.8
+OPEN CROSSING 31.83 79.48
+OPEN CROSSING 31.83 80.8
+OPEN CROSSING 32.83 78.8
+OPEN CROSSING 32.83 79.48
+OPEN CROSSING 32.83 80.8
+OPEN CROSSING 33.83 78.8
+OPEN CROSSING 33.83 79.48
+OPEN CROSSING 33.83 80.8
+OPEN CROSSING 38.22 78.8
+OPEN CROSSING 38.22 79.48
+OPEN CROSSING 38.22 80.8
+OPEN CROSSING 39.22 78.8
+OPEN CROSSING 39.22 79.48
+OPEN CROSSING 39.22 80.8
+OPEN CROSSING 40.22 78.8
+OPEN CROSSING 40.22 79.48
+OPEN CROSSING 40.22 80.8
+BW_PIER_PROFILE_PASS
+BW_FOOT_INPUT F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BW8_Foundations.blend
+BW Terraces | 01 | Steps of the town contact exceptions 0 profiles [] positions []
+BW Terraces | 02 | Tavern and seafront contact exceptions 0 profiles [] positions []
+BW Terraces | 03 | Crofts contact exceptions 0 profiles [] positions []
+BW Terraces | 04 | Residential rim contact exceptions 0 profiles [] positions []
+BW Terraces | 05 | Bridge approaches contact exceptions 0 profiles [] positions []
+BW Terraces | 06 | Flights contact exceptions 0 profiles [] positions []
+BW Terraces | 07 | Saddle platforms contact exceptions 0 profiles [] positions []
+BW Terraces | 08 | Ramp and abutments contact exceptions 0 profiles [] positions []
+BVH Footings 281 solids 12831 base edge samples with >0.06 m separation from Coast 0
+BW_CORE_SEATS_PASS
+BN | 01 | Terrace cores and thresholds slot override [('BW Terraces | Limewashed flagstones', 'OBJECT'), ('BW Terraces | Limewashed flagstones', 'OBJECT')]
+BN | 02 | Flight cheek walls and stone treads slot override [('BW Terraces | Limewashed flagstones', 'OBJECT'), ('BW Terraces | Limewashed flagstones', 'OBJECT')]
+BN | 03 | Paved landings and joints slot override [('BW Terraces | Limewashed flagstones', 'OBJECT'), ('BW Terraces | Limewashed flagstones', 'OBJECT')]
+BN | 04 | Stepped rear masonry and rock feet slot override [('BW Terraces | Limewashed flagstones', 'OBJECT'), ('BW Terraces | Limewashed flagstones', 'OBJECT')]
+BN | 05 | Trim to existing arch slot override [('BW Terraces | Limewashed flagstones', 'OBJECT'), ('BW Terraces | Limewashed flagstones', 'OBJECT')]
+BN | 06 | Lower court retaining return slot override [('BW Terraces | Limewashed flagstones', 'OBJECT'), ('BW Terraces | Limewashed flagstones', 'OBJECT')]
+BW_WALK BW8_Foundations.blend 5.1.2 sha256 2c47f39880c3e1395ce2ed43caf7de2cbd76139d03c15a18ba715ca404f73b96
+Limits: every 0.1 m, 5 tracks +/-0.6 m (bridge/gate +/-1.8 m), max step 0.32 m, headroom >= 2.0 m. Baseline: False
+Evaluated visible geometry 435 objects 1330005 triangles
+HISTORICAL_REGISTRY_ONLY old trace ends at (31,94.1) beside porch post; superseded by registry-centre
+HISTORICAL_HIT old-registry-front crossbar xy 31.2 93.97 hit B 11 | Registry value 74.768
+PATH old-registry-front points 990 max_step 0.023 min_head_capped4 3.162 issues {'crossbar': 6}
+HISTORICAL_REGISTRY_ONLY 6 issues, BV4 had six transverse hits
+PATH road-00-Main points 2480 max_step 0.081 min_head_capped4 4.0 issues {}
+PATH road-01-Lane points 2600 max_step 0.032 min_head_capped4 4.0 issues {}
+PATH road-02-Lane points 2540 max_step 0.081 min_head_capped4 4.0 issues {}
+PATH road-03-Lower points 1265 max_step 0.152 min_head_capped4 4.0 issues {}
+PATH road-04-Lower points 1065 max_step 0.023 min_head_capped4 4.0 issues {}
+PATH road-05-Chapel approach points 970 max_step 0.161 min_head_capped4 4.0 issues {}
+PATH road-06-Alley points 1120 max_step 0.069 min_head_capped4 4.0 issues {}
+PATH road-07-Lower points 1975 max_step 0.093 min_head_capped4 4.0 issues {}
+PATH road-08-Alley points 1155 max_step 0.061 min_head_capped4 4.0 issues {}
+PATH road-09-Alley points 670 max_step 0.0 min_head_capped4 4.0 issues {}
+PATH road-10-Upper points 1030 max_step 0.012 min_head_capped4 4.0 issues {}
+PATH road-11-Upper points 410 max_step 0.037 min_head_capped4 4.0 issues {}
+PATH road-12-Back points 3160 max_step 0.045 min_head_capped4 4.0 issues {}
+PATH road-13-Back points 1695 max_step 0.065 min_head_capped4 4.0 issues {}
+PATH road-14-Back points 645 max_step 0.062 min_head_capped4 4.0 issues {}
+PATH road-15-Cliff points 555 max_step 0.195 min_head_capped4 4.0 issues {}
+PATH road-16-Cliff points 1020 max_step 0.014 min_head_capped4 4.0 issues {}
+PATH road-17-Road points 655 max_step 0.141 min_head_capped4 4.0 issues {}
+PATH road-18-LeftPromenade points 1245 max_step 0.056 min_head_capped4 4.0 issues {}
+PATH road-19-RightOverlook points 600 max_step 0.052 min_head_capped4 4.0 issues {}
+PATH full_entry points 3855 max_step 0.141 min_head_capped4 4.0 issues {}
+PATH rise points 1875 max_step 0.187 min_head_capped4 4.0 issues {}
+PATH single ascent points 3030 max_step 0.167 min_head_capped4 4.0 issues {}
+PATH Gate_to_tree points 2740 max_step 0.081 min_head_capped4 4.0 issues {}
+PATH board points 1585 max_step 0.029 min_head_capped4 4.0 issues {}
+PATH Tavern points 820 max_step 0.049 min_head_capped4 4.0 issues {}
+PATH rear lane points 1620 max_step 0.076 min_head_capped4 4.0 issues {}
+PATH upper to chapel points 6675 max_step 0.195 min_head_capped4 4.0 issues {}
+PATH rear door points 610 max_step 0.062 min_head_capped4 4.0 issues {}
+PATH tavern loop points 3520 max_step 0.049 min_head_capped4 4.0 issues {}
+PATH cross lane points 2675 max_step 0.187 min_head_capped4 4.0 issues {}
+PATH notice points 280 max_step 0.005 min_head_capped4 4.0 issues {}
+PATH left corner points 800 max_step 0.013 min_head_capped4 4.0 issues {}
+PATH right corner points 825 max_step 0.069 min_head_capped4 4.0 issues {}
+PATH to junction points 2845 max_step 0.187 min_head_capped4 4.0 issues {}
+PATH street overlook points 605 max_step 0.069 min_head_capped4 4.0 issues {}
+PATH workshop entrance points 830 max_step 0.156 min_head_capped4 2.57 issues {}
+PATH right to left points 2595 max_step 0.167 min_head_capped4 4.0 issues {}
+PATH upper link points 1225 max_step 0.016 min_head_capped4 4.0 issues {}
+PATH right foot points 485 max_step 0.034 min_head_capped4 4.0 issues {}
+PATH door by turn points 250 max_step 0.0 min_head_capped4 4.0 issues {}
+PATH shop to stair points 1225 max_step 0.167 min_head_capped4 4.0 issues {}
+PATH upstairs rear walk points 570 max_step 0.0 min_head_capped4 4.0 issues {}
+PATH between doors points 1465 max_step 0.156 min_head_capped4 2.57 issues {}
+PATH outer approach points 1375 max_step 0.151 min_head_capped4 4.0 issues {}
+PATH gate-width points 405 max_step 0.051 min_head_capped4 4.0 issues {}
+PATH tree-circuit points 1920 max_step 0.0 min_head_capped4 4.0 issues {}
+PATH plaza-link points 765 max_step 0.0 min_head_capped4 4.0 issues {}
+PATH tree-to-board points 250 max_step 0.0 min_head_capped4 4.0 issues {}
+PATH bridge-link points 1365 max_step 0.037 min_head_capped4 4.0 issues {}
+PATH bridge-width points 875 max_step 0.028 min_head_capped4 4.0 issues {}
+PATH church-approach points 1330 max_step 0.143 min_head_capped4 4.0 issues {}
+PATH registry-centre points 1130 max_step 0.023 min_head_capped4 3.162 issues {}
+ORIGINAL_PAVING_BELOW_OLD_ROCK 14 [('cross lane', 13.3, 69.4, 79.035, 78.673), ('cross lane', 13.4, 69.4, 79.173, 78.673), ('cross lane', 13.5, 69.4, 79.311, 78.673), ('cross lane', 13.5, 69.7, 78.92, 78.673), ('cross lane', 13.6, 69.4, 79.212, 78.673), ('cross lane', 13.7, 69.4, 79.106, 78.673), ('cross lane', 13.8, 69.4, 78.999, 78.673), ('to junction', 13.3, 69.4, 79.035, 78.673), ('to junction', 13.4, 69.4, 79.173, 78.673), ('to junction', 13.5, 69.4, 79.311, 78.673), ('to junction', 13.5, 69.7, 78.92, 78.673), ('to junction', 13.6, 69.4, 79.212, 78.673), ('to junction', 13.7, 69.4, 79.106, 78.673), ('to junction', 13.8, 69.4, 78.999, 78.673)]
+BW_MAIN_PATHS 53 points 79275 issues 0
+26 visible original houses: mesh centres, facade axes, door front slabs and threshold heights verified
+DOOR door-01 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+DOOR link-01 points 240 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-02 points 150 max_step 0.143 min_head_capped4 2.57 issues {}
+DOOR link-02 points 120 max_step 0.0 min_head_capped4 2.713 issues {}
+DOOR door-03 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+DOOR link-03 points 1240 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-04 points 150 max_step 0.143 min_head_capped4 2.57 issues {}
+DOOR link-04 points 370 max_step 0.0 min_head_capped4 2.713 issues {}
+DOOR door-05 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+DOOR link-05 points 625 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-06 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+DOOR link-06 points 890 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-07 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+DOOR link-07 points 560 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-08 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+DOOR link-08 points 565 max_step 0.013 min_head_capped4 4.0 issues {}
+DOOR door-09 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+DOOR link-09 points 1000 max_step 0.013 min_head_capped4 4.0 issues {}
+DOOR door-10 points 150 max_step 0.111 min_head_capped4 3.1 issues {}
+DOOR link-10 points 120 max_step 0.0 min_head_capped4 3.211 issues {}
+DOOR door-11 points 150 max_step 0.062 min_head_capped4 3.1 issues {}
+DOOR link-11 points 295 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-12 points 150 max_step 0.143 min_head_capped4 2.57 issues {}
+DOOR link-12 points 530 max_step 0.081 min_head_capped4 2.713 issues {}
+DOOR door-13 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+DOOR link-13 points 415 max_step 0.076 min_head_capped4 4.0 issues {}
+DOOR door-14 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+DOOR link-14 points 235 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-15 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+DOOR link-15 points 75 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-16 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+DOOR link-16 points 270 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-17 points 150 max_step 0.093 min_head_capped4 2.57 issues {}
+DOOR link-17 points 105 max_step 0.0 min_head_capped4 2.713 issues {}
+DOOR door-18 points 150 max_step 0.133 min_head_capped4 4.0 issues {}
+DOOR link-18 points 205 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-19 points 150 max_step 0.109 min_head_capped4 4.0 issues {}
+DOOR link-19 points 450 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-20 points 150 max_step 0.133 min_head_capped4 4.0 issues {}
+DOOR link-20 points 550 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-21 points 150 max_step 0.122 min_head_capped4 4.0 issues {}
+DOOR link-21 points 290 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-22 points 150 max_step 0.033 min_head_capped4 4.0 issues {}
+DOOR link-22 points 45 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-23 points 150 max_step 0.09 min_head_capped4 2.57 issues {}
+DOOR link-23 points 95 max_step 0.0 min_head_capped4 2.66 issues {}
+DOOR door-24 points 150 max_step 0.122 min_head_capped4 4.0 issues {}
+DOOR link-24 points 110 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-25 points 150 max_step 0.104 min_head_capped4 4.0 issues {}
+DOOR link-25 points 90 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-26 points 150 max_step 0.104 min_head_capped4 4.0 issues {}
+DOOR link-26 points 270 max_step 0.0 min_head_capped4 4.0 issues {}
+BW_DOOR_FRONTS 26 points 3900 issues 0 {}
+BW_DOOR_LINKS 26 points 9760 issues 0 {}
+BW_WALK_SUMMARY 53 paths, 26 doors, 26 links, 92935 points, 0 issues {}
+BW_WALK_PASS BW8_Foundations.blend
+BR_STATIC 5.1.2 BW8_Foundations.blend
+PATH bridge entry: max dz 0.184, failures 0
+PATH upper court: max dz 0.181, failures 0
+PATH middle turn: max dz 0.167, failures 0
+PATH lower return: max dz 0.166, failures 0
+PATH bridge return: max dz 0.166, failures 0
+PATH overlook: max dz 0.170, failures 0
+PATH lower plaza: max dz 0.014, failures 0
+LANDING bridge: 2 m square, failures 0
+LANDING bridge turn: 2 m square, failures 0
+LANDING middle turn: 2 m square, failures 0
+LANDING lower: 2 m square, failures 0
+LANDING below view: 2 m square, failures 0
+LANDING on view: 2 m square, failures 0
+LOOKOUT 9 x 0.17 m steps, failures 0
+BR_SUMMARY paths=7 offsets=(0, -0.6, 0.6, -1, 1) landings=6 rays=10506 failures=0
+BR_STATIC_PASS
+Model BW8_Foundations.blend Route [(56.5, 23), (56.5, 15), (54.65, 12), (54.65, 8.25)] Pitch <= 0.05 m, offsets -0.5..0.5 m
+Floor sample count 1545 min/max 85.14600372314453 85.16000366210938 minimum overhead m 2.567737426757816
+Width at heights 0.2,1,1.8 m 18 cross sections 1.7999992370605469 1.8110008239746094
+Errors 0 []
+BU_CLEARANCE_PASS
+BV_ACCESS BW8_Foundations.blend 5.1.2
+LINK bridge deck points 1745 offsets +/- 1.8 z range 84.01599884033203 84.05999755859375 max step 0.028 overhead >= 5 errors 0
+LINK doorway points 1100 offsets +/- 1.0 z range 96.1259994506836 96.39550018310547 max step 0.1335 overhead >= 5 errors 0
+LINK pavilion points 625 offsets +/- 0.65 z range 85.14600372314453 85.16000366210938 max step 0.014 overhead >= 5 errors 0
+Collections [('BV Bridge', 4), ('BV Church | Chapel', 7), ('BV Pavilion', 1), ('BV Garden', 50), ('BV Flora', 255), ('BV Furniture', 6)]
+GROUND 57 props 612 points 0 mismatches
+BV_ACCESS_PASS
+SCENE BW8_Foundations.blend
+BW_FOOTING_INPUT BW8_Foundations.blend
+00:13.407  blend            | Read blend: "F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BV4_Chapel.blend"
+RIM bridge n 465 drop m 1.8 6.74 11.34 near 0 points []
+RIM far abutment n 475 drop m 4.63 7.71 17.29 near 0 points []
+RIM seaward n 1825 drop m 0.66 5.0 10.58 near 0 points []
+RIM uphill n 840 drop m 1.82 4.06 6.14 near 0 points []
+RIM gate n 835 drop m 3.16 5.57 18.5 near 0 points []
+Deepest change [(11.69, (81.0, 76.0, 75.08)), (11.68, (101.0, 107.0, 74.33)), (11.59, (101.0, 106.0, 73.79)), (11.58, (81.0, 77.0, 74.79))]
+DECK_GRID 206009 above 22
+INTRUSION ('Coast', 'BW Terraces | 05 | Bridge approaches') 19 [(-0.14, 57.67, 0.454, 80.2), (0.46, 57.47, 0.454, 80.2), (1.06, 57.27, 0.454, 80.2), (5.46, 52.27, 2.047, 79.38), (5.46, 52.47, 2.072, 79.38), (5.46, 56.27, 1.024, 79.63), (5.66, 56.07, 1.024, 79.63), (5.86, 55.67, 1.035, 79.61), (28.26, 42.67, 0.631, 78.64), (29.06, 42.87, 0.583, 78.65), (29.26, 42.87, 0.54, 78.64), (34.06, 43.87, 1.108, 74.39), (34.66, 44.07, 1.316, 74.39), (35.06, 44.27, 1.175, 74.38), (40.86, 48.67, 2.352, 74.93), (41.26, 48.67, 2.242, 74.93), (41.46, 49.07, 2.289, 74.93), (41.66, 49.27, 2.219, 74.92), (41.86, 49.67, 2.21, 74.93)]
+INTRUSION ('02 | Split spurs', 'BW Terraces | 05 | Bridge approaches') 2 [(6.46, 45.47, 2.01, 74.66), (6.66, 45.07, 1.932, 74.66)]
+INTRUSION ('01 | Coastal buttresses', 'BW Terraces | 05 | Bridge approaches') 1 [(7.46, 44.87, 1.762, 74.65)]
+GROUND DETAIL -0.144 57.674 80.2 80.2 BW Terraces | Dressed sill 1.0
+GROUND DETAIL 0.456 57.474 80.2 80.2 BW Terraces | Dressed sill 1.0
+GROUND DETAIL 1.056 57.274 80.2 80.2 BW Terraces | Dressed sill 1.0
+GROUND DETAIL 5.456 52.274 79.38 79.38 BW Terraces | Dressed sill 1.0
+GROUND DETAIL 5.456 52.474 79.38 79.38 BW Terraces | Dressed sill 1.0
+GROUND DETAIL 5.456 56.274 79.63 79.63 BW Terraces | Dressed sill 1.0
+GROUND DETAIL 5.656 56.074 79.63 79.63 BW Terraces | Dressed sill 1.0
+GROUND DETAIL 5.856 55.674 79.61 79.61 BW Terraces | Dressed sill 0.71
+GROUND DETAIL 28.256 42.674 78.64 78.64 BW Terraces | Dressed sill 0.71
+GROUND DETAIL 29.056 42.874 78.65 78.65 BW Terraces | Dressed sill 1.0
+GROUND DETAIL 29.256 42.874 78.64 78.64 BW Terraces | Dressed sill 0.71
+GROUND DETAIL 34.056 43.874 74.39 74.39 BW Terraces | Dressed sill 1.0
+GROUND DETAIL 34.656 44.074 74.39 74.39 BW Terraces | Dressed sill 1.0
+GROUND DETAIL 35.056 44.274 74.38 74.38 BW Terraces | Dressed sill 0.71
+GROUND DETAIL 40.856 48.674 74.93 74.93 BW Terraces | Dressed sill 0.71
+GROUND DETAIL 41.256 48.674 74.93 74.93 BW Terraces | Dressed sill 1.0
+GROUND DETAIL 41.456 49.074 74.93 74.93 BW Terraces | Dressed sill 1.0
+GROUND DETAIL 41.656 49.274 74.92 74.92 BW Terraces | Dressed sill 0.71
+GROUND DETAIL 41.856 49.674 74.93 74.93 BW Terraces | Dressed sill 1.0
+GROUND DETAIL 6.456 45.474 74.66 74.66 BW Terraces | Dressed sill 1.0
+GROUND DETAIL 6.656 45.074 74.66 74.66 BW Terraces | Dressed sill 1.0
+GROUND DETAIL 7.456 44.874 74.65 74.65 BW Terraces | Dressed sill 0.71
+GROUND labels Counter({('BW Terraces | 05 | Bridge approaches', 'BW Terraces | Dressed sill'): 22})
+GROUND_CONTACTS_BURIED_SILLS_ONLY 22
+BW_STAIRS_BEARING_PASS 1815
+BW_PRESERVATION_PASS houses=26 gate=1 chapel_components=7
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

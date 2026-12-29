@@ -1,0 +1,1488 @@
+{
+ "boxes": [
+  {
+   "label": "OfficeMain00",
+   "mesh": "/Game/Gate/SliceAssets/M_42296b0a69f29f1d/Meshes/OfficeMain00.OfficeMain00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    2393.2300415039062,
+    -9503.919921875,
+    7791.099853515625
+   ],
+   "extent_cm": [
+    649.1105346679688,
+    800.8466796875,
+    441.599365234375
+   ]
+  },
+  {
+   "label": "OfficeEntrance00",
+   "mesh": "/Game/Gate/SliceAssets/M_11a24874cd7a0018/Meshes/OfficeEntrance00.OfficeEntrance00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    2425.3798217773438,
+    -9503.0,
+    7970.9306640625
+   ],
+   "extent_cm": [
+    687.7637329101562,
+    806.4296875,
+    570.9306640625
+   ]
+  },
+  {
+   "label": "OfficeProps00",
+   "mesh": "/Game/Gate/SliceAssets/M_0d0273ac196339d9/Meshes/OfficeProps00.OfficeProps00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    2328.62939453125,
+    -9526.232421875,
+    7546.5
+   ],
+   "extent_cm": [
+    485.204833984375,
+    656.32421875,
+    123.49951171875
+   ]
+  },
+  {
+   "label": "DecoOffice00",
+   "mesh": "/Game/Gate/SliceAssets/M_c6f5634ed0749f07/Meshes/DecoOffice00.DecoOffice00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    2390.9773559570312,
+    -9503.00048828125,
+    7612.100341796875
+   ],
+   "extent_cm": [
+    598.9684448242188,
+    753.26611328125,
+    192.900146484375
+   ]
+  },
+  {
+   "label": "GateEntry00",
+   "mesh": "/Game/Gate/SliceAssets/M_bc256c3d9132e3b9/Meshes/GateEntry00.GateEntry00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    8699.998779296875,
+    -15460.00048828125,
+    7957.749755859375
+   ],
+   "extent_cm": [
+    628.885009765625,
+    304.87939453125,
+    655.749267578125
+   ]
+  },
+  {
+   "label": "GroundTown00",
+   "mesh": "/Game/Gate/SliceAssets/M_27d65d001a6135d5/Meshes/GroundTown00.GroundTown00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    4497.0029296875,
+    -10600.030029296875,
+    6810.6455078125
+   ],
+   "extent_cm": [
+    5759.99609375,
+    6299.969970703125,
+    1685.6455078125
+   ]
+  },
+  {
+   "label": "BridgeChapel00",
+   "mesh": "/Game/Gate/ArtAssets/M_9319b24e3b42ac25/Meshes/BridgeChapel00.BridgeChapel00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    2599.9996337890625,
+    -3701.5001220703125,
+    7311.5
+   ],
+   "extent_cm": [
+    309.5001220703125,
+    901.4998779296875,
+    1211.5
+   ]
+  },
+  {
+   "label": "GroundAbbey00",
+   "mesh": "/Game/Gate/SliceAssets/M_aef9855f68757610/Meshes/GroundAbbey00.GroundAbbey00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    3673.9581909179688,
+    -6102.0767822265625,
+    7977.7431640625
+   ],
+   "extent_cm": [
+    5106.541809082031,
+    7302.0765380859375,
+    1722.7431640625
+   ]
+  },
+  {
+   "label": "BridgeEntry00",
+   "mesh": "/Game/Gate/SliceAssets/M_130ab20d3f0c4baf/Meshes/BridgeEntry00.BridgeEntry00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    2689.80810546875,
+    -21006.85986328125,
+    4646.2086181640625
+   ],
+   "extent_cm": [
+    11206.81005859375,
+    7749.86083984375,
+    2131.2913818359375
+   ]
+  },
+  {
+   "label": "RailsPerimeter00",
+   "mesh": "/Game/Gate/SliceAssets/M_d511e324d40f59bc/Meshes/RailsPerimeter00.RailsPerimeter00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    6865.38525390625,
+    -4193.5,
+    7400.0
+   ],
+   "extent_cm": [
+    10853.82373046875,
+    24492.69140625,
+    4800.0
+   ]
+  },
+  {
+   "label": "GroundLand00",
+   "mesh": "/Game/CliffStudyDK/Surface/GroundLand00.GroundLand00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    1249.998046875,
+    -20350.00259399414,
+    10726.385986328125
+   ],
+   "extent_cm": [
+    26450.001953125,
+    19950.00131225586,
+    14599.563232421875
+   ]
+  },
+  {
+   "label": "GroundLand01",
+   "mesh": "/Game/CliffStudyDK/Surface/GroundLand01.GroundLand01",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    1250.0009765625,
+    5650.0009765625,
+    5250.0
+   ],
+   "extent_cm": [
+    26450.0009765625,
+    19550.0009765625,
+    9050.0
+   ]
+  },
+  {
+   "label": "StoneGate00",
+   "mesh": "/Game/Gate/SliceAssets/M_67ac416a51128ee6/Meshes/StoneGate00.StoneGate00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    8515.701171875,
+    -17167.328125,
+    6729.218994140625
+   ],
+   "extent_cm": [
+    1020.9345703125,
+    1454.650390625,
+    635.218994140625
+   ]
+  },
+  {
+   "label": "PropsTown00",
+   "mesh": "/Game/Gate/SliceAssets/M_6ce1a7d853414a82/Meshes/PropsTown00.PropsTown00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    4917.285789489746,
+    -7099.343353271484,
+    8575.353271484375
+   ],
+   "extent_cm": [
+    5149.003273010254,
+    8068.392974853516,
+    1166.453369140625
+   ]
+  },
+  {
+   "label": "WallsTown00",
+   "mesh": "/Game/Gate/SliceAssets/M_665368d9a0a7136e/Meshes/WallsTown00.WallsTown00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    4472.693359375,
+    -10511.559814453125,
+    6871.5498046875
+   ],
+   "extent_cm": [
+    5862.6767578125,
+    6388.440185546875,
+    1671.5498046875
+   ]
+  },
+  {
+   "label": "WallsHouses00",
+   "mesh": "/Game/Gate/SliceAssets/M_692f9b45a503ba1a/Meshes/WallsHouses00.WallsHouses00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    4466.148498535156,
+    -9792.40771484375,
+    8264.876220703125
+   ],
+   "extent_cm": [
+    5532.149353027344,
+    5349.55419921875,
+    915.375732421875
+   ]
+  },
+  {
+   "label": "WallsChurch00",
+   "mesh": "/Game/Gate/ArtAssets/M_18b85811083d117d/Meshes/WallsChurch00.WallsChurch00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    4602.450134277344,
+    -1008.50048828125,
+    10340.6982421875
+   ],
+   "extent_cm": [
+    3302.4502563476562,
+    2114.400146484375,
+    1826.09765625
+   ]
+  },
+  {
+   "label": "WallsAbbey00",
+   "mesh": "/Game/Gate/SliceAssets/M_5f89a42e90802c73/Meshes/WallsAbbey00.WallsAbbey00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    4418.709411621094,
+    -984.25048828125,
+    8092.500244140625
+   ],
+   "extent_cm": [
+    3714.7095336914062,
+    2280.250244140625,
+    1662.499755859375
+   ]
+  },
+  {
+   "label": "WallsAbbey01",
+   "mesh": "/Game/Gate/SliceAssets/M_683e6b521cb3dfc2/Meshes/WallsAbbey01.WallsAbbey01",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    5511.4998779296875,
+    -1364.00048828125,
+    7808.97509765625
+   ],
+   "extent_cm": [
+    3287.5001220703125,
+    1932.0,
+    1608.97509765625
+   ]
+  },
+  {
+   "label": "WallsFarm00",
+   "mesh": "/Game/Gate/SliceAssets/M_7f65466f7865ba14/Meshes/WallsFarm00.WallsFarm00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    -6401.444580078125,
+    -15832.5478515625,
+    6713.4716796875
+   ],
+   "extent_cm": [
+    11593.557373046875,
+    3797.6181640625,
+    1620.4716796875
+   ]
+  },
+  {
+   "label": "StoneCliffs00",
+   "mesh": "/Game/CliffStudyDK/Toe/StoneCliffs00.StoneCliffs00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    990.4072265625,
+    -7020.7958984375,
+    11200.596435546875
+   ],
+   "extent_cm": [
+    21947.6630859375,
+    32171.9150390625,
+    12529.335205078125
+   ]
+  },
+  {
+   "label": "WaterSea00",
+   "mesh": "/Game/Gate/SliceAssets/M_8a4cf06da86c3586/Meshes/WaterSea00.WaterSea00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "extent_cm": [
+    450000.03125,
+    450000.03125,
+    0.0
+   ]
+  },
+  {
+   "label": "WaterStreams00",
+   "mesh": "/Game/Gate/SliceAssets/M_3da0bcfad60a2514/Meshes/WaterStreams00.WaterStreams00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    3099.998046875,
+    -19608.130859375,
+    4765.0
+   ],
+   "extent_cm": [
+    15000.0,
+    8691.87109375,
+    4835.0
+   ]
+  },
+  {
+   "label": "DecoCourts00",
+   "mesh": "/Game/Gate/SliceAssets/M_52b7968b30b1b795/Meshes/DecoCourts00.DecoCourts00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    4883.580184936523,
+    -7048.576965332031,
+    8563.789794921875
+   ],
+   "extent_cm": [
+    5181.540908813477,
+    8117.576354980469,
+    1158.090087890625
+   ]
+  },
+  {
+   "label": "DecoRoof00",
+   "mesh": "/Game/Gate/SliceAssets/M_ef77416439deb88b/Meshes/DecoRoof00.DecoRoof00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    5867.465576171875,
+    -11520.2607421875,
+    8237.049560546875
+   ],
+   "extent_cm": [
+    4155.611572265625,
+    3637.57421875,
+    439.586181640625
+   ]
+  },
+  {
+   "label": "DecoRoof01",
+   "mesh": "/Game/Gate/SliceAssets/M_5731d1b32efabcad/Meshes/DecoRoof01.DecoRoof01",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    2872.9440307617188,
+    -9538.566650390625,
+    8536.004638671875
+   ],
+   "extent_cm": [
+    3961.3909301757812,
+    5119.958740234375,
+    738.542236328125
+   ]
+  },
+  {
+   "label": "DecoHouses00",
+   "mesh": "/Game/Gate/ArtAssets/M_293b8fbb21557a93/Meshes/DecoHouses00.DecoHouses00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    7567.928466796875,
+    -11535.4921875,
+    7945.85791015625
+   ],
+   "extent_cm": [
+    2423.528564453125,
+    3607.21484375,
+    546.10791015625
+   ]
+  },
+  {
+   "label": "DecoHouses01",
+   "mesh": "/Game/Gate/ArtAssets/M_28edec2f8733bd42/Meshes/DecoHouses01.DecoHouses01",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    2888.261962890625,
+    -11283.14892578125,
+    7979.125
+   ],
+   "extent_cm": [
+    3967.336669921875,
+    3365.52294921875,
+    579.375
+   ]
+  },
+  {
+   "label": "DecoHouses02",
+   "mesh": "/Game/Gate/ArtAssets/M_1d8bce28e697acbb/Meshes/DecoHouses02.DecoHouses02",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    1360.84716796875,
+    -8650.2138671875,
+    8272.124755859375
+   ],
+   "extent_cm": [
+    2439.921875,
+    4208.6611328125,
+    766.375244140625
+   ]
+  },
+  {
+   "label": "FoliageRoad00",
+   "mesh": "/Game/Gate/SliceAssets/M_b5a32c571215fa91/Meshes/FoliageRoad00.FoliageRoad00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    10881.94970703125,
+    -24796.60888671875,
+    5558.403564453125
+   ],
+   "extent_cm": [
+    3932.52978515625,
+    9109.54345703125,
+    1869.626708984375
+   ]
+  },
+  {
+   "label": "FoliageRoad01",
+   "mesh": "/Game/Gate/SliceAssets/M_9170d215f3cd1c12/Meshes/FoliageRoad01.FoliageRoad01",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    13345.930419921875,
+    -9567.5595703125,
+    5906.3798828125
+   ],
+   "extent_cm": [
+    5447.753173828125,
+    30706.2958984375,
+    3628.91796875
+   ]
+  },
+  {
+   "label": "FoliageRoad02",
+   "mesh": "/Game/Gate/SliceAssets/M_05353379a0ee9146/Meshes/FoliageRoad02.FoliageRoad02",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    -3600.7353515625,
+    1853.49755859375,
+    7071.39453125
+   ],
+   "extent_cm": [
+    11821.845703125,
+    18178.82861328125,
+    1136.1484375
+   ]
+  },
+  {
+   "label": "FoliageRoad03",
+   "mesh": "/Game/Gate/SliceAssets/M_2748bc40c7876fda/Meshes/FoliageRoad03.FoliageRoad03",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    1660.3603515625,
+    -9563.00390625,
+    7174.138336181641
+   ],
+   "extent_cm": [
+    18693.1494140625,
+    30634.72265625,
+    6413.470062255859
+   ]
+  },
+  {
+   "label": "FoliageRoad04",
+   "mesh": "/Game/Gate/SliceAssets/M_fe963f9e3e7c2dad/Meshes/FoliageRoad04.FoliageRoad04",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    1617.54541015625,
+    -2792.365234375,
+    6166.580322265625
+   ],
+   "extent_cm": [
+    16844.77099609375,
+    23725.888671875,
+    3370.852294921875
+   ]
+  },
+  {
+   "label": "FoliageMeadow00",
+   "mesh": "/Game/Gate/SliceAssets/M_c19281879738b497/Meshes/FoliageMeadow00.FoliageMeadow00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    -7898.4825439453125,
+    -4572.310195922852,
+    7161.979248046875
+   ],
+   "extent_cm": [
+    4607.4012451171875,
+    5080.564804077148,
+    1164.547119140625
+   ]
+  },
+  {
+   "label": "FoliageMeadow01",
+   "mesh": "/Game/Gate/SliceAssets/M_b6fd7f4be14217c8/Meshes/FoliageMeadow01.FoliageMeadow01",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    -7902.6024169921875,
+    -5417.008056640625,
+    7230.00732421875
+   ],
+   "extent_cm": [
+    4606.8702392578125,
+    4241.072998046875,
+    1079.12744140625
+   ]
+  },
+  {
+   "label": "FoliageTree00",
+   "mesh": "/Game/CliffStudyDK/Green/FoliageTree00.FoliageTree00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    157.103515625,
+    -8363.509765625,
+    10301.148681640625
+   ],
+   "extent_cm": [
+    19858.6875,
+    29301.154296875,
+    9721.950927734375
+   ]
+  },
+  {
+   "label": "FoliageTree01",
+   "mesh": "/Game/Gate/SliceAssets/M_36c76f5aa5066cd5/Meshes/FoliageTree01.FoliageTree01",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    2963.8212890625,
+    270.8681640625,
+    5246.906524658203
+   ],
+   "extent_cm": [
+    19646.5673828125,
+    24149.2724609375,
+    4617.360076904297
+   ]
+  },
+  {
+   "label": "FoliageTree02",
+   "mesh": "/Game/Gate/SliceAssets/M_3bc592ae6ba50fd8/Meshes/FoliageTree02.FoliageTree02",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    2613.697021484375,
+    4515.186767578125,
+    6132.0718994140625
+   ],
+   "extent_cm": [
+    8579.532470703125,
+    11618.199951171875,
+    3096.2464599609375
+   ]
+  },
+  {
+   "label": "FoliageWild00",
+   "mesh": "/Game/CliffStudyDK/Green/FoliageWild00.FoliageWild00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    -2869.39697265625,
+    -13924.314903259277,
+    9299.379272460938
+   ],
+   "extent_cm": [
+    14797.61083984375,
+    13988.800331115723,
+    6873.2584228515625
+   ]
+  },
+  {
+   "label": "FoliageWild01",
+   "mesh": "/Game/Gate/SliceAssets/M_2831b49295a2e249/Meshes/FoliageWild01.FoliageWild01",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    -1297.8857421875,
+    -9236.23095703125,
+    8669.918273925781
+   ],
+   "extent_cm": [
+    17808.6904296875,
+    19180.67724609375,
+    7483.330749511719
+   ]
+  },
+  {
+   "label": "FoliageWild02",
+   "mesh": "/Game/Gate/SliceAssets/M_9e4645d18cfb5a85/Meshes/FoliageWild02.FoliageWild02",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    -9628.431518554688,
+    -16849.73388671875,
+    9830.8310546875
+   ],
+   "extent_cm": [
+    7371.5704345703125,
+    9309.14892578125,
+    3847.583984375
+   ]
+  },
+  {
+   "label": "FoliageGardens00",
+   "mesh": "/Game/TownStudyDJ/Strip/FoliageGardens00.FoliageGardens00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    4873.9013671875,
+    -1028.541259765625,
+    9062.102783203125
+   ],
+   "extent_cm": [
+    3926.884765625,
+    2254.494140625,
+    938.071044921875
+   ]
+  },
+  {
+   "label": "FoliageGardens01",
+   "mesh": "/Game/CliffStudyDK/TrimGreen/FoliageGardens01.FoliageGardens01",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    4855.924896240234,
+    -6925.9107666015625,
+    8283.52734375
+   ],
+   "extent_cm": [
+    5192.220611572266,
+    8244.167358398438,
+    840.369140625
+   ]
+  },
+  {
+   "label": "FoliageGardens02",
+   "mesh": "/Game/Gate/SliceAssets/M_312f5eec34549ec2/Meshes/FoliageGardens02.FoliageGardens02",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    5822.601989746094,
+    -10524.78125,
+    7600.1923828125
+   ],
+   "extent_cm": [
+    4501.699768066406,
+    5070.0244140625,
+    800.255859375
+   ]
+  },
+  {
+   "label": "DecoFront00",
+   "mesh": "/Game/Gate/ArtAssets/M_bbd28d6717236cc6/Meshes/DecoFront00.DecoFront00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    4467.2513427734375,
+    -9787.364501953125,
+    8320.724609375
+   ],
+   "extent_cm": [
+    5555.3521728515625,
+    5368.308349609375,
+    897.375
+   ]
+  },
+  {
+   "label": "Market00",
+   "mesh": "/Game/Gate/ArtAssets/M_004fd62a66451717/Meshes/Market00.Market00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    6720.14453125,
+    -12001.83203125,
+    7552.38134765625
+   ],
+   "extent_cm": [
+    1972.4482421875,
+    1289.8310546875,
+    144.56298828125
+   ]
+  },
+  {
+   "label": "DecoFruit00",
+   "mesh": "/Game/Gate/ArtAssets/M_32a3bb8bca72d797/Meshes/DecoFruit00.DecoFruit00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    6617.550048828125,
+    -12000.65673828125,
+    7555.693359375
+   ],
+   "extent_cm": [
+    1875.706787109375,
+    1283.65673828125,
+    147.193359375
+   ]
+  },
+  {
+   "label": "DecoGrove00",
+   "mesh": "/Game/TownStudyDJ/Strip/DecoGrove00.DecoGrove00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    4845.079299926758,
+    -7202.740966796875,
+    8720.32373046875
+   ],
+   "extent_cm": [
+    5210.724411010742,
+    7966.377197265625,
+    1270.61279296875
+   ]
+  },
+  {
+   "label": "DecoGrove01",
+   "mesh": "/Game/Gate/ArtAssets/M_0f59fb7a3c87009d/Meshes/DecoGrove01.DecoGrove01",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    3675.0960083007812,
+    -9560.630859375,
+    8013.011962890625
+   ],
+   "extent_cm": [
+    4765.789733886719,
+    5101.2578125,
+    563.900146484375
+   ]
+  },
+  {
+   "label": "AddedStone00",
+   "mesh": "/Game/Gate/ArtAssets/M_d5086def8ce4cc16/Meshes/AddedStone00.AddedStone00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    4618.473876953125,
+    -7830.199951171875,
+    8042.80029296875
+   ],
+   "extent_cm": [
+    4531.424560546875,
+    9068.649658203125,
+    1717.80029296875
+   ]
+  },
+  {
+   "label": "DecoRiser00",
+   "mesh": "/Game/Gate/ArtAssets/M_b584275f8a62a928/Meshes/DecoRiser00.DecoRiser00",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    4194.14990234375,
+    -2654.6502990722656,
+    9003.849609375
+   ],
+   "extent_cm": [
+    1806.900390625,
+    1946.0498962402344,
+    603.75
+   ]
+  },
+  {
+   "label": "DIAbutment",
+   "mesh": "/Game/Gate/Exterior/Bridge/DIAbutment.DIAbutment",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    2805.7154541015625,
+    -3674.0460205078125,
+    6962.16064453125
+   ],
+   "extent_cm": [
+    798.8802490234375,
+    429.6839599609375,
+    682.29296875
+   ]
+  },
+  {
+   "label": "DICascade",
+   "mesh": "/Game/Gate/Exterior/Outdoors/DICascade.DICascade",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    -8044.5291748046875,
+    -21367.8515625,
+    6430.411376953125
+   ],
+   "extent_cm": [
+    4758.8604736328125,
+    3207.064453125,
+    3210.836669921875
+   ]
+  },
+  {
+   "label": "DICanopy",
+   "mesh": "/Game/TownStudyDJ/Strip/DICanopy.DICanopy",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    2861.0537109375,
+    -14182.49673461914,
+    6908.6317138671875
+   ],
+   "extent_cm": [
+    8527.7412109375,
+    14990.33529663086,
+    3020.3692626953125
+   ]
+  },
+  {
+   "label": "DJJoinery",
+   "mesh": "/Game/TownStudyDJ/Joinery/DJJoinery.DJJoinery",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    7049.63427734375,
+    -11588.93408203125,
+    7793.896484375
+   ],
+   "extent_cm": [
+    1839.74853515625,
+    2419.80810546875,
+    387.49609375
+   ]
+  },
+  {
+   "label": "DJSetts",
+   "mesh": "/Game/TownStudyDJ/Setts/DJSetts.DJSetts",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    7068.012939453125,
+    -12031.34326171875,
+    7411.865234375
+   ],
+   "extent_cm": [
+    1878.398193359375,
+    2061.39697265625,
+    4.1220703125
+   ]
+  },
+  {
+   "label": "DJLinden0",
+   "mesh": "/Game/TownStudyDJ/Trees/DJLinden.DJLinden",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    1670.5401122726353,
+    -1567.8302606914303,
+    10098.952687451578
+   ],
+   "extent_cm": [
+    529.4047289234904,
+    529.3802587313859,
+    456.70352479749454
+   ]
+  },
+  {
+   "label": "DJCypress1",
+   "mesh": "/Game/TownStudyDJ/Trees/DJCypress.DJCypress",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    4667.831363917332,
+    871.0614561171012,
+    10071.247814945027
+   ],
+   "extent_cm": [
+    92.82397356396268,
+    96.34735156279487,
+    377.4232839619435
+   ]
+  },
+  {
+   "label": "DJCypress2",
+   "mesh": "/Game/TownStudyDJ/Trees/DJCypress.DJCypress",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    5070.900640551453,
+    321.9515505615252,
+    9949.914511305038
+   ],
+   "extent_cm": [
+    85.93297018243811,
+    86.24456826169956,
+    264.03068041934966
+   ]
+  },
+  {
+   "label": "DJCypress3",
+   "mesh": "/Game/TownStudyDJ/Trees/DJCypress.DJCypress",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    4345.316019965128,
+    -605.7576660541478,
+    9910.207979219425
+   ],
+   "extent_cm": [
+    67.04118611238755,
+    64.90870416634675,
+    240.89386103941797
+   ]
+  },
+  {
+   "label": "DJCypress4",
+   "mesh": "/Game/TownStudyDJ/Trees/DJCypress.DJCypress",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    3532.554996238153,
+    -1715.8176385126044,
+    10046.385796540642
+   ],
+   "extent_cm": [
+    115.63287607470602,
+    114.87766248765729,
+    352.56162579152624
+   ]
+  },
+  {
+   "label": "DJCypress5",
+   "mesh": "/Game/TownStudyDJ/Trees/DJCypress.DJCypress",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    969.2842073905966,
+    -719.6260434827491,
+    9976.791394085682
+   ],
+   "extent_cm": [
+    83.54187191225549,
+    85.9061051645781,
+    292.5544494454771
+   ]
+  },
+  {
+   "label": "DJCypress6",
+   "mesh": "/Game/TownStudyDJ/Trees/DJCypress.DJCypress",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    1227.4959485004274,
+    635.7699163418652,
+    9904.294997498571
+   ],
+   "extent_cm": [
+    76.58484507514436,
+    77.3198367614716,
+    231.60749217205012
+   ]
+  },
+  {
+   "label": "DJLinden7",
+   "mesh": "/Game/TownStudyDJ/Trees/DJLinden.DJLinden",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    6136.542306543827,
+    -10786.255070643456,
+    7995.529453247787
+   ],
+   "extent_cm": [
+    551.5757884819059,
+    550.7331314879339,
+    555.2473356026749
+   ]
+  },
+  {
+   "label": "DJCypress8",
+   "mesh": "/Game/TownStudyDJ/Trees/DJCypress.DJCypress",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    2982.6793696418954,
+    -8788.974783832422,
+    7814.729829720824
+   ],
+   "extent_cm": [
+    107.00990210146665,
+    105.66490432745013,
+    326.5601909643474
+   ]
+  },
+  {
+   "label": "DJCypress9",
+   "mesh": "/Game/TownStudyDJ/Trees/DJCypress.DJCypress",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    3064.236766494313,
+    -10518.349100704709,
+    7767.790196492855
+   ],
+   "extent_cm": [
+    86.51526587974195,
+    88.27876344090328,
+    286.30184664224817
+   ]
+  },
+  {
+   "label": "DJCypress10",
+   "mesh": "/Game/TownStudyDJ/Trees/DJCypress.DJCypress",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    4445.204342490931,
+    -6403.504066880855,
+    7701.648143306623
+   ],
+   "extent_cm": [
+    69.84557587168274,
+    70.96366150094218,
+    232.07962139390384
+   ]
+  },
+  {
+   "label": "DJCypress11",
+   "mesh": "/Game/TownStudyDJ/Trees/DJCypress.DJCypress",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    4748.670305966632,
+    -8841.376960324456,
+    7738.983968935159
+   ],
+   "extent_cm": [
+    88.03205329406774,
+    86.57279440038656,
+    273.06332336138075
+   ]
+  },
+  {
+   "label": "DJCypress12",
+   "mesh": "/Game/TownStudyDJ/Trees/DJCypress.DJCypress",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    5219.807007075037,
+    -11241.299433203261,
+    7716.531336908293
+   ],
+   "extent_cm": [
+    75.7546599706684,
+    74.3071907376634,
+    234.5626529495148
+   ]
+  },
+  {
+   "label": "DJCypress13",
+   "mesh": "/Game/TownStudyDJ/Trees/DJCypress.DJCypress",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    7180.277277908974,
+    -11346.724046418265,
+    7731.001631239482
+   ],
+   "extent_cm": [
+    87.91827311684028,
+    89.10809097535275,
+    264.7465855302553
+   ]
+  },
+  {
+   "label": "DJCypress14",
+   "mesh": "/Game/TownStudyDJ/Trees/DJCypress.DJCypress",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    7635.214204513115,
+    -12740.586347158063,
+    7746.4440423146425
+   ],
+   "extent_cm": [
+    79.50226178178946,
+    81.34658235076313,
+    279.79402540823685
+   ]
+  },
+  {
+   "label": "DJBox0",
+   "mesh": "/Game/TownStudyDJ/Trees/DJBox.DJBox",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    6223.220414493286,
+    -10834.942878700502,
+    7481.078227709214
+   ],
+   "extent_cm": [
+    47.000001271919245,
+    37.925945898770806,
+    22.42177245739913
+   ]
+  },
+  {
+   "label": "DJBox1",
+   "mesh": "/Game/TownStudyDJ/Trees/DJBox.DJBox",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    6089.871090766754,
+    -10918.436111743791,
+    7482.8907377296255
+   ],
+   "extent_cm": [
+    65.56890520419984,
+    68.88556065909324,
+    24.60926245324299
+   ]
+  },
+  {
+   "label": "DJBox2",
+   "mesh": "/Game/TownStudyDJ/Trees/DJBox.DJBox",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    5972.393946781183,
+    -10805.998454184084,
+    7479.265717688803
+   ],
+   "extent_cm": [
+    49.45468085758239,
+    53.23257176443076,
+    20.234282461555267
+   ]
+  },
+  {
+   "label": "DJBox3",
+   "mesh": "/Game/TownStudyDJ/Trees/DJBox.DJBox",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    6039.780603861082,
+    -10696.132169842831,
+    7479.265717688803
+   ],
+   "extent_cm": [
+    49.628001590243,
+    41.723978494657786,
+    20.234282461555267
+   ]
+  },
+  {
+   "label": "DJBox4",
+   "mesh": "/Game/TownStudyDJ/Trees/DJBox.DJBox",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    6110.910174130607,
+    -10672.763211260772,
+    7477.906335173495
+   ],
+   "extent_cm": [
+    48.8098636161767,
+    50.10757359258423,
+    18.593664964672826
+   ]
+  },
+  {
+   "label": "DJBox5",
+   "mesh": "/Game/TownStudyDJ/Trees/DJBox.DJBox",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    6208.4969673719115,
+    -10747.375563432788,
+    7477.000080163289
+   ],
+   "extent_cm": [
+    39.610477278174585,
+    43.76450437599124,
+    17.499919966750895
+   ]
+  },
+  {
+   "label": "DJSeat",
+   "mesh": "/Game/CliffStudyDK/Surface/DJSeat.DJSeat",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    1550.7559814453125,
+    -4310.3482666015625,
+    7620.949951171875
+   ],
+   "extent_cm": [
+    839.4364013671875,
+    242.0916748046875,
+    315.550048828125
+   ]
+  },
+  {
+   "label": "DKHeadland",
+   "mesh": "/Game/FacetStudyDL/Mass/DLCleft.DLCleft",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    5576.205230712891,
+    -2260.366973876953,
+    5631.4561767578125
+   ],
+   "extent_cm": [
+    5106.458831787109,
+    3142.923553466797,
+    3139.6912841796875
+   ]
+  },
+  {
+   "label": "DKPlants",
+   "mesh": "/Game/FacetStudyDL/Plants/DLHeath.DLHeath",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": true,
+   "center_cm": [
+    5463.504943847656,
+    -3131.1170654296875,
+    6839.408203125
+   ],
+   "extent_cm": [
+    4405.477478027344,
+    1712.2047119140625,
+    1419.0205078125
+   ]
+  },
+  {
+   "label": "Clear | Maritime sky",
+   "mesh": "/Game/FacetStudyDL/Sky/DLSkyDome.DLSkyDome",
+   "kind": "StaticMeshComponent",
+   "instances": null,
+   "cast_shadow": false,
+   "center_cm": [
+    4200.0,
+    -7800.0,
+    365788.61328125
+   ],
+   "extent_cm": [
+    1130681.649345335,
+    1130681.649345335,
+    441811.38671875
+   ]
+  }
+ ],
+ "lights": [
+  {
+   "label": "OfficeLight_Board",
+   "kind": "PointLightComponent",
+   "intensity": "3.700000047683716",
+   "cast_shadows": "True",
+   "specular_scale": "1.0",
+   "mobility": "<ComponentMobility.MOVABLE: 2>",
+   "shadow_sharpen": "0.0"
+  },
+  {
+   "label": "OfficeLight_Dispatch",
+   "kind": "PointLightComponent",
+   "intensity": "3.700000047683716",
+   "cast_shadows": "True",
+   "specular_scale": "1.0",
+   "mobility": "<ComponentMobility.MOVABLE: 2>",
+   "shadow_sharpen": "0.0"
+  },
+  {
+   "label": "OfficeLight_Writing",
+   "kind": "PointLightComponent",
+   "intensity": "3.700000047683716",
+   "cast_shadows": "True",
+   "specular_scale": "1.0",
+   "mobility": "<ComponentMobility.MOVABLE: 2>",
+   "shadow_sharpen": "0.0"
+  },
+  {
+   "label": "OfficeLight_Rest",
+   "kind": "PointLightComponent",
+   "intensity": "3.700000047683716",
+   "cast_shadows": "True",
+   "specular_scale": "1.0",
+   "mobility": "<ComponentMobility.MOVABLE: 2>",
+   "shadow_sharpen": "0.0"
+  },
+  {
+   "label": "OfficeLight_Entrance",
+   "kind": "PointLightComponent",
+   "intensity": "3.700000047683716",
+   "cast_shadows": "True",
+   "specular_scale": "1.0",
+   "mobility": "<ComponentMobility.MOVABLE: 2>",
+   "shadow_sharpen": "0.0"
+  },
+  {
+   "label": "Sun",
+   "kind": "DirectionalLightComponent",
+   "intensity": "4.550000190734863",
+   "cast_shadows": "True",
+   "dynamic_shadow_distance_movable_light": "31500.0",
+   "dynamic_shadow_cascades": "4",
+   "shadow_amount": "1.0",
+   "specular_scale": "1.0",
+   "mobility": "<ComponentMobility.MOVABLE: 2>",
+   "shadow_sharpen": "0.0"
+  },
+  {
+   "label": "CloudFill",
+   "kind": "DirectionalLightComponent",
+   "intensity": "0.5899999737739563",
+   "cast_shadows": "False",
+   "dynamic_shadow_distance_movable_light": "40000.0",
+   "dynamic_shadow_cascades": "4",
+   "shadow_amount": "1.0",
+   "specular_scale": "1.0",
+   "mobility": "<ComponentMobility.MOVABLE: 2>",
+   "shadow_sharpen": "0.0"
+  },
+  {
+   "label": "ValleyBounce",
+   "kind": "DirectionalLightComponent",
+   "intensity": "0.3449999988079071",
+   "cast_shadows": "False",
+   "dynamic_shadow_distance_movable_light": "40000.0",
+   "dynamic_shadow_cascades": "4",
+   "shadow_amount": "1.0",
+   "specular_scale": "1.0",
+   "mobility": "<ComponentMobility.MOVABLE: 2>",
+   "shadow_sharpen": "0.0"
+  },
+  {
+   "label": "Hemispherical skylight",
+   "kind": "SkyLightComponent",
+   "intensity": "0.8700000047683716",
+   "cast_shadows": "True",
+   "mobility": "<ComponentMobility.MOVABLE: 2>"
+  }
+ ]
+}

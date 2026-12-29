@@ -1,0 +1,44 @@
+{
+  "FoliageGardens00.fbx": {
+    "plaza_bed": 0,
+    "plaza_high_old": 0,
+    "church_high_old": 0,
+    "lower_linden_kept": 14326,
+    "river_kept": 0
+  },
+  "FoliageGardens01.fbx": {
+    "plaza_bed": 17194,
+    "plaza_high_old": 0,
+    "church_high_old": 0,
+    "lower_linden_kept": 0,
+    "river_kept": 0
+  },
+  "FoliageGardens02.fbx": {
+    "plaza_bed": 0,
+    "plaza_high_old": 0,
+    "church_high_old": 0,
+    "lower_linden_kept": 0,
+    "river_kept": 0
+  },
+  "DecoGrove00.fbx": {
+    "plaza_bed": 13345,
+    "plaza_high_old": 0,
+    "church_high_old": 0,
+    "lower_linden_kept": 19600,
+    "river_kept": 0
+  },
+  "DecoGrove01.fbx": {
+    "plaza_bed": 0,
+    "plaza_high_old": 0,
+    "church_high_old": 0,
+    "lower_linden_kept": 0,
+    "river_kept": 0
+  },
+  "DICanopy.fbx": {
+    "plaza_bed": 0,
+    "plaza_high_old": 0,
+    "church_high_old": 0,
+    "lower_linden_kept": 3654,
+    "river_kept": 546
+  }
+}

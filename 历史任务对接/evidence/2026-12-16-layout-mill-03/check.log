@@ -1,0 +1,18 @@
+leat min depth 0.321 at -83.0 169.0
+upper min depth 0.33 at -95.01 150.4
+west min depth 0.302 at -89.64 113.19
+head min depth 0.434 at -60.94 131.5
+cut min depth 0.321 at -68.0 167.0
+field min depth 0.456 at -34.89 162.51
+drain min depth 0.163 at -31.8 186.0
+furrow min depth 0.68 at -69.0 112.0
+side min depth 0.607 at -36.0 148.0
+canal min depth 0.729 at -60.48 166.18
+tail min depth 0.727 at -15.22 214.52
+gully min depth 0.74 at 14.61 225.0
+approach -82 138.6 [-0.001  0.012]
+approach -22 137 [-0.001  0.014]
+approach -54 147 [0.112 0.049]
+approach -54 165 [0.1   0.011]
+z [65.24 65.22 65.19 65.16 65.12 65.09 65.06 65.03 65.   64.96 64.93 64.9
+ 64.87 65.17 65.4 ]

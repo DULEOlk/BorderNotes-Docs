@@ -1,0 +1,554 @@
+{
+ "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Coping.M_Coping": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Paving.M_Paving": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Limewash.M_Limewash": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Oak.M_Oak": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/Exterior/Materials/M_DI_Cream.M_DI_Cream": {
+  "kind": "Material",
+  "params": {
+   "TileScale": 0.8899999856948853,
+   "Relief": 0.8199999928474426,
+   "RoughnessScale": 1.0,
+   "SpecularLevel": 0.20999999344348907
+  },
+  "textures": []
+ },
+ "/Game/Gate/Exterior/Materials/M_DI_Coping.M_DI_Coping": {
+  "kind": "Material",
+  "params": {
+   "TileScale": 0.800000011920929,
+   "Relief": 0.8199999928474426,
+   "RoughnessScale": 1.0,
+   "SpecularLevel": 0.20000000298023224
+  },
+  "textures": []
+ },
+ "/Game/Gate/Exterior/Materials/M_DI_Limewash.M_DI_Limewash": {
+  "kind": "Material",
+  "params": {
+   "TileScale": 1.0199999809265137,
+   "Relief": 0.8199999928474426,
+   "RoughnessScale": 1.0,
+   "SpecularLevel": 0.18000000715255737
+  },
+  "textures": []
+ },
+ "/Game/Gate/Exterior/Materials/M_DI_Oak.M_DI_Oak": {
+  "kind": "Material",
+  "params": {
+   "TileScale": 1.0199999809265137,
+   "Relief": 0.8199999928474426,
+   "RoughnessScale": 1.0,
+   "SpecularLevel": 0.2849999964237213
+  },
+  "textures": []
+ },
+ "/Game/Gate/Exterior/Materials/M_DI_Eaves.M_DI_Eaves": {
+  "kind": "Material",
+  "params": {
+   "TileScale": 0.8299999833106995,
+   "Relief": 0.8199999928474426,
+   "RoughnessScale": 1.0,
+   "SpecularLevel": 0.25
+  },
+  "textures": []
+ },
+ "/Game/Gate/Exterior/Materials/M_DI_Shutters.M_DI_Shutters": {
+  "kind": "Material",
+  "params": {
+   "TileScale": 1.0399999618530273,
+   "Relief": 0.8199999928474426,
+   "RoughnessScale": 1.0,
+   "SpecularLevel": 0.25999999046325684
+  },
+  "textures": []
+ },
+ "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_Lantern.M_Lantern": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Ink.M_Ink": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Honey.M_Honey": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Iron.M_Iron": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/Exterior/Materials/M_DI_Window.M_DI_Window": {
+  "kind": "Material",
+  "params": {
+   "TileScale": 1.0,
+   "RoughnessScale": 1.0,
+   "SpecularLevel": 0.46000000834465027
+  },
+  "textures": []
+ },
+ "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Eaves.M_Eaves": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Runner.M_Runner": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Linen.M_Linen": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Shutters.M_Shutters": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Lantern.M_Lantern": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Paper.M_Paper": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Vellum.M_Vellum": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Wax.M_Wax": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Window.M_Window": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Daylight.M_Daylight": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/Exterior/Materials/M_DI_Ashlar.M_DI_Ashlar": {
+  "kind": "Material",
+  "params": {
+   "TileScale": 0.8500000238418579,
+   "Relief": 0.8199999928474426,
+   "RoughnessScale": 1.0,
+   "SpecularLevel": 0.25
+  },
+  "textures": []
+ },
+ "/Game/Gate/Exterior/Materials/M_DI_Masonry.M_DI_Masonry": {
+  "kind": "Material",
+  "params": {
+   "TileScale": 0.699999988079071,
+   "Relief": 0.8199999928474426,
+   "RoughnessScale": 1.0,
+   "SpecularLevel": 0.2199999988079071
+  },
+  "textures": []
+ },
+ "/Game/Gate/Exterior/Materials/M_DI_Slate.M_DI_Slate": {
+  "kind": "Material",
+  "params": {
+   "TileScale": 1.0700000524520874,
+   "Relief": 0.8199999928474426,
+   "RoughnessScale": 1.0,
+   "SpecularLevel": 0.27000001072883606
+  },
+  "textures": []
+ },
+ "/Game/Gate/Exterior/Materials/M_DI_SlateLight.M_DI_SlateLight": {
+  "kind": "Material",
+  "params": {
+   "TileScale": 1.149999976158142,
+   "Relief": 0.8199999928474426,
+   "RoughnessScale": 1.0,
+   "SpecularLevel": 0.2800000011920929
+  },
+  "textures": []
+ },
+ "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Vault.M_Vault": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/Exterior/Materials/M_DI_Stair.M_DI_Stair": {
+  "kind": "Material",
+  "params": {
+   "TileScale": 0.8799999952316284,
+   "Relief": 0.8199999928474426,
+   "RoughnessScale": 1.0,
+   "SpecularLevel": 0.20999999344348907
+  },
+  "textures": []
+ },
+ "/Game/TownStudyDJ/Materials/M_DJ_OldStone.M_DJ_OldStone": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/TownStudyDJ/Materials/M_DJ_Wash.M_DJ_Wash": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/Exterior/Materials/M_DI_Finish_Bridge.M_DI_Finish_Bridge": {
+  "kind": "Material",
+  "params": {
+   "TileScale": 1.1200000047683716,
+   "Relief": 0.8199999928474426,
+   "RoughnessScale": 1.0,
+   "SpecularLevel": 0.1850000023841858
+  },
+  "textures": []
+ },
+ "/Game/Gate/Exterior/Materials/M_DI_ChurchPaving.M_DI_ChurchPaving": {
+  "kind": "Material",
+  "params": {
+   "TileScale": 1.159999966621399,
+   "Relief": 0.9399999976158142,
+   "RoughnessScale": 1.0,
+   "SpecularLevel": 0.1899999976158142
+  },
+  "textures": []
+ },
+ "/Game/Gate/Exterior/Materials/M_DI_Finish_Rock.M_DI_Finish_Rock": {
+  "kind": "Material",
+  "params": {
+   "TileScale": 0.949999988079071,
+   "Relief": 0.8199999928474426,
+   "RoughnessScale": 1.0,
+   "SpecularLevel": 0.25999999046325684
+  },
+  "textures": []
+ },
+ "/Game/Gate/Exterior/Materials/M_DI_Court.M_DI_Court": {
+  "kind": "Material",
+  "params": {
+   "TileScale": 1.0,
+   "Relief": 0.9399999976158142,
+   "RoughnessScale": 1.0,
+   "SpecularLevel": 0.18000000715255737
+  },
+  "textures": []
+ },
+ "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Planks.M_Planks": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/Exterior/Materials/M_DI_Terracotta.M_DI_Terracotta": {
+  "kind": "Material",
+  "params": {
+   "TileScale": 1.090000033378601,
+   "Relief": 0.8199999928474426,
+   "RoughnessScale": 1.0,
+   "SpecularLevel": 0.23499999940395355
+  },
+  "textures": []
+ },
+ "/Game/Gate/Exterior/Materials/M_DI_Finish_Terrain.M_DI_Finish_Terrain": {
+  "kind": "Material",
+  "params": {
+   "TileScale": 1.0,
+   "Relief": 0.8199999928474426,
+   "RoughnessScale": 1.0,
+   "SpecularLevel": 0.17000000178813934
+  },
+  "textures": []
+ },
+ "/Game/Gate/Exterior/Materials/M_DI_Finish_TerrainWest.M_DI_Finish_TerrainWest": {
+  "kind": "Material",
+  "params": {
+   "TileScale": 1.0,
+   "Relief": 0.8199999928474426,
+   "RoughnessScale": 1.0,
+   "SpecularLevel": 0.17000000178813934
+  },
+  "textures": []
+ },
+ "/Game/Gate/Exterior/Materials/M_DI_Finish_TerrainEast.M_DI_Finish_TerrainEast": {
+  "kind": "Material",
+  "params": {
+   "TileScale": 1.0,
+   "Relief": 0.8199999928474426,
+   "RoughnessScale": 1.0,
+   "SpecularLevel": 0.17000000178813934
+  },
+  "textures": []
+ },
+ "/Game/Gate/Exterior/Materials/M_DI_Finish_TerrainShore.M_DI_Finish_TerrainShore": {
+  "kind": "Material",
+  "params": {
+   "TileScale": 1.0,
+   "Relief": 0.8199999928474426,
+   "RoughnessScale": 1.0,
+   "SpecularLevel": 0.17000000178813934
+  },
+  "textures": []
+ },
+ "/Game/Gate/Exterior/Materials/M_DI_Finish_TerrainNW.M_DI_Finish_TerrainNW": {
+  "kind": "Material",
+  "params": {
+   "TileScale": 1.0,
+   "Relief": 0.8199999928474426,
+   "RoughnessScale": 1.0,
+   "SpecularLevel": 0.17000000178813934
+  },
+  "textures": []
+ },
+ "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Grass.M_Grass": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Dirt.M_Dirt": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/Exterior/Materials/M_DI_Brick.M_DI_Brick": {
+  "kind": "Material",
+  "params": {
+   "TileScale": 0.8600000143051147,
+   "Relief": 0.8199999928474426,
+   "RoughnessScale": 1.0,
+   "SpecularLevel": 0.23999999463558197
+  },
+  "textures": []
+ },
+ "/Game/TownStudyDJ/Materials/M_DJ_Heartwood.M_DJ_Heartwood": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/Exterior/Materials/M_DI_ChurchStone.M_DI_ChurchStone": {
+  "kind": "Material",
+  "params": {
+   "TileScale": 0.8700000047683716,
+   "Relief": 0.8199999928474426,
+   "RoughnessScale": 1.0,
+   "SpecularLevel": 0.1899999976158142
+  },
+  "textures": []
+ },
+ "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Sea.M_Sea": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_River.M_River": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/Exterior/Materials/M_DI_Foam.M_DI_Foam": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/Exterior/Materials/M_DI_Spray.M_DI_Spray": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/TownStudyDJ/Materials/M_DJ_Casement.M_DJ_Casement": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/ArtAssets/Look_57f79778f9bf/Materials/M_Garden01.M_Garden01": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/ArtAssets/Look_57f79778f9bf/Materials/M_Garden02.M_Garden02": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/ArtAssets/Look_57f79778f9bf/Materials/M_Garden03.M_Garden03": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/ArtAssets/Look_57f79778f9bf/Materials/M_Blossom01.M_Blossom01": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/ArtAssets/Look_57f79778f9bf/Materials/M_Blossom02.M_Blossom02": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/ArtAssets/Look_57f79778f9bf/Materials/M_Blossom03.M_Blossom03": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/ArtAssets/Look_57f79778f9bf/Materials/M_Blossom04.M_Blossom04": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_Leaves.M_Leaves": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_DHTrim.M_DHTrim": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_DHWood.M_DHWood": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_DHStone.M_DHStone": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_DHMetal.M_DHMetal": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_DHLeaf.M_DHLeaf": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/ArtAssets/Look_57f79778f9bf/Materials/M_DHGlow.M_DHGlow": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/Exterior/Materials/M_DI_LeafDeep.M_DI_LeafDeep": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/Exterior/Materials/M_DI_LeafMid.M_DI_LeafMid": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/Exterior/Materials/M_DI_LeafLight.M_DI_LeafLight": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/Exterior/Materials/M_DI_LeafSun.M_DI_LeafSun": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/Gate/Exterior/Materials/M_DI_Branch.M_DI_Branch": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/TownStudyDJ/Materials/M_DJ_Iron.M_DJ_Iron": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/TownStudyDJ/Materials/M_DJ_Bronze.M_DJ_Bronze": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/TownStudyDJ/Materials/M_DJ_Brass.M_DJ_Brass": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/TownStudyDJ/Materials/M_DJ_Copper.M_DJ_Copper": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/TownStudyDJ/Materials/M_DJ_LindenBark.M_DJ_LindenBark": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/TownStudyDJ/Materials/M_DJ_FineSpray.M_DJ_FineSpray": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/CliffStudyDK/Materials/M_DK_ShelvedGneiss.M_DK_ShelvedGneiss": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/FacetStudyDL/Materials/M_DL_Riven.M_DL_Riven": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/CliffStudyDK/Materials/M_DK_Blade.M_DK_Blade": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/CliffStudyDK/Materials/M_DK_BladeDark.M_DK_BladeDark": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/CliffStudyDK/Materials/M_DK_BladeTip.M_DK_BladeTip": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/CliffStudyDK/Materials/M_DK_Gold.M_DK_Gold": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/CliffStudyDK/Materials/M_DK_Petal.M_DK_Petal": {
+  "kind": "Material",
+  "params": {},
+  "textures": []
+ },
+ "/Game/FacetStudyDL/Sky/MI_MaritimeNoon.MI_MaritimeNoon": {
+  "kind": "MaterialInstanceConstant"
+ }
+}

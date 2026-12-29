@@ -1,0 +1,94 @@
+00:04.484  blend            | Read blend: "F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\N_BorderTown.blend"
+00:08.109  blend            | Read blend: "F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BorderTown.blend"
+00:09.109  blend            | Read blend: "F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\M_Town.blend"
+0 Main 49.23 0 dz 0.08 obstacles 0 []
+1 Lane 50.98 0 dz 0.05 obstacles 0 []
+2 Lane 49.98 0 dz 0.0 obstacles 0 []
+3 Lower 25.04 0 dz 0.12 obstacles 0 []
+4 Lower 20.92 0 dz 0.02 obstacles 0 []
+5 Chapel approach 18.75 0 dz 0.02 obstacles 0 []
+6 Alley 22.1 0 dz 0.07 obstacles 0 []
+7 Lower 38.86 0 dz 0.11 obstacles 0 []
+8 Alley 22.3 0 dz 0.06 obstacles 0 []
+9 Alley 13.11 0 dz 0.0 obstacles 0 []
+10 Upper 20.25 0 dz 0.11 obstacles 0 []
+11 Upper 8.06 0 dz 0.0 obstacles 0 []
+12 Back 62.01 0 dz 0.05 obstacles 0 []
+13 Back 33.51 0 dz 0.06 obstacles 0 []
+14 Back 12.62 0 dz 0.06 obstacles 0 []
+15 Cliff 11.0 0 dz 0.02 obstacles 0 []
+16 Cliff 20.06 0 dz 0.03 obstacles 0 []
+17 Road 13.0 0 dz 0.03 obstacles 0 []
+18 LeftPromenade 24.32 0 dz 0.02 obstacles 0 []
+19 RightOverlook 11.29 0 dz 0.0 obstacles 0 []
+full_entry 76.45 0 dz 0.15 obstacles 0 []
+rise 36.65 0 dz 0.17 obstacles 0 []
+single ascent 59.98 0 dz 0.21 obstacles 0 []
+Gate_to_tree 54.23 0 dz 0.08 obstacles 0 []
+board 30.97 0 dz 0.04 obstacles 0 []
+Tavern 16.13 0 dz 0.02 obstacles 0 []
+lots 26
+rear lane 31.86 0 dz 0.06 obstacles 0 []
+upper to chapel 132.03 0 dz 0.18 obstacles 0 []
+view 21.16 0 dz 0.19 obstacles 0 []
+rear door 11.97 0 dz 0.06 obstacles 0 []
+side return 45.77 0 dz 0.21 obstacles 0 []
+tavern loop 69.09 0 dz 0.12 obstacles 0 []
+cross lane 53.0 0 dz 0.17 obstacles 0 []
+gallery 8.4 0 dz 0.01 obstacles 0 []
+grade 65 110 74.0
+grade 5 101 78.5
+grade 23 52 83.9
+grade 36 5 96.0
+grade -11 100 78.5
+grade -16 100 65.57
+grade -19 100 57.05
+grade 61 29 85.0
+saved project F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\N_BorderTown.blend
+notice 5.32 0 dz 0.0 obstacles 0 []
+left corner 15.71 0 dz 0.01 obstacles 0 []
+right corner 16.25 0 dz 0.07 obstacles 0 []
+to junction 55.98 0 dz 0.17 obstacles 0 []
+street overlook 11.83 0 dz 0.0 obstacles 0 []
+workshop entrance 16.23 0 dz 0.16 obstacles 0 []
+right to left 51.36 0 dz 0.21 obstacles 0 []
+upper link 24.1 0 dz 0.0 obstacles 0 []
+right foot 9.17 0 dz 0.13 obstacles 0 []
+door by turn 4.63 0 dz 0.0 obstacles 0 []
+shop to stair 23.98 0 dz 0.21 obstacles 0 []
+upstairs rear walk 11.07 0 dz 0.0 obstacles 0 []
+registry front 19.37 0 dz 0.01 obstacles 0 []
+between doors 28.51 0 dz 0.16 obstacles 0 []
+floor Registry [74.0, 74.0, 74.0, 74.0, 74.0, 74.0, 74.0, 74.0, 74.0]
+floor Workshop [74.0, 74.0, 74.0, 74.0, 74.0, 74.0, 74.0, 74.0, 74.0]
+court 28.1 0 dz 0.03 obstacles 0 []
+garden 24.4 0 dz 0.04 obstacles 0 []
+sea 27.68 0 dz 0.17 obstacles 0 []
+quiet side 7.0 0 dz 0.04 obstacles 0 []
+lower cliff 19.98 0 dz 0.04 obstacles 0 []
+lower return 27.44 0 dz 0.17 obstacles 0 []
+seats 25.27 0 dz 0.18 obstacles 0 []
+steps [90.14, 90.31, 90.48, 90.65, 90.82, 90.99, 91.16, 91.33, 91.5]
+steps [90.14, 90.31, 90.48, 90.65, 90.82, 90.99, 91.16, 91.33, 91.5]
+steps [90.14, 90.31, 90.48, 90.65, 90.82, 90.99, 91.16, 91.33, 91.5]
+MOVED 11 (23.9, 95.03, 74.0) Registry
+MOVED 22 (19.62, 78.7, 78.5) House
+MOVED 23 (14.95, 107.44, 75.06) Workshop
+verified changes [11, 22, 23] 26 buildings
+left former flight, upper level & registry [74.12, 74.12, 74.12, 74.12, 74.45, 74.45, 74.45, 74.45, 74.45, 74.45, 74.45]
+right flight [78.68, 78.29, 77.79, 77.29, 76.95, 76.45, 75.95, 75.62, 75.12, 74.62, 74.29]
+PASS
+steps [74.3, 74.45, 74.6, 74.75, 74.9, 75.05, 75.2]
+steps [74.3, 74.45, 74.6, 74.75, 74.9, 75.05, 75.2]
+steps [74.3, 74.45, 74.6, 74.75, 74.9, 75.05, 75.2]
+I to J verified
+85 1 M | Raised belvedere 91.5
+78 2 M | Raised belvedere 90.82499694824219
+72 25 M | Lower cliff plaza 85.18800354003906
+77 22 M | Lower cliff plaza 85.16000366210938
+70 11 M | Raised belvedere 89.97000122070312
+outer approach 27.3 0 dz 0.15 obstacles 0 []
+N verified 25 52 306303 30662 changed 30346
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

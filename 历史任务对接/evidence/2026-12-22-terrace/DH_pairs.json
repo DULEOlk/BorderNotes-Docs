@@ -1,0 +1,122 @@
+{
+  "01_Gate": {
+    "camera": "X=8400.000 Y=-18400.000 Z=6627.200 rot=P=11.006620 Y=84.173658 R=0.000000 fov=79.00",
+    "DF2Base": "f6f68673152d62ea73f9f61858ffb7e2158c8a8a4175064e1abba01212fa4de5",
+    "TownExterior": "08905558f49456301a79eb27e5a8c8eeee3290b5d82bc2b6d50e32f1bd6d91f9"
+  },
+  "02_EntryLane": {
+    "camera": "X=8700.000 Y=-13920.000 Z=7574.000 rot=P=3.794558 Y=118.555814 R=0.000000 fov=78.00",
+    "DF2Base": "862a657f7aa42c7bb9c6bfd177aaff7348ca80ae3e99b639e8d8eecc0fca2eb0",
+    "TownExterior": "2c1d3e0888422970130b8ffe96c8ac7902cec340426060debeafe115458a6fb3"
+  },
+  "03_Piazza": {
+    "camera": "X=6834.500 Y=-11720.000 Z=7574.000 rot=P=4.719576 Y=139.300181 R=0.000000 fov=79.00",
+    "DF2Base": "2e48cc4d674e04666fff627e881a0015d0d45c78b0a4256bcd9827e6cef27a5f",
+    "TownExterior": "259ba5336c885f0cc9e74e80dc6e898be24c5c8f43783e68445b0e1a4aabc744"
+  },
+  "04_Frontage": {
+    "camera": "X=4380.000 Y=-9825.000 Z=7583.000 rot=P=5.727833 Y=161.619463 R=0.000000 fov=77.00",
+    "DF2Base": "b66899d4ceedc852f3a2256ae6a74f365ec89b988eb7978181f44773ed0debfc",
+    "TownExterior": "7912f8df0817906c3a8eb1f2110658b913ea1dab0543c6a37087218a1a2585ae"
+  },
+  "05_Market": {
+    "camera": "X=5300.000 Y=-10795.000 Z=7583.000 rot=P=-4.144018 Y=-162.758541 R=0.000000 fov=76.00",
+    "DF2Base": "795950bc2b2df35d8f826f0df84e48fe5881bb19c1055feb72510188e5f9a4b9",
+    "TownExterior": "5b740d0973670a2e907deed8ce4f1353df7d0823b5ea0db6a350642a2d5cf652"
+  },
+  "06_Stairs": {
+    "camera": "X=3220.000 Y=-8500.000 Z=7640.000 rot=P=18.041075 Y=98.841815 R=0.000000 fov=76.00",
+    "DF2Base": "3e811d7147bec3e55d28d71cc2a5b2284ecbcceb296ba8bbf6e4eef94e490d4c",
+    "TownExterior": "7bafd5d76aea264a56ab502e1e722604bc444c17287e66850c2fa3ffd1c1eb2b"
+  },
+  "07_Bridge": {
+    "camera": "X=2655.000 Y=-5047.000 Z=8568.000 rot=P=11.513580 Y=86.864529 R=0.000000 fov=72.00",
+    "DF2Base": "a3232a2e86a26658f07c43a50479b508f5fcb4a2b9b23af9751fcfdaf645e320",
+    "TownExterior": "0973d9694aec6d325fd2696834501fc8e15913762d0241e8f67fe75019d693d8"
+  },
+  "08_TwinArch": {
+    "camera": "X=5300.000 Y=-3900.000 Z=8140.000 rot=P=-7.164808 Y=176.608661 R=0.000000 fov=64.00",
+    "DF2Base": "0f63307902d0fb5ed39693c7ed3b4c6a9f8a3ed636e6f9ab91e68534cfa728c9",
+    "TownExterior": "50c02068d0a412a8396ea4ffcbd06c1e696aba51c3e416fe25e1adf41c4ed818"
+  },
+  "09_Church": {
+    "camera": "X=4965.000 Y=-900.000 Z=9779.000 rot=P=22.510137 Y=154.097724 R=0.000000 fov=95.00",
+    "DF2Base": "e2175b8bed0e9d1638e5d4274d6eab6dfe6d5a476d41cfc6673df031993e98c7",
+    "TownExterior": "ef48e6c5e8f5eb5d3229feac0d326b92816ec571baeed1930fe5cd78f0a8d6ac"
+  },
+  "10_Courts": {
+    "camera": "X=7148.000 Y=-800.000 Z=9162.000 rot=P=11.425386 Y=176.680299 R=0.000000 fov=73.00",
+    "DF2Base": "adbef2cbec70cd317150d83996fd622c26bc7396f21b13dabf79d088fde6a00b",
+    "TownExterior": "71c4c040a6a1629068f058ae607b4ecb7480c3a833f7d3d9b5d5e5af56a2a75f"
+  },
+  "11_Town": {
+    "camera": "X=20360.000 Y=-15708.000 Z=19206.000 rot=P=-32.261228 Y=154.219457 R=0.000000 fov=84.00",
+    "DF2Base": "d9a04eeb77a14a3a26840952ca0dc54cfda86f0e8c58769973087f0c34a25a7b",
+    "TownExterior": "c8ad17e9282e3d960b816d55272b4fe74c19583a6614b18bcf5c0b56f9e779d5"
+  },
+  "12_World": {
+    "camera": "X=71906.600 Y=-35838.400 Z=85138.000 rot=P=-46.384218 Y=158.720367 R=0.000000 fov=84.00",
+    "DF2Base": "4e0685aca55b11c63a8652027870e2bfdc1f712222c042518007c6f7d5c8af37",
+    "TownExterior": "2eb7bc44f58de7f52790fc3fdd1150846e111b7e1975cb88598864014fa0e142"
+  },
+  "13_Townscape": {
+    "camera": "X=20200.000 Y=-16100.000 Z=18300.000 rot=P=-29.745285 Y=152.581973 R=0.000000 fov=84.00",
+    "StreetBase": "9c976890b573fe9b39782b6cd5e0682630146980ba62b3413460df591f5e4f42",
+    "StreetClose": "41a88beb95e03657f6da2750eddd9aaf436f7b1b4c4d81c96f1feeaf432ac7fe"
+  },
+  "14_Harbour": {
+    "camera": "X=20200.000 Y=-14300.000 Z=20500.000 rot=P=-35.179413 Y=157.583853 R=0.000000 fov=84.00",
+    "StreetBase": "a84c4d52dc10753886b0cd40a1cf88227e1fab70e3360d79de2b72ae74b0a604",
+    "StreetClose": "1236150974f43921640c1876b1da503ac90a26eece73988fe7357c90e28cba97"
+  },
+  "15_HighChurch": {
+    "camera": "X=14300.000 Y=-5000.000 Z=15400.000 rot=P=-29.092091 Y=162.525226 R=0.000000 fov=84.00",
+    "StreetBase": "0077e58c9bb5ced1f3bc9415b02e2d1664776deed2e5fc9c2665a9985adecf66",
+    "StreetClose": "dd6fe2d9b78bc59fb612b84b7ac4ae56a4ccc2235a00e2540a4826664a8a0f24"
+  },
+  "16_Quarters": {
+    "camera": "X=14400.000 Y=-15100.000 Z=14500.000 rot=P=-34.678220 Y=153.178019 R=0.000000 fov=84.00",
+    "StreetBase": "484ea6a9356dd4c758335795fb6ef31859bf22882371b9800d0ba8a888ae580a",
+    "StreetClose": "2ee8e35452e6747916f5eb00ae3543afddc10a8c3df9808070fd981c89a5c3e1"
+  },
+  "17_Arches": {
+    "camera": "X=4600.000 Y=-3920.000 Z=8000.000 rot=P=-6.818419 Y=175.141537 R=0.000000 fov=64.00",
+    "StreetBase": "8c78f8a71c35385be1650fe52ad154420abd559bb24577cf8e981c74f2150c09",
+    "StreetClose": "7db9a5a943b909657686501b093bdf0768c0db1242823875fc40c50abb436762"
+  },
+  "18_Passage": {
+    "camera": "X=2645.000 Y=-4885.000 Z=8570.000 rot=P=-13.679838 Y=92.615755 R=0.000000 fov=70.00",
+    "StreetBase": "aa3c5ad94135c9b5b894aa604bce4f376902aaa8967c1e8be7303ca363dda802",
+    "StreetClose": "b531e6f1b9b51e7b95bc9a83bd5fbb92d4fc24008b4f5e2f785a64d2c34b9a80"
+  },
+  "19_Uphill": {
+    "camera": "X=8700.000 Y=-16440.000 Z=7380.000 rot=P=16.424258 Y=90.000000 R=0.000000 fov=76.00",
+    "StreetBase": "150c1bf47d79c30ae2335e9747f1a4c1b42cd31c3063d5fcd3e71153c4cd87ba",
+    "StreetClose": "fc05e386f93b87a297512a74619764649532314b5fcf5320f44bcbeca6678b56"
+  },
+  "20_MainStreet": {
+    "camera": "X=7868.000 Y=-12690.000 Z=7574.000 rot=P=3.745392 Y=143.743871 R=0.000000 fov=71.00",
+    "StreetBase": "b1915c3eea1eaab3c2843a59088a6184c45ed86b73356b7e6df05fb3e3cccf3a",
+    "StreetClose": "999375b05523a319474ab9c108236f8ec4b096e6b3a59b40908d8ae5a2716a3e"
+  },
+  "21_StonePine": {
+    "camera": "X=5500.000 Y=-10800.000 Z=7580.200 rot=P=6.468827 Y=110.854458 R=0.000000 fov=79.00",
+    "StreetBase": "9e4749b8577e01072602f0f3859fc8fe71fa37767d473f4b2e98df816d943a2b",
+    "StreetClose": "8ba302a5aea3ab9ad8e8ef0d534fb046c62a16e4e814fbf57dc275be67da2998"
+  },
+  "22_Orchard": {
+    "camera": "X=5197.000 Y=-11123.000 Z=7583.000 rot=P=-4.058543 Y=150.863700 R=0.000000 fov=66.00",
+    "StreetBase": "a3b798b225a2e75cfbe5526a3264d22682b1dcbd8c56d03340a67b5bc7f2db38",
+    "StreetClose": "cd39aa3a56258b702b182588e0c2db9471b094b170a109033ab00bfa25a66404"
+  },
+  "23_Choir": {
+    "camera": "X=4960.000 Y=-900.000 Z=9780.000 rot=P=16.959772 Y=165.879000 R=0.000000 fov=81.00",
+    "StreetBase": "77d22f475d9a156d9a381ed86a721d63764e84e56657ab0e57208632c4a54763",
+    "StreetClose": "ab534ab5de33c50631f57a5aacbacd499b1aa7be8a0edc215331766c2688ff19"
+  },
+  "24_Edge": {
+    "camera": "X=13700.000 Y=-20500.000 Z=10700.000 rot=P=-20.708777 Y=128.765520 R=0.000000 fov=84.00",
+    "StreetBase": "539d2672b0c7cc177ea5ef6cc5872512dda5fd29fffbda4cba9cb521bc7c1b8d",
+    "StreetClose": "0aa8949cfd6ad59d48b0c344670a85f8a631d06425255b41495fbfdbbe458b86"
+  }
+}

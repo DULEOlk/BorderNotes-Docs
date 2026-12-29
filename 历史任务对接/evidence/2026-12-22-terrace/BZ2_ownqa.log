@@ -1,0 +1,18 @@
+00:05.562  blend            | Read blend: "F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BZ2_Terrain.blend"
+BZ_INPUT BZ2_Terrain.blend c210f10c2fbd0329a6d1d485da65f5e0ab83de78dea7d2301b368428bd35eaaf
+F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BZ_ownqa.py:34: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  assert not ob.hide_render and ob.visible_get() and len(ob.data.materials) and all(m and m.use_nodes for m in ob.data.materials),ob.name
+Chips BZ | Gate | Scattered flint 1140
+Chips BZ | Meadow | Scattered flint 2141
+NEW VISIBLE MESHES 24
+BZ_TRACK gate points 755 max vertical increment 0.05679 hits 6cm-2m above original land 0 []
+BZ_TRACK meadow points 2205 max vertical increment 0.02065 hits 6cm-2m above original land 0 []
+BZ_TRACKS_PASS 2960
+00:21.937  blend            | Read blend: "F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BX5_Town.blend"
+ORIGINAL SCENE BX5_Town.blend f7b52588fa8f040c6248bb7f568560b836fa957e062009a5e95f90aee8477a1e
+BX5 MESHES 1280 geometry changed 0 [] visibility changed ['BX Hills | Meadow flowering drifts']
+Coast raw + evaluated match ('1f9b140afa8b880e6dc3690545f1fa93dfeacacce8b4e4530fbd738bf568df85', '3fb24db2b821f14e16bfd1680b7d4a983375a346ddf32563cf7a039adda4c878')
+BZ_SOURCE_MESHES_PASS
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

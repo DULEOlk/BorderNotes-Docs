@@ -1,0 +1,116 @@
+{
+  "SliceWalk2": {
+    "rows": 9546,
+    "max_delta_cm": 11.993,
+    "airborne": 0,
+    "positions_sha256": "7f780394da0451fccacbd62d590f70207de0e2f6a5840a7397aeadee60bc7876",
+    "end_err_xy_cm": 14.355,
+    "meters": 578.311,
+    "seconds": 153.564,
+    "nav": {
+      "pairs": "18",
+      "complete": "18",
+      "missing": "0"
+    },
+    "floor": {
+      "probes": "9135",
+      "center_errors": "0",
+      "missing": "0",
+      "blocked": "0",
+      "z_warning": "0",
+      "steep": "0"
+    },
+    "log_sha256": "485dba6915be48ba097086bea30def1194c463aed19f5a6e4f8d9ed473052c52",
+    "guide": {
+      "rows": 1841,
+      "max_delta_cm": 94.291,
+      "airborne": 0,
+      "positions_sha256": "acd627c40a7f4e2ea551ea3fb762848c484c8e5cbce8bc81b07b51de5f871c8d"
+    },
+    "fps": 70.12,
+    "p95_ms": 17.68
+  },
+  "SliceTour2": {
+    "rows": 19873,
+    "max_delta_cm": 13.621,
+    "airborne": 0,
+    "positions_sha256": "2a4a023bd0b3c056377a87ceeabefaff93009e99ea257882dc31fc753506dc62",
+    "end_err_xy_cm": 10.965,
+    "meters": 1753.299,
+    "seconds": 422.729,
+    "nav": {
+      "pairs": "24",
+      "complete": "24",
+      "missing": "0"
+    },
+    "floor": {
+      "probes": "37806",
+      "center_errors": "0",
+      "missing": "0",
+      "blocked": "0",
+      "z_warning": "0",
+      "steep": "0"
+    },
+    "log_sha256": "d6a0dc147e987efeb2a981e8b82d271418fc4a4e0c219a8c4721c9e69efc3182",
+    "guide": {
+      "rows": 1282,
+      "max_delta_cm": 13.997,
+      "airborne": 0,
+      "positions_sha256": "4f3d3c6237cace6ed7e87fa7090450a0077f5671d2ca76e5a6004f6d3e7843c3"
+    }
+  },
+  "SliceSea2": {
+    "rows": 1921,
+    "max_delta_cm": 8.871,
+    "airborne": 0,
+    "positions_sha256": "1c9a574c725ca61458e402111def16f063681fdbd0942d4abd21a4c15e789935",
+    "end_err_xy_cm": 13.838,
+    "meters": 167.863,
+    "seconds": 40.458,
+    "nav": {
+      "pairs": "1",
+      "complete": "1",
+      "missing": "0"
+    },
+    "floor": {
+      "probes": "4482",
+      "center_errors": "0",
+      "missing": "0",
+      "blocked": "0",
+      "z_warning": "0",
+      "steep": "0"
+    },
+    "log_sha256": "fe05c73f4a558eda974b6dac852db3cac5d22a1cb835ef5571814ad059f0782c"
+  },
+  "SliceMeadow2": {
+    "rows": 2391,
+    "max_delta_cm": 8.934,
+    "airborne": 0,
+    "positions_sha256": "8b914bc1f9846abf099d67249a776baaa74af60c5c53c2b2352f20b21946ac3f",
+    "end_err_xy_cm": 14.991,
+    "meters": 208.649,
+    "seconds": 50.417,
+    "nav": {
+      "pairs": "2",
+      "complete": "2",
+      "missing": "0"
+    },
+    "floor": {
+      "probes": "5466",
+      "center_errors": "0",
+      "missing": "0",
+      "blocked": "0",
+      "z_warning": "0",
+      "steep": "0"
+    },
+    "log_sha256": "0d2e0d63d021ca553ba56f1080ff203530af41128946af52ac17a751f5d737d7"
+  },
+  "map_sha256": "f362cbf52ffa9cdf330b47fedba9d81960a464f324a30788502d249d669f5930",
+  "deltas": [
+    "BridgeChapel00",
+    "GroundAbbey00",
+    "BridgeEntry00"
+  ],
+  "blender_sha256": "78a7f946fb6937729dfe0650f5be74fdc96bda48b565e0a63708b68674daf27f",
+  "source_sha256": "1b1762bd713a03c794a5988947fb38ca50191b0805a8c3475299fa1bcf8b32f3"
+}

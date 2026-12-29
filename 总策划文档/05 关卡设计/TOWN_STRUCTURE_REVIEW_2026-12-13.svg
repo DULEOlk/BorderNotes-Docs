@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="820" viewBox="0 0 1440 820" role="img" aria-labelledby="title description">
+<title id="title">边境手记｜小镇空间结构评审</title>
+<desc id="description">全镇示意平面、海侧至花海剖面和广场至花海遮挡剖面。花海在教堂背后的内陆坡，模型尚未建立。</desc>
+<defs>
+  <marker id="routeArrow" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" viewBox="0 0 7 7" refX="5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#79502e"/></marker>
+  <marker id="viewArrow" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" viewBox="0 0 7 7" refX="5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#76568a"/></marker>
+  <pattern id="flowers" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#eadff0"/><circle cx="4" cy="5" r="1.25" fill="#a082ad"/><circle cx="10" cy="10" r="1" fill="#a082ad"/></pattern>
+  <pattern id="farm" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(22)"><rect width="9" height="9" fill="#e1e4c8"/><path d="M0 0V9" stroke="#a8ad79" stroke-width="2"/></pattern>
+</defs>
+<style>
+  text {font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif; fill:#263439}
+  .title{font-size:34px;font-weight:700}.head{font-size:23px;font-weight:700}.label{font-size:15px;font-weight:700}.sub{font-size:15px;fill:#56676a}.note{font-size:14px;fill:#516367}.small{font-size:12px;fill:#56676a}
+  .route{fill:none;stroke:#79502e;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}.spur{fill:none;stroke:#516e60;stroke-width:4;stroke-dasharray:8 6;stroke-linecap:round}
+  .view{fill:none;stroke:#76568a;stroke-width:2.5;stroke-dasharray:4 4}.cut{fill:none;stroke:#326472;stroke-width:1.6;stroke-dasharray:9 6;opacity:.8}
+  .point{fill:#fffdf7;stroke:#79502e;stroke-width:2}.outline{stroke:#6f7a6a;stroke-width:1.6;stroke-linejoin:round}.card{fill:#fffdf8;stroke:#dbe0d7}
+</style>
+<rect width="1440" height="820" fill="#f3f2e9"/>
+<text x="35" y="52" class="title">边境手记 · 小镇空间结构</text>
+<text x="36" y="81" class="sub">设计评审草案　/　相对位置、通行与视线　/　示意比例</text>
+<rect x="34" y="107" width="750" height="608" rx="12" class="card"/>
+<rect x="803" y="107" width="603" height="296" rx="12" class="card"/>
+<rect x="803" y="419" width="603" height="296" rx="12" class="card"/>
+<text x="56" y="144" class="head">全镇俯视</text>
+<text x="176" y="144" class="note">海在左，镇口在右下，花海在上层背坡</text>
+<svg x="53" y="163" width="712" height="478" viewBox="0 0 712 478" aria-label="小镇结构平面图">
+  <rect width="712" height="478" rx="8" fill="#d9e8ea"/>
+  <path d="M149 61 197 38 290 24 431 28 546 47 633 83 700 139V458L629 458 563 432 493 424 413 449 308 446 258 431 222 437 204 411 167 419 138 395 90 399 75 372 112 346 119 311 101 283 129 256 106 224 147 188 130 153 153 119 124 102Z" fill="#dbe4c8" class="outline"/>
+  <path d="M148 87 221 52 327 40 410 62 453 88 432 139 371 168 294 182 229 166 171 170 142 150 157 120 126 102Z" fill="#aabdb0" class="outline"/>
+  <path d="M442 61Q493 42 566 70Q619 75 654 104L646 143 565 160 476 143 445 111Z" fill="url(#flowers)" stroke="#9d7ead" stroke-width="1.5"/>
+  <path d="M434 42Q413 83 442 118Q451 142 415 165" fill="none" stroke="#758b69" stroke-width="13" opacity=".65"/>
+  <path d="M151 201 201 189 295 189 355 175 419 186 474 218 468 266 443 301 355 323 257 325 185 308 128 277 151 254 123 227Z" fill="#e4ca9e" class="outline"/>
+  <path d="M507 167 591 148 651 178 645 217 571 242 498 219Z" fill="url(#farm)" stroke="#a0aa77" stroke-width="1.5"/>
+  <path d="M94 381 131 347 166 344 191 358 221 333 271 335 313 357 357 353 392 366 430 369 459 358 500 377 498 409 464 431 408 445 345 441 308 426 253 412 225 419 212 401 175 410 139 391 100 398Z" fill="#d7bb93" class="outline"/>
+  <path d="M80 114H680" class="cut"/><text x="63" y="118" class="label">A</text><text x="686" y="118" class="label">A′</text>
+  <path d="M314 284 546 126" class="cut"/><text x="285" y="307" class="label">B</text><text x="553" y="123" class="label">B′</text>
+  <path d="M680 443 612 433 536 409 475 408 421 404 370 395 306 379 259 374" class="route"/>
+  <path d="M536 409Q579 397 574 373T545 343Q535 330 563 325Q604 322 606 304Q614 282 562 275Q534 270 531 253L552 209" class="route" marker-end="url(#routeArrow)"/>
+  <path d="M552 209Q532 243 503 251L449 266 376 270 312 263Q282 244 290 218L306 189 315 156 336 119 365 123" class="route" marker-end="url(#routeArrow)"/>
+  <path d="M365 123Q394 128 411 111M365 123Q304 123 267 118L185 117" class="route"/>
+  <path d="M259 374 181 366 123 382M262 373Q275 345 289 320L312 263M531 253 581 250M411 111 475 102" class="spur"/>
+  <path d="M411 111 516 100M260 374 124 417M185 117 85 115" class="view" marker-end="url(#viewArrow)"/>
+  <g>
+    <circle cx="680" cy="443" r="5" class="point"/><circle cx="536" cy="409" r="5" class="point"/><circle cx="259" cy="374" r="5" class="point"/><circle cx="552" cy="209" r="5" class="point"/><circle cx="312" cy="263" r="5" class="point"/><circle cx="365" cy="123" r="5" class="point"/><circle cx="411" cy="111" r="5" class="point"/><circle cx="185" cy="117" r="5" class="point"/>
+  </g>
+  <text x="30" y="57" class="label" fill="#356479">海</text>
+  <text x="156" y="93" class="label">⑪ 临海观景台</text>
+  <rect x="324" y="65" width="42" height="25" rx="2" fill="#879c8f" stroke="#53685f"/>
+  <text x="260" y="63" class="label">③ 教堂高地</text>
+  <text x="488" y="88" class="label">⑩ 花海草坡</text>
+  <text x="459" y="171" class="small">山肩与花海之间留转角</text>
+  <text x="526" y="195" class="label">⑤⑨ 农户与田地</text>
+  <text x="579" y="240" class="label">⑦ 巡逻所</text>
+  <text x="217" y="235" class="label">⑧ 中心广场</text>
+  <rect x="352" y="206" width="54" height="24" rx="2" fill="#bda37f" stroke="#8c7557"/>
+  <text x="350" y="199" class="small">① 委托所</text>
+  <text x="205" y="283" class="small">② 酒馆　④ 杂货店</text>
+  <text x="597" y="351" class="label">盘山路</text>
+  <text x="593" y="468" class="label">⑫ 山路入口</text>
+  <text x="220" y="400" class="label">⑥ 猎人小屋</text>
+  <text x="61" y="356" class="label">⑬ 边缘小径</text>
+  <text x="318" y="355" class="small">广场近路 · 落位待定</text>
+  <text x="345" y="470" class="small">猎人停留后折回下层岔口</text>
+</svg>
+<path d="M61 674h35" class="route"/><text x="106" y="679" class="note">开场参观</text>
+<path d="M214 674h35" class="spur"/><text x="258" y="679" class="note">支路 / 近路</text>
+<path d="M375 674h35" class="view"/><text x="421" y="679" class="note">观看方向</text>
+<path d="M528 674h35" class="cut"/><text x="574" y="679" class="note">剖面位置</text>
+<text x="826" y="145" class="head">A–A′　上层横剖</text>
+<text x="826" y="171" class="note">临海观景台、教堂高地、山肩与内陆花海</text>
+<path d="M824 326H918" stroke="#76a5b2" stroke-width="5"/>
+<path d="M882 330 909 321 937 266 971 257 988 232 1043 232 1063 244 1090 237 1123 247 1158 267 1202 271 1241 264 1302 254 1377 265V331H882Z" fill="#c6d1b3" class="outline"/>
+<path d="M1174 269Q1222 275 1256 261L1302 254 1355 261" fill="none" stroke="#a182ae" stroke-width="5"/>
+<path d="M1001 232V207L1020 194 1036 207V232Z M1033 232V184H1046V232" fill="#84988c" stroke="#647970"/>
+<path d="M1103 221 1277 260" class="view" marker-end="url(#viewArrow)"/>
+<circle cx="1103" cy="221" r="4" fill="#76568a"/>
+<text x="1088" y="211" class="label">转过山肩</text>
+<text x="1191" y="229" class="label">花海缓坡</text>
+<text x="824" y="353" class="small">海</text><text x="911" y="297" class="small">观景台</text>
+<text x="990" y="286" class="small">教堂台地</text><text x="1071" y="295" class="small">连续山肩</text>
+<text x="831" y="377" class="note">花海可延伸进背景，近处花地与教堂台地相近或略低。</text>
+<text x="826" y="458" class="head">B–B′　从广场朝花海</text>
+<text x="826" y="484" class="note">屋顶和山肩会挡住视线，剖面保留两种遮挡体量</text>
+<path d="M830 604 870 583 950 583 983 579 1035 560 1071 537 1100 526 1134 528 1168 552 1201 566 1248 561 1290 548 1368 555V616H830Z" fill="#c6d1b3" class="outline"/>
+<path d="M946 583V544L970 530 992 544V577Z" fill="#c4a982" stroke="#8c7557"/>
+<path d="M1202 566 1248 561 1290 548 1365 555" fill="none" stroke="#a182ae" stroke-width="5"/>
+<path d="M894 566 949 563" class="view"/><path d="M949 563 1290 550" stroke="#a18ea5" stroke-width="2" stroke-dasharray="3 6" opacity=".5"/>
+<circle cx="894" cy="566" r="4" fill="#76568a"/>
+<path d="M947 556l11 11m0-11-11 11" stroke="#a85543" stroke-width="2.5"/>
+<text x="847" y="641" class="label">中层广场</text><text x="942" y="641" class="label">街屋</text>
+<text x="1072" y="641" class="label">山肩脊线</text><text x="1245" y="641" class="label">花海近缘</text>
+<text x="831" y="682" class="note">即使街屋降低，视线仍要穿过山肩。上层转角再打开花海。</text>
+<path d="M35 747H1405" stroke="#d3d9cd"/>
+<text x="37" y="774" class="sub">评审重点　镇口先读上山方向　·　广场先读去教堂的路　·　转角见花　·　观景台看海</text>
+<text x="37" y="800" class="small">路线来自现有关卡设计。剖面、路宽和实际标高待结构确认后量化，图示未经过角色视线实测。</text>
+</svg>

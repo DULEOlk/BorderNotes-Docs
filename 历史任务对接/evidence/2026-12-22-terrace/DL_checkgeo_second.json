@@ -1,0 +1,272 @@
+{
+  "Near": {
+    "old": "modelNear.npz",
+    "old_sha256": "45bba6140d14b29599054982a5176f22f331feb028227334282a4a2571da7af7",
+    "new": "near.npz",
+    "new_sha256": "c9462a619a71c33d7b4d2dd35a01019f59e1718776f87f7d488932136efccd17",
+    "faceOrderSameFinite": true,
+    "geometry": {
+      "vertices": 36439,
+      "faces": 70314,
+      "moved": 9769,
+      "changed_faces": 20573,
+      "components": 1,
+      "component_faces": [
+        70314
+      ],
+      "normal_angle_deg_min_med_max": [
+        2.1e-05,
+        9.938755,
+        61.92484
+      ],
+      "flipped_faces": 0,
+      "degenerate_faces": 0,
+      "area_below_tenth": 0,
+      "area_ratio_min_med_max": [
+        0.235065,
+        1.001019,
+        3.433042
+      ],
+      "new_crossings": 0,
+      "old_local_crossings": 0,
+      "resolved": 0,
+      "example_crossings": [],
+      "example_flips": [],
+      "example_degenerate": []
+    },
+    "zones": {
+      "Abbey": {
+        "moved_vertices": 2203,
+        "travel_min_med_max": [
+          3.3e-05,
+          0.675854,
+          1.58516
+        ],
+        "normal_angle_deg_min_med_max": [
+          0.000931,
+          12.943414,
+          61.520512
+        ],
+        "flips": 0
+      },
+      "Town": {
+        "moved_vertices": 800,
+        "travel_min_med_max": [
+          4e-06,
+          0.367249,
+          1.323122
+        ],
+        "normal_angle_deg_min_med_max": [
+          0.000138,
+          11.175807,
+          60.745974
+        ],
+        "flips": 0
+      },
+      "Sea": {
+        "moved_vertices": 6123,
+        "travel_min_med_max": [
+          5e-06,
+          0.658619,
+          2.316908
+        ],
+        "normal_angle_deg_min_med_max": [
+          0.00019,
+          9.739998,
+          61.92484
+        ],
+        "flips": 0
+      }
+    },
+    "moved_outside_boxes": 643,
+    "seam": {
+      "nonmanifold_edges": 0,
+      "vertices": 2639,
+      "midpoints": 2640,
+      "moved_vertices": 0,
+      "old_min_underlap": 2.25201416015625,
+      "new_min_underlap": 2.25201416015625,
+      "old_exposed": 0,
+      "new_exposed": 0,
+      "newly_open": 0,
+      "cut_xy": 2322,
+      "old_uncovered": 0,
+      "new_uncovered": 0
+    },
+    "support": {
+      "checked": 181,
+      "old_min_depth": 1.2242578735351515,
+      "new_min_depth": 1.2242578735351515,
+      "worst_change": -0.760711669921875,
+      "old_negative": 0,
+      "new_negative": 0,
+      "new_gap_count": 0,
+      "new_or_worse": []
+    },
+    "pier": {
+      "sample_count": 315,
+      "old_embed": [
+        5.810081,
+        6.734932,
+        8.135437
+      ],
+      "new_embed": [
+        5.810081,
+        6.734932,
+        8.135437
+      ],
+      "loss": 0,
+      "UE_analogue": 357,
+      "old_hits": 357,
+      "new_hits": 357
+    },
+    "arch": {
+      "count": 24,
+      "old_blocked": [],
+      "new_blocked": []
+    },
+    "road": {
+      "positions": 5807,
+      "old_hits": 0,
+      "new_hits": 0,
+      "newly_blocked": [],
+      "precision_band": 0
+    },
+    "issues": []
+  },
+  "Far": {
+    "old": "modelFar.npz",
+    "old_sha256": "1e7787be8fc931f2e770f9588a76cb5254e77cb34907a33a3a8c2d97f3e85337",
+    "new": "far.npz",
+    "new_sha256": "5fc537c5e8c7ddd377fc165131728cc347a359d72cb01f87d2ff187394ef59fc",
+    "faceOrderSameFinite": true,
+    "geometry": {
+      "vertices": 7649,
+      "faces": 13567,
+      "moved": 1714,
+      "changed_faces": 3873,
+      "components": 1,
+      "component_faces": [
+        13567
+      ],
+      "normal_angle_deg_min_med_max": [
+        0.000151,
+        8.450469,
+        61.313264
+      ],
+      "flipped_faces": 0,
+      "degenerate_faces": 0,
+      "area_below_tenth": 0,
+      "area_ratio_min_med_max": [
+        0.236813,
+        1.00036,
+        3.406335
+      ],
+      "new_crossings": 0,
+      "old_local_crossings": 1,
+      "resolved": 1,
+      "example_crossings": [],
+      "example_flips": [],
+      "example_degenerate": []
+    },
+    "zones": {
+      "Abbey": {
+        "moved_vertices": 375,
+        "travel_min_med_max": [
+          6e-05,
+          0.688235,
+          1.506538
+        ],
+        "normal_angle_deg_min_med_max": [
+          0.001693,
+          11.557738,
+          57.035083
+        ],
+        "flips": 0
+      },
+      "Town": {
+        "moved_vertices": 140,
+        "travel_min_med_max": [
+          0.000355,
+          0.382063,
+          1.218429
+        ],
+        "normal_angle_deg_min_med_max": [
+          0.003351,
+          8.347511,
+          61.08444
+        ],
+        "flips": 0
+      },
+      "Sea": {
+        "moved_vertices": 1085,
+        "travel_min_med_max": [
+          2e-06,
+          0.661737,
+          2.41725
+        ],
+        "normal_angle_deg_min_med_max": [
+          0.000151,
+          8.24944,
+          61.313264
+        ],
+        "flips": 0
+      }
+    },
+    "moved_outside_boxes": 114,
+    "seam": {
+      "nonmanifold_edges": 0,
+      "vertices": 1807,
+      "midpoints": 1807,
+      "moved_vertices": 0,
+      "old_min_underlap": 2.0862388610839844,
+      "new_min_underlap": 2.0862388610839844,
+      "old_exposed": 0,
+      "new_exposed": 0,
+      "newly_open": 0,
+      "cut_xy": 2322,
+      "old_uncovered": 0,
+      "new_uncovered": 0
+    },
+    "support": {
+      "checked": 181,
+      "old_min_depth": 1.2666042480468747,
+      "new_min_depth": 1.2666042480468747,
+      "worst_change": -0.7235107421875,
+      "old_negative": 0,
+      "new_negative": 0,
+      "new_gap_count": 0,
+      "new_or_worse": []
+    },
+    "pier": {
+      "sample_count": 315,
+      "old_embed": [
+        5.873657,
+        6.798157,
+        8.116699
+      ],
+      "new_embed": [
+        5.873657,
+        6.798157,
+        8.116699
+      ],
+      "loss": 0,
+      "UE_analogue": 357,
+      "old_hits": 357,
+      "new_hits": 357
+    },
+    "arch": {
+      "count": 24,
+      "old_blocked": [],
+      "new_blocked": []
+    },
+    "road": {
+      "positions": 5807,
+      "old_hits": 0,
+      "new_hits": 0,
+      "newly_blocked": [],
+      "precision_band": 0
+    },
+    "issues": []
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "source": "87a8f9170250cb11d93e245ed7532f58ee0c990203310138667a9b03ef3c0706",
+  "slots": [
+    "Terrain",
+    "Rock",
+    "TerrainWest",
+    "TerrainEast",
+    "TerrainShore"
+  ],
+  "origFaces": 356095,
+  "preserved": 173602,
+  "moved": 5676,
+  "max_horizontal": 7.91,
+  "total_vertices": 179278,
+  "preserved_height": true,
+  "outer_edge_xyz": [
+    277.0,
+    403.0,
+    253.25949096679688
+  ],
+  "edge_faces": 9522,
+  "entrance_buffer_m": 7.0,
+  "path": "06e81906dbe2e40a092e66ea80e2af131f94fe07f6b8f7cd0200e08f259aee31"
+}

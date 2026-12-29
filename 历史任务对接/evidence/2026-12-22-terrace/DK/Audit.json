@@ -1,0 +1,85 @@
+{
+ "project": "F:\\Epic Games\\Unreal Projects\\Dispatch\\Dispatch.uproject",
+ "levels": {
+  "/Game/TownStudyDJ/L_TownStudy": {
+   "total": 80,
+   "lighting": {
+    "exposure": 0.17000000178813934,
+    "sun": 4.119999885559082,
+    "pitch": -41.00000000000001,
+    "yaw": 98.00000000000001
+   },
+   "faces": 9500794
+  },
+  "/Game/CliffStudyDK/L_Inlet": {
+   "total": 81,
+   "lighting": {
+    "exposure": 0.17000000178813934,
+    "sun": 4.119999885559082,
+    "pitch": -41.00000000000001,
+    "yaw": 98.00000000000001
+   },
+   "faces": 9465605
+  }
+ },
+ "changed": {
+  "GroundLand00": [
+   360000,
+   356095
+  ],
+  "GroundLand01": [
+   210898,
+   210530
+  ],
+  "StoneCliffs00": [
+   206401,
+   195890
+  ],
+  "FoliageTree00": [
+   360000,
+   356048
+  ],
+  "FoliageWild00": [
+   360000,
+   351360
+  ],
+  "FoliageGardens01": [
+   342076,
+   313359
+  ],
+  "DJCliff": [
+   84740,
+   0
+  ],
+  "DJSeat": [
+   11878,
+   2720
+  ],
+  "DKHeadland": [
+   0,
+   70314
+  ],
+  "DKPlants": [
+   0,
+   44488
+  ]
+ },
+ "unchanged": 72,
+ "lods": [
+  70314,
+  13567
+ ],
+ "transition": [
+  1.0,
+  0.4699999988079071
+ ],
+ "total": 5807,
+ "floors": 2781,
+ "bedrock_overlap": [],
+ "clearance": [],
+ "no_floor": [],
+ "arch_blocked": [],
+ "arch_rays": 24,
+ "pierRays": 357,
+ "pierOnBedrock": 357
+}

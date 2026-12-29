@@ -1,0 +1,92 @@
+[
+  {
+    "house": 1,
+    "nearest_wall": 7.53,
+    "edge_margin": 6.89,
+    "road_centerline": 13.02,
+    "height_range": [
+      74.0,
+      74.0
+    ]
+  },
+  {
+    "house": 2,
+    "nearest_wall": 8.28,
+    "edge_margin": 5.13,
+    "road_centerline": 8.55,
+    "height_range": [
+      74.0,
+      74.0
+    ]
+  },
+  {
+    "house": 3,
+    "nearest_wall": 5.42,
+    "edge_margin": 9.7,
+    "road_centerline": 4.99,
+    "height_range": [
+      74.0,
+      74.0
+    ]
+  },
+  {
+    "house": 4,
+    "nearest_wall": 4.8,
+    "edge_margin": 7.19,
+    "road_centerline": 26.43,
+    "height_range": [
+      74.0,
+      74.0
+    ]
+  },
+  {
+    "house": 5,
+    "nearest_wall": 4.8,
+    "edge_margin": 7.22,
+    "road_centerline": 27.36,
+    "height_range": [
+      74.0,
+      74.0
+    ]
+  },
+  {
+    "house": 6,
+    "nearest_wall": 5.4,
+    "edge_margin": 7.46,
+    "road_centerline": 21.83,
+    "height_range": [
+      74.0,
+      74.0
+    ]
+  },
+  {
+    "house": 7,
+    "nearest_wall": 5.4,
+    "edge_margin": 7.33,
+    "road_centerline": 10.49,
+    "height_range": [
+      74.0,
+      74.0
+    ]
+  },
+  {
+    "house": 8,
+    "nearest_wall": 5.58,
+    "edge_margin": 5.67,
+    "road_centerline": 22.13,
+    "height_range": [
+      74.0,
+      74.0
+    ]
+  },
+  {
+    "house": 9,
+    "nearest_wall": 5.58,
+    "edge_margin": 7.25,
+    "road_centerline": 11.86,
+    "height_range": [
+      74.0,
+      74.0
+    ]
+  }
+]

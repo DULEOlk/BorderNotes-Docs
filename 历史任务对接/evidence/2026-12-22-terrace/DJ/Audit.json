@@ -1,0 +1,55 @@
+{
+  "levels": {
+    "/Game/Gate/Exterior/L_CliffTown": {
+      "exposure": 0.17000000178813934,
+      "sun": 4.349999904632568,
+      "sky": 0.7400000095367432,
+      "contact": 16.0,
+      "cloudShadow": 0.47999998927116394,
+      "meshes": 55,
+      "triangles": 9447060
+    },
+    "/Game/TownStudyDJ/L_TownStudy": {
+      "exposure": 0.17000000178813934,
+      "sun": 4.119999885559082,
+      "sky": 0.8650000095367432,
+      "contact": 11.0,
+      "cloudShadow": 0.25,
+      "meshes": 80,
+      "triangles": 9500794
+    }
+  },
+  "plants": 21,
+  "lods": {
+    "DJLinden": {
+      "close": 14018,
+      "far": 2486,
+      "threshold": 0.2
+    },
+    "DJCypress": {
+      "close": 2632,
+      "far": 382,
+      "threshold": 0.15
+    },
+    "DJBox": {
+      "close": 748,
+      "far": 306,
+      "threshold": 0.1
+    }
+  },
+  "sameBlockingActors": 23,
+  "removedOldPlantFaces": 163844,
+  "closePlantFaces": 66740,
+  "distantPlantFaces": 11774,
+  "geometryAdded": {
+    "DJSetts": 31152,
+    "DJCliff": 84740,
+    "DJJoinery": 23068,
+    "DJSeat": 11878
+  },
+  "groundChecks": 2283,
+  "missing": [],
+  "clearanceChecks": 4313,
+  "overlaps": [],
+  "treeAxisInfringements": []
+}

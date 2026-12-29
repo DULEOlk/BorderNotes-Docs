@@ -1,0 +1,20 @@
+TerrainEast BC 4096 4096 f403a9027e27e52a1355a572ea84528e8b3ca4f81197a18c575da7c0c2f2858c 45 199 110.520 BC clipped 0 N worst 0.0000
+TerrainWest BC 4096 4096 f91414d9b5bdb653a117657082b14185391759661a22ce7c0c6a9d74765dfa27 47 198 111.963 BC clipped 0 N worst 0.0000
+SEAM BC differing bytes 0 max delta 0
+TerrainEast N 4096 4096 939c5b2b0b9c51b005a20b65fa7b25acf9ede0e6c732cb96b371a351c427873f 92 164 127.504 BC clipped 0 N worst 0.0052
+TerrainWest N 4096 4096 ccc29dd6782791dba400a6bad5ae52b44669b89c4744c5d2ca1056b22aef2287 92 164 127.506 BC clipped 0 N worst 0.0054
+SEAM N differing bytes 0 max delta 0
+TerrainEast R 4096 4096 4afac7ea765bdb2a2bf34b9c37aa08b66c143e2a3a40cce5e120147decfb70c9 177 255 212.246 BC clipped 0 N worst 0.0000
+TerrainWest R 4096 4096 f8017070b50b22801f786de12482e1a6ab3fd7d4474223f48d3e5e682c17e8c0 177 255 207.699 BC clipped 0 N worst 0.0000
+SEAM R differing bytes 0 max delta 0
+ROAD 01 climb 2838 mean rgb [ 167, 134, 102 ] min R-G 24 non-dirt 0
+ROAD 04 east 1839 mean rgb [ 166, 133, 101 ] min R-G 26 non-dirt 0
+ROAD 06 strand 4752 mean rgb [ 167, 134, 102 ] min R-G 25 non-dirt 0
+ROAD 07 cape 7872 mean rgb [ 168, 135, 103 ] min R-G 22 non-dirt 0
+ROAD 03 spring 1836 mean rgb [ 167, 134, 102 ] min R-G 24 non-dirt 0
+ROAD 08 pit 1353 mean rgb [ 169, 135, 103 ] min R-G 27 non-dirt 0
+ROAD 05 grain 4380 mean rgb [ 166, 133, 102 ] min R-G 26 non-dirt 0
+ROAD 05 mill 513 mean rgb [ 170, 136, 104 ] min R-G 25 non-dirt 0
+ROAD 04 near approach 6 mean rgb [ 162, 131, 99 ] min R-G 30 non-dirt 0
+ROAD 04 far approach 6 mean rgb [ 165, 132, 101 ] min R-G 31 non-dirt 0
+DF_ATLAS_QA_PASS

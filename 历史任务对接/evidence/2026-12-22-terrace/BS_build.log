@@ -1,0 +1,27 @@
+00:02.140  blend            | Read blend: "F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BN_StepCourt.blend"
+BS_stone.py:10: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes=True
+00:04.546  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:40.281  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BS_cliff.jpg'
+01:08.906  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BS_sea.jpg'
+01:36.281  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BS_inset.jpg'
+02:03.656  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BS_back.jpg'
+02:24.281  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BS_side.jpg'
+02:32.062  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BS_turn.jpg'
+02:39.953  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BS_plan.jpg'
+02:48.484  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BS_island.jpg'
+02:56.312  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BS_step.jpg'
+03:04.140  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BS_landing.jpg'
+03:12.203  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BS_bridge.jpg'
+BS_SEAT 3574 15.761126050331711
+BS_SLATE 3796
+BS_RESEAT C | Exposed rock 2
+BS_RESEAT 03 | Ledges 64
+BS_RESEAT 02 | Split spurs 54
+BS_RESEAT 01 | Coastal buttresses 7
+BS_ROCKS 29
+FOUNDATION collections 14
+信息: 已另存为 "BS_Chapel.blend"
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

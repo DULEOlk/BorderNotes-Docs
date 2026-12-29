@@ -1,0 +1,320 @@
+{
+  "quality": {
+    "Before": [
+      "ViewDistanceQuality@3",
+      "AntiAliasingQuality@3",
+      "ShadowQuality@3",
+      "GlobalIlluminationQuality@3",
+      "ReflectionQuality@3",
+      "PostProcessQuality@3",
+      "TextureQuality@3",
+      "EffectsQuality@3",
+      "FoliageQuality@3",
+      "ShadingQuality@3",
+      "LandscapeQuality@3"
+    ],
+    "Final": [
+      "ViewDistanceQuality@3",
+      "AntiAliasingQuality@3",
+      "ShadowQuality@3",
+      "GlobalIlluminationQuality@3",
+      "ReflectionQuality@3",
+      "PostProcessQuality@3",
+      "TextureQuality@3",
+      "EffectsQuality@3",
+      "FoliageQuality@3",
+      "ShadingQuality@3",
+      "LandscapeQuality@3"
+    ]
+  },
+  "fps": {
+    "Before": {
+      "fps": 73.55,
+      "n": 1058
+    },
+    "Final": {
+      "fps": 71.87,
+      "n": 1058
+    }
+  },
+  "poses": {
+    "NorthForest": [
+      -14100.0,
+      -12200.0,
+      6547.0,
+      9.661819,
+      -107.37507,
+      -0.0,
+      81.0,
+      0.0
+    ],
+    "DR_Hut": [
+      -15026.0,
+      -14974.0,
+      6999.0,
+      10.820596,
+      -153.434949,
+      -0.0,
+      83.0,
+      0.0
+    ],
+    "NorthReturn": [
+      -14970.0,
+      -14800.0,
+      6965.0,
+      -4.042032,
+      60.42509,
+      0.0,
+      81.0,
+      0.0
+    ],
+    "DR_PitReturn": [
+      -15508.0,
+      -15986.0,
+      7226.0,
+      -12.191154,
+      71.182199,
+      0.0,
+      79.0,
+      0.0
+    ],
+    "DP_Mouth": [
+      20000.0,
+      -28500.0,
+      2300.0,
+      -19.629418,
+      164.875993,
+      0.0,
+      66.0,
+      0.0
+    ],
+    "DR_UpperBank": [
+      14600.0,
+      -28300.0,
+      2680.0,
+      -33.423467,
+      45.0,
+      0.0,
+      80.0,
+      0.0
+    ],
+    "DR_Bank": [
+      16700.0,
+      -26750.0,
+      814.0,
+      20.91634,
+      -126.384352,
+      0.0,
+      81.0,
+      0.0
+    ],
+    "DR_BridgeSea": [
+      13180.0,
+      -27540.0,
+      4093.0,
+      -43.731971,
+      3.207185,
+      0.0,
+      78.0,
+      0.0
+    ],
+    "WestShore": [
+      18200.0,
+      6900.0,
+      4700.0,
+      -1.560164,
+      119.357754,
+      0.0,
+      79.0,
+      0.0
+    ],
+    "WestReturn": [
+      11900.0,
+      8300.0,
+      3800.0,
+      6.904167,
+      50.52754,
+      0.0,
+      76.0,
+      0.0
+    ],
+    "03_ShoreRoad": [
+      14915.57,
+      -5605.276,
+      2531.089,
+      5.097429,
+      93.875355,
+      0.0,
+      84.0,
+      0.0
+    ],
+    "ShoreUp": [
+      14555.0,
+      -7500.0,
+      2590.0,
+      5.120145,
+      -58.988393,
+      0.0,
+      86.0,
+      0.0
+    ],
+    "SouthBend": [
+      17100.0,
+      -18600.0,
+      2967.0,
+      6.45259,
+      -107.281498,
+      -0.0,
+      85.0,
+      0.0
+    ],
+    "09_ShoreNear": [
+      13070.0,
+      -2000.0,
+      2730.7,
+      30.243404,
+      -162.709468,
+      -0.0,
+      84.0,
+      0.0
+    ],
+    "DO_Pool": [
+      -7000.0,
+      -16700.0,
+      12200.0,
+      -34.509013,
+      -118.767649,
+      0.0,
+      84.0,
+      6900.0
+    ],
+    "29_Meadow": [
+      -8700.0,
+      -1000.0,
+      7213.3,
+      -4.00077,
+      -71.774925,
+      0.0,
+      84.0,
+      0.0
+    ],
+    "01_Gate": [
+      8400.0,
+      -18400.0,
+      6627.2,
+      11.00662,
+      84.173658,
+      0.0,
+      79.0,
+      0.0
+    ],
+    "FarmBack": [
+      -4200.0,
+      -13865.0,
+      6755.0,
+      1.561141,
+      174.985945,
+      -0.0,
+      75.0,
+      0.0
+    ],
+    "MillWheel": [
+      -3100.0,
+      -19600.0,
+      6400.0,
+      -4.287068,
+      128.659808,
+      -0.0,
+      61.0,
+      0.0
+    ],
+    "DI_HighCascade": [
+      -8100.0,
+      -19200.0,
+      8700.0,
+      -3.575561,
+      -125.676408,
+      0.0,
+      60.0,
+      0.0
+    ],
+    "DL_Ridge": [
+      9100.0,
+      18900.0,
+      6955.0,
+      -4.011019,
+      -108.434949,
+      0.0,
+      84.0,
+      0.0
+    ],
+    "BeaconTurn": [
+      14500.0,
+      20480.0,
+      9507.0,
+      -9.453142,
+      -126.142041,
+      0.0,
+      90.0,
+      0.0
+    ],
+    "12_World": [
+      71906.6,
+      -35838.4,
+      85138.0,
+      -46.384218,
+      158.720367,
+      0.0,
+      84.0,
+      57100.0
+    ]
+  },
+  "hashes": {
+    "Before/NorthForest.png": "f91c9bd96b21490bf773d805bb2b91ebc3eae8cd432d6391e11c223db448da74",
+    "Before/DR_Hut.png": "a2a69cdc102b1c1d405596faaaddae456da907384ed55eda59deefa8cddb9a83",
+    "Before/NorthReturn.png": "ad9e1132b3f0687e0abcbd15b0a6ab6477a15ef5f0fb26502d528e4cd5aa95cb",
+    "Before/DR_PitReturn.png": "82a935e0fff0d3a9128a600460932dbecfd1a61ac5f729ff1dfb790fcd5c8e9e",
+    "Before/DP_Mouth.png": "37e33b156191ebe405c983a640f054d296075591150329675afaa52148ab8704",
+    "Before/DR_UpperBank.png": "a13a229123b0d9cdf059bffcb412b994430c0a38d38b7f613ed568eb5ad8ae36",
+    "Before/DR_Bank.png": "6d3dbd2f7d63563ad77e36cd164b4314eabba1d2b290853a45965d5dc8b0fbfe",
+    "Before/DR_BridgeSea.png": "68a6a2bb2f371852658c0e69c16a94c673dfc0874441e95e275a58329061fb96",
+    "Before/WestShore.png": "98eb941a77ae0d25cb0922fd4caf31da7cc01540938770dd89b2ceaa8a3c6b4f",
+    "Before/WestReturn.png": "6af5667b3c25e75d301273b8e4cce487849b937f61e00687da3c8b8816f57a77",
+    "Before/03_ShoreRoad.png": "69aaa3aece7ccf6e2c76edb2f5c3b72d6d6384db540b7e44dca25f9dca9b004a",
+    "Before/ShoreUp.png": "448c1188e251c7080f3d973ad275a5d5605160abfc9a9782013f680bf5b04a6f",
+    "Before/SouthBend.png": "66064717275414db73ad25a999750edbd0ee665e6a66bf797052f615acd98605",
+    "Before/09_ShoreNear.png": "7dfa4478aa9f7adc019e50426cc8d6ed8c0e6ad777b6e872f6b38c017891db1e",
+    "Before/DO_Pool.png": "0a408eaeebd87067b5863625d97b43bcf8abce7648bbde6b02223c0dae9feb35",
+    "Before/29_Meadow.png": "2f9f7c4f9fba89d6f2b5ed61f917abb21045f4ba049061df8ac5a311f39d6c07",
+    "Before/01_Gate.png": "d6d5ae7e7c79ca5e516eb3472a4c71e42408fd2a18910d3bae850eaecdbf6fd4",
+    "Before/FarmBack.png": "65e98aeeb636c3fb47d5f626f77588dd4b96e091255bc2719ef4b36b0e75ee87",
+    "Before/MillWheel.png": "182f73c8e8db8c1628f2cc2b85ba5b7fa057dc8acacb563cf7085f1090ee1212",
+    "Before/DI_HighCascade.png": "4ffedcf53fc42b9da830402690abd8adbf52819c8747ca1a169ae6fd5b198efa",
+    "Before/DL_Ridge.png": "cd1325a158ebd494cb8e76a5e1e195e7939c03372dcc8ba61f448588b590c40c",
+    "Before/BeaconTurn.png": "ef5dbcaa99cbf94b91806a1c7e53993fa600e72eeec87553ac8ad1c0fa7adf9c",
+    "Before/12_World.png": "2d8a93837fe79245acd1a14bb304c37617e0ba740225ba7dbb60b27078a0d15b",
+    "Final/NorthForest.png": "83f4f8ec67359b464f1f004dfc434bcf890e3af08741e34bd32dffd32424b647",
+    "Final/DR_Hut.png": "819e85692f1a7cdc703b4b7bd04758ae2e6a2db6fd0c822be655c9fc7bd88d37",
+    "Final/NorthReturn.png": "ddb7d3081afdb55ec26b497260ae1c6123caf035568be1f584e4b1bf76360fe7",
+    "Final/DR_PitReturn.png": "01885cca2e1bb4739b6fbaeab9c550924d6274296ec6ac617781e7f3d5487d14",
+    "Final/DP_Mouth.png": "732726c4751b3b6f52a680c2d4411bc2821b0d0e0b9cdaadaab28d46101aad40",
+    "Final/DR_UpperBank.png": "44ebb80558811a61504e07d2290cf3080dc83c5dc6276c0b6d465d865656d6bc",
+    "Final/DR_Bank.png": "f79e78927b14df15886f94fd7ac8d6d740170f7ac9c215af255432779262f8b5",
+    "Final/DR_BridgeSea.png": "6a35951e0ad5f2c64d159078c6a2caba6a1d01dbc7c4a251f2a19c962b7dd5d7",
+    "Final/WestShore.png": "3305942552a9eebf44cee0b5b87ad9b9758db03bf0d24c69fe11d86606b80aa2",
+    "Final/WestReturn.png": "0823c11922d024e701aa788014a4bb94cf1c57b9add95ccefbd15c2e6b69b6d5",
+    "Final/03_ShoreRoad.png": "6aeaca27e671d47188a1f588c393f46aebc0b702c81e76e98bbf087d3113bb9a",
+    "Final/ShoreUp.png": "f4d17810998ba25ebbc2b9341e99fdffb467c9fdba973191a8ae82e6cb941edc",
+    "Final/SouthBend.png": "0dd01fbd41ad4adf8b935538dea49aeaab76d85956ff7455888604fff9032138",
+    "Final/09_ShoreNear.png": "1509c1b9751c9625a62f355081d7645a266af886134059986ae12afeccae0377",
+    "Final/DO_Pool.png": "1d1bbebfc342c88484ed65817ba6b74fe516d5950d22453ecd0a4f302c04a109",
+    "Final/29_Meadow.png": "56bab7fce7c6b5ddd5921a4530317f7344aa98109d9c841e770780b141259ff0",
+    "Final/01_Gate.png": "7aa05d7e686adc163fe7e4d4b2077edb469efaa41dcf28c8af121f0178cde07d",
+    "Final/FarmBack.png": "147beeaa987c141c6ae49f2fcdd34c972cc8b47cebc0b7624ca6d112e4603483",
+    "Final/MillWheel.png": "f7160918afda4c0738f5d6fcbe924793bfed64c446ae0c37f299492dbe248fe0",
+    "Final/DI_HighCascade.png": "667ddc427146c7d5c93191b00bb3aef2ea9735f05b86bdc54358f905ee3bac47",
+    "Final/DL_Ridge.png": "12ecf0f00ca2ec0977e3968b26b5039d2def01159935097d8804f07ab36b12e7",
+    "Final/BeaconTurn.png": "bc4351e06ff9b3c4d450fe2028e31e6ebb29394ae4c2543c31ded31906fe69df",
+    "Final/12_World.png": "b8b3f94e0952542266c4781a55028ebdc647a45df19b9772988088e9e3f80476"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "DRNorth": {
+    "triangle_count": 186224,
+    "pit_road_margin_m": 0.31347863674163823,
+    "recorded_track_distance_m": 8.814553260803223,
+    "slots": [
+      "DNGrass",
+      "DNPetal",
+      "DNStem",
+      "DNRock"
+    ],
+    "uv": [
+      "Base",
+      "Wind"
+    ],
+    "colors": [
+      "Col"
+    ]
+  },
+  "DRNorth_Far": {
+    "triangle_count": 30824,
+    "pit_road_margin_m": 0.30281465053558354,
+    "recorded_track_distance_m": 8.882908821105957,
+    "slots": [
+      "DNGrass",
+      "DNPetal",
+      "DNStem",
+      "DNRock"
+    ],
+    "uv": [
+      "Base",
+      "Wind"
+    ],
+    "colors": [
+      "Col"
+    ]
+  },
+  "max_attachment_m": 1.52587890625e-05
+}

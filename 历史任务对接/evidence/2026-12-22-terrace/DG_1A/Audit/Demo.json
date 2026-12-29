@@ -1,0 +1,17 @@
+{
+  "demo_mode": "/Game/BluePrints/GameMods/BP_GameMods.BP_GameMods_C",
+  "actors": [
+    [
+      "PlayerStart",
+      "PlayerStart",
+      [
+        4078.38,
+        2994.62,
+        96.32
+      ]
+    ]
+  ],
+  "default_pawn_class": "/Game/BluePrints/Characters/Player/BP_PlayerCharacter.BP_PlayerCharacter_C",
+  "player_controller_class": "/Game/BluePrints/HUD/BP_GamePlayerController.BP_GamePlayerController_C",
+  "hud_class": "/Script/Engine.HUD"
+}

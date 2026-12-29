@@ -1,0 +1,21 @@
+00:01.750  blend            | Read blend: "F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\DF1_Town.blend"
+DH_MARKET Pegs braces - Lane orchard cart and two casks 4100 3302
+DH_MARKET Lane - Flour sacks 3340 3090
+DH_MARKET Pegs braces - Lane firewood rack 64 48
+DH_MARKET Lane - Water pail and cut logs 1840 1246
+DH_LANE_OK 4
+DH Market | Pegs braces - Lane orchard cart and two casks 7488 4100 74.07818603515625 75.21099853515625
+clearance 7.566454096220564
+DH Market | Lane - Flour sacks 6480 3340 74.74785614013672 75.60693359375
+clearance 7.9544861309907535
+DH Market | Pegs braces - Lane firewood rack 352 192 74.08300018310547 74.65399932861328
+clearance 1.4578510339763884
+DH Market | Lane - Water pail and cut logs 3284 1840 74.08499908447266 74.823974609375
+clearance 1.2556507585512329
+FOOT DH Market | Pegs braces - Lane orchard cart and two casks {74.087: 268} intrusions {}
+FOOT DH Market | Lane - Flour sacks {} intrusions {}
+FOOT DH Market | Pegs braces - Lane firewood rack {74.087: 24} intrusions {}
+FOOT DH Market | Lane - Water pail and cut logs {74.087: 144} intrusions {}
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

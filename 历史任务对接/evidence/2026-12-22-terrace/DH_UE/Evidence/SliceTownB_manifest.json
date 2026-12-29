@@ -1,0 +1,1662 @@
+{
+ "trial": "TownB",
+ "map": "/Game/Gate/SliceTownB/L_Slice",
+ "materials": {
+  "recipe": "TownShaders5",
+  "spec": {
+   "Terrain": {
+    "base": "#c6a378",
+    "roughness": 0.81,
+    "albedo": "Terrain_BC.png",
+    "normal": "Terrain_N.png",
+    "rough": "Terrain_R.png",
+    "two_sided": true
+   },
+   "Rock": {
+    "base": "#857967",
+    "roughness": 0.86,
+    "albedo": "Rock_BC.png",
+    "normal": "Rock_N.png",
+    "rough": "Rock_R.png",
+    "town_grade": 1,
+    "warmwash": true
+   },
+   "Grass": {
+    "base": "#7b873c",
+    "roughness": 0.81,
+    "albedo": "Grass_BC.png",
+    "normal": "Grass_N.png",
+    "rough": "Grass_R.png"
+   },
+   "Dirt": {
+    "base": "#b99466",
+    "roughness": 0.81,
+    "albedo": "Dirt_BC.png",
+    "normal": "Dirt_N.png",
+    "rough": "Dirt_R.png"
+   },
+   "Leaves": {
+    "base": "#ffffff",
+    "roughness": 0.81,
+    "vertex_color": true,
+    "town_grade": 1
+   },
+   "Cream": {
+    "base": "#d9c4a6",
+    "roughness": 0.84
+   },
+   "Ashlar": {
+    "albedo": "DH_Ashlar_BC.png",
+    "normal": "DH_Ashlar_N.png",
+    "rough": "DH_Ashlar_R.png"
+   },
+   "Coping": {
+    "albedo": "DH_Coping_BC.png",
+    "normal": "DH_Coping_N.png",
+    "rough": "DH_Coping_R.png"
+   },
+   "Masonry": {
+    "albedo": "DH_Masonry_BC.png",
+    "normal": "DH_Masonry_N.png",
+    "rough": "DH_Masonry_R.png"
+   },
+   "Paving": {
+    "albedo": "DH_Paving_BC.png",
+    "normal": "DH_Paving_N.png",
+    "rough": "DH_Paving_R.png",
+    "edge": "DH_Edge_BC.png"
+   },
+   "Limewash": {
+    "albedo": "DH_Limewash_BC.png",
+    "normal": "DH_Limewash_N.png",
+    "rough": "DH_Limewash_R.png",
+    "warmwash": true
+   },
+   "Slate": {
+    "albedo": "DH_Slate_BC.png",
+    "normal": "DH_Slate_N.png",
+    "rough": "DH_Slate_R.png",
+    "two_sided": true,
+    "warmwash": true
+   },
+   "SlateLight": {
+    "albedo": "DH_SlateLight_BC.png",
+    "normal": "DH_SlateLight_N.png",
+    "rough": "DH_SlateLight_R.png",
+    "two_sided": true,
+    "warmwash": true
+   },
+   "Terracotta": {
+    "albedo": "DH_Terracotta_BC.png",
+    "normal": "DH_Terracotta_N.png",
+    "rough": "DH_Terracotta_R.png",
+    "two_sided": true,
+    "warmwash": true
+   },
+   "Brick": {
+    "albedo": "DH_Brick_BC.png",
+    "normal": "DH_Brick_N.png",
+    "rough": "DH_Brick_R.png",
+    "two_sided": true,
+    "warmwash": true
+   },
+   "Oak": {
+    "albedo": "DH_Oak_BC.png",
+    "normal": "DH_Oak_N.png",
+    "rough": "DH_Oak_R.png"
+   },
+   "Eaves": {
+    "albedo": "DH_Eaves_BC.png",
+    "normal": "DH_Eaves_N.png",
+    "rough": "DH_Eaves_R.png"
+   },
+   "Shutters": {
+    "albedo": "DH_Shutters_BC.png",
+    "normal": "DH_Shutters_N.png",
+    "rough": "DH_Shutters_R.png"
+   },
+   "Metal": {
+    "base": "#363438",
+    "roughness": 0.43
+   },
+   "Lantern": {
+    "base": "#ffb355",
+    "roughness": 0.81,
+    "emissive": 2.85
+   },
+   "Vault": {
+    "base": "#a89481",
+    "roughness": 0.81,
+    "emissive": 0.14,
+    "albedo": "Vault_BC.png",
+    "normal": "Vault_N.png",
+    "rough": "Vault_R.png"
+   },
+   "TerrainWest": {
+    "base": "#7c8946",
+    "albedo": "TerrainWest_BC.png",
+    "normal": "TerrainWest_N.png",
+    "rough": "TerrainWest_R.png",
+    "two_sided": true
+   },
+   "TerrainEast": {
+    "base": "#7c8946",
+    "albedo": "TerrainEast_BC.png",
+    "normal": "TerrainEast_N.png",
+    "rough": "TerrainEast_R.png",
+    "two_sided": true
+   },
+   "TerrainNW": {
+    "base": "#7c8946",
+    "albedo": "TerrainNW_BC.png",
+    "normal": "TerrainNW_N.png",
+    "rough": "TerrainNW_R.png",
+    "two_sided": true
+   },
+   "TerrainShore": {
+    "base": "#7c8946",
+    "albedo": "TerrainShore_BC.png",
+    "normal": "TerrainShore_N.png",
+    "rough": "TerrainShore_R.png",
+    "two_sided": true
+   },
+   "Board": {
+    "base": "#643821",
+    "roughness": 0.74
+   },
+   "Ink": {
+    "base": "#19212b",
+    "roughness": 0.74
+   },
+   "Paper": {
+    "base": "#f4d499",
+    "roughness": 0.74
+   },
+   "Vellum": {
+    "base": "#fff1d0",
+    "roughness": 0.74
+   },
+   "Wax": {
+    "base": "#a52e25",
+    "roughness": 0.74
+   },
+   "Runner": {
+    "base": "#2c535c",
+    "roughness": 0.74
+   },
+   "Linen": {
+    "base": "#d6c7ab",
+    "roughness": 0.74
+   },
+   "Lichen": {
+    "base": "#556c3c",
+    "roughness": 0.74
+   },
+   "Honey": {
+    "base": "#e0b250",
+    "roughness": 0.74
+   },
+   "Sea": {
+    "base": "#12647b",
+    "roughness": 0.36,
+    "two_sided": true,
+    "emissive": 0.23,
+    "albedo": "Ocean_BC.png",
+    "normal": "Ocean_N.png",
+    "rough": "Ocean_R.png"
+   },
+   "River": {
+    "base": "#4ca7ae",
+    "roughness": 0.36,
+    "two_sided": true,
+    "emissive": 0.23,
+    "albedo": "Stream_BC.png",
+    "normal": "Stream_N.png",
+    "rough": "Stream_R.png"
+   },
+   "Foam": {
+    "base": "#cadeca",
+    "roughness": 0.53,
+    "two_sided": true,
+    "emissive": 0.19
+   },
+   "Spray": {
+    "base": "#bbdee0",
+    "roughness": 0.42,
+    "two_sided": true,
+    "emissive": 0.2
+   },
+   "WaterEdge": {
+    "base": "#317e84",
+    "roughness": 0.36,
+    "two_sided": true,
+    "emissive": 0.52
+   },
+   "Planks": {
+    "base": "#916946",
+    "roughness": 0.74,
+    "albedo": "Deck_BC.png",
+    "normal": "Deck_N.png",
+    "rough": "Deck_R.png"
+   },
+   "Iron": {
+    "base": "#443e38",
+    "roughness": 0.74
+   },
+   "Lime": {
+    "base": "#e0c99c",
+    "roughness": 0.74
+   },
+   "Window": {
+    "base": "#355063",
+    "roughness": 0.39
+   },
+   "Daylight": {
+    "base": "#ffdf9f",
+    "roughness": 0.74,
+    "emissive": 1.15
+   },
+   "DHStone": {
+    "albedo": "DH_WarmStone_BC.png",
+    "normal": "DH_WarmStone_N.png",
+    "rough": "DH_WarmStone_R.png"
+   },
+   "DHWood": {
+    "albedo": "DH_WoodGrain_BC.png",
+    "normal": "DH_WoodGrain_N.png",
+    "rough": "DH_WoodGrain_R.png"
+   },
+   "DHTrim": {
+    "roughness": 0.74,
+    "two_sided": true
+   },
+   "DHLeaf": {
+    "roughness": 0.74,
+    "two_sided": true
+   },
+   "DHMetal": {
+    "roughness": 0.49
+   },
+   "DHGlow": {
+    "roughness": 0.74,
+    "base": "#ffb650",
+    "emissive": 2.55
+   },
+   "Garden01": {
+    "base": "#537331",
+    "roughness": 0.81,
+    "two_sided": true
+   },
+   "Garden02": {
+    "base": "#779143",
+    "roughness": 0.81,
+    "two_sided": true
+   },
+   "Garden03": {
+    "base": "#34552c",
+    "roughness": 0.81,
+    "two_sided": true
+   },
+   "Blossom01": {
+    "base": "#d7624f",
+    "roughness": 0.81,
+    "two_sided": true
+   },
+   "Blossom02": {
+    "base": "#f6b5a4",
+    "roughness": 0.81,
+    "two_sided": true
+   },
+   "Blossom03": {
+    "base": "#f8d28f",
+    "roughness": 0.81,
+    "two_sided": true
+   },
+   "Blossom04": {
+    "base": "#f8e9bd",
+    "roughness": 0.81,
+    "two_sided": true
+   }
+  },
+  "textures": {
+   "Terrain_BC.png": "149be1f24808a94200d785d263154fee29afd693a4601ecfa8b64aa2f4000cc1",
+   "Terrain_N.png": "0fb077032002b670eb308a9fc9f7a4b729467a29b72f21d2db6e00dc1bf1ebea",
+   "Terrain_R.png": "5641e003b96a0eaee3f37fc24b1b44c961c1f8e9ebb30c636a3854b75d315445",
+   "Rock_BC.png": "5a84b275b6471213eee66b2bea5716dd85c73af7d0101a5c75c4dd0f156a439b",
+   "Rock_N.png": "88e77240b42d9a7d6b36e2b8fa8ba0c8125ea301db3eabb668801ee429617fa9",
+   "Rock_R.png": "7d8af85e6f8446c5426ed73eee2a68de18fb1427fb7112ef53b65d40756ae29a",
+   "Grass_BC.png": "dfdec9d1c5e8649c95faca8c81568c2aaf663676980605e046497245b435343b",
+   "Grass_N.png": "578f1f9245ee5fdab19c76309a0b4f6749372adbec460fba72feac9d2daf1659",
+   "Grass_R.png": "db15a4cb3fc2cee69ce75c6b052b0a7a066c6bd8d47fec818a498325be5ec2cd",
+   "Dirt_BC.png": "95e4c2b75fb6acb2981d14957393624ca8e4aeaacad527b740f3c75ad9725524",
+   "Dirt_N.png": "4fbcc9dfdae0c3a3ee3c3367fdae9747389efc5696f26c6ef89c57f25e357163",
+   "Dirt_R.png": "a6de953f23729210197d3097adb81c40b81a28451feea50c17b180ce0f86be21",
+   "DH_Ashlar_BC.png": "5f12074e92a7fe2c4b7da80324eb9ff33edcd2d64eb6227b0127ee809720a575",
+   "DH_Ashlar_N.png": "c8717da036cd60c6417c41eb7585548d1b53a48ae9c5dcb81af75833fbc5ddb3",
+   "DH_Ashlar_R.png": "bcfcda572b42e6ddb51dd17bf42ea34760e6340aaf0e650f346811027ebee4e3",
+   "DH_Coping_BC.png": "4bdc6acacacd3037bcdb5f8945be8f1c22b18abb888a4df7b2f526040d9083a0",
+   "DH_Coping_N.png": "c8717da036cd60c6417c41eb7585548d1b53a48ae9c5dcb81af75833fbc5ddb3",
+   "DH_Coping_R.png": "bcfcda572b42e6ddb51dd17bf42ea34760e6340aaf0e650f346811027ebee4e3",
+   "DH_Masonry_BC.png": "94b8160f3563185dd0e2d58e26e8ec59f9aaf80f2a8b5bab400dccba271d27cb",
+   "DH_Masonry_N.png": "c8717da036cd60c6417c41eb7585548d1b53a48ae9c5dcb81af75833fbc5ddb3",
+   "DH_Masonry_R.png": "bcfcda572b42e6ddb51dd17bf42ea34760e6340aaf0e650f346811027ebee4e3",
+   "DH_Paving_BC.png": "55fa79121e53542e0b78ace855c487fa921ab571f2c54f46118f2eaeea560ef0",
+   "DH_Paving_N.png": "4b82ea1808b2d961e2bde7c465127d7b522ee45ff0005b8a37841df244ade18d",
+   "DH_Paving_R.png": "40a60928761d378fd317c2d71a725fb424ebbceb8668fa2937ae1988df4ec02c",
+   "DH_Edge_BC.png": "c82a6d5fd3e0c1e8e699812fc0092e4ab3fe49edb985ca619b33c2b944cc76ec",
+   "DH_Limewash_BC.png": "7c71fae9bf82f4074c96d31d3f09eb02d5d9113044e8b5fc5d5af52c3cc4d8b2",
+   "DH_Limewash_N.png": "038b9371937a6820661bf5c27968b9541608636c60a5669f2a62df00c0b73911",
+   "DH_Limewash_R.png": "174a1539896935f4dfbd9736841a8a2a296baf4a70648dd9fa24222677545e7f",
+   "DH_Slate_BC.png": "9e5362b5bca22ede55265d7659769623b3557ffeebb17ea304d6534d6ba62d82",
+   "DH_Slate_N.png": "526380eca8baba17f36cd5c89def6b439548a8643c9e5753074905af11074d55",
+   "DH_Slate_R.png": "86d74ea69b8e922428922981fa2522add1e3c32df71869a6d1dc9cd1b015f2f8",
+   "DH_SlateLight_BC.png": "a270bbc45e62abcb7321b073305571a6e5bec79304b1e3eca409c64d9b5d669d",
+   "DH_SlateLight_N.png": "526380eca8baba17f36cd5c89def6b439548a8643c9e5753074905af11074d55",
+   "DH_SlateLight_R.png": "86d74ea69b8e922428922981fa2522add1e3c32df71869a6d1dc9cd1b015f2f8",
+   "DH_Terracotta_BC.png": "768a23a04c5a0bb75d273fc11b3bdafdd45792f356f492a58c1fcf1fa9fa2438",
+   "DH_Terracotta_N.png": "526380eca8baba17f36cd5c89def6b439548a8643c9e5753074905af11074d55",
+   "DH_Terracotta_R.png": "86d74ea69b8e922428922981fa2522add1e3c32df71869a6d1dc9cd1b015f2f8",
+   "DH_Brick_BC.png": "a84d772720b1fb348a6d287c6a48bf232ae74c689d3a3c4f29a43aa3b9fb5e22",
+   "DH_Brick_N.png": "526380eca8baba17f36cd5c89def6b439548a8643c9e5753074905af11074d55",
+   "DH_Brick_R.png": "86d74ea69b8e922428922981fa2522add1e3c32df71869a6d1dc9cd1b015f2f8",
+   "DH_Oak_BC.png": "b7359122db6361bcddcde342456c2f8660c6583adf2bff0ab53096e7f095cf59",
+   "DH_Oak_N.png": "2f0eaf138036d777ac973c93b63baee3a94961b080ce88383d04c929129b21fe",
+   "DH_Oak_R.png": "c4ab835b8780811086846da45c4c01963a1d8e9502145fa7115a38829e5a48c6",
+   "DH_Eaves_BC.png": "832ece51eace946b59b5eb1a9d3cff82b0df46c65bc3ad54fa0c9190d84d4535",
+   "DH_Eaves_N.png": "2f0eaf138036d777ac973c93b63baee3a94961b080ce88383d04c929129b21fe",
+   "DH_Eaves_R.png": "c4ab835b8780811086846da45c4c01963a1d8e9502145fa7115a38829e5a48c6",
+   "DH_Shutters_BC.png": "0e531ce3b26166383db5e0580cbf7da5a14b200ab9086a93599760a00e2eb140",
+   "DH_Shutters_N.png": "2f0eaf138036d777ac973c93b63baee3a94961b080ce88383d04c929129b21fe",
+   "DH_Shutters_R.png": "c4ab835b8780811086846da45c4c01963a1d8e9502145fa7115a38829e5a48c6",
+   "Vault_BC.png": "7ac3bfb46f857391aeb04de8156f1293086e25362b25aa26eef4178f7fa025ec",
+   "Vault_N.png": "e5b45cb886c5bbcf78cbd8337665788be586688eb4909800087f9aae20f63787",
+   "Vault_R.png": "16f877ea1432035efc966e504e5b1cddbd97c130ccf9d6db20b357b11d029c75",
+   "TerrainWest_BC.png": "f91414d9b5bdb653a117657082b14185391759661a22ce7c0c6a9d74765dfa27",
+   "TerrainWest_N.png": "ccc29dd6782791dba400a6bad5ae52b44669b89c4744c5d2ca1056b22aef2287",
+   "TerrainWest_R.png": "f8017070b50b22801f786de12482e1a6ab3fd7d4474223f48d3e5e682c17e8c0",
+   "TerrainEast_BC.png": "f403a9027e27e52a1355a572ea84528e8b3ca4f81197a18c575da7c0c2f2858c",
+   "TerrainEast_N.png": "939c5b2b0b9c51b005a20b65fa7b25acf9ede0e6c732cb96b371a351c427873f",
+   "TerrainEast_R.png": "4afac7ea765bdb2a2bf34b9c37aa08b66c143e2a3a40cce5e120147decfb70c9",
+   "TerrainNW_BC.png": "84a5d2a7ce6dc466c11e3e75b7951173feeecd973dcaf152d7402e3bb1694ca5",
+   "TerrainNW_N.png": "cdab87804926dfca54acd85a46239f76a2b9f2f15e51650b54d6e642bd747d8b",
+   "TerrainNW_R.png": "7bcd166729fa92c520f3c9ca4180090367d322003fa76120ab71c294ec6e0df8",
+   "TerrainShore_BC.png": "dc9c44d6c50ccd7fb37dea9b2057e29b980d0a771f15b05f4434e1f4bc2d6f42",
+   "TerrainShore_N.png": "d668dfa42978ef426e4b2fc0add6e86ce372e4b71286c2f87821676bee614cb1",
+   "TerrainShore_R.png": "7d818ef47a909eac546aa5e2e25c97b63b95c3c781750102a6874c7a4f9d9e19",
+   "Ocean_BC.png": "36e226b406c531d19719ffe8478b25f2a6e9302687157274b668b448b62c6686",
+   "Ocean_N.png": "4eef4716749e929017ad3018fcbab01ad60b0676b06be597523536e1f0f2d06b",
+   "Ocean_R.png": "dd9b2f6d22bc2390b636d3cb7662813b83d7588d1b82b15ded1f173e5db28a09",
+   "Stream_BC.png": "ec54869f752646acd860fe550c3175236489e805d2a62db9ab274308c56aefae",
+   "Stream_N.png": "4eef4716749e929017ad3018fcbab01ad60b0676b06be597523536e1f0f2d06b",
+   "Stream_R.png": "3d7aea46b193d2da36bd0371ac88b3cb3ff4ba443f8b1818e4eeac812311307f",
+   "Deck_BC.png": "ae60c6a364449c9415093428ec5105cdfb6bf9c2f20500a31ea84a0f2b4cd8a4",
+   "Deck_N.png": "ae10f3f8ccf280ec6f6da287fae77f61c2b0d0c027b0ddc1803a915da09fd496",
+   "Deck_R.png": "0e136e0648eb7100bb277cfe06b53283f3632e6e8eee0c2bb6f7d991215578b1",
+   "DH_WarmStone_BC.png": "bae4ea849feb0074e652c8c329df5d85d0c1e31bd013791f18c01f340520f7ca",
+   "DH_WarmStone_N.png": "c8717da036cd60c6417c41eb7585548d1b53a48ae9c5dcb81af75833fbc5ddb3",
+   "DH_WarmStone_R.png": "bcfcda572b42e6ddb51dd17bf42ea34760e6340aaf0e650f346811027ebee4e3",
+   "DH_WoodGrain_BC.png": "ec67f4af3556148c2861e9a1e34e3648b1e35fa5b449b0922d18ab56011d6dc2",
+   "DH_WoodGrain_N.png": "2f0eaf138036d777ac973c93b63baee3a94961b080ce88383d04c929129b21fe",
+   "DH_WoodGrain_R.png": "c4ab835b8780811086846da45c4c01963a1d8e9502145fa7115a38829e5a48c6"
+  }
+ },
+ "items": {
+  "OfficeMain00": {
+   "sha256": "42296b0a69f29f1d0ff140e34601f4542c230ff0c06676c26b24b013024e5686",
+   "path": "/Game/Gate/SliceAssets/M_42296b0a69f29f1d/Meshes/OfficeMain00",
+   "slots": [
+    "Coping",
+    "Paving",
+    "Limewash",
+    "Oak"
+   ],
+   "collision": true,
+   "hidden": false,
+   "minimum": [
+    1744.12,
+    -10304.767,
+    7349.5
+   ],
+   "maximum": [
+    3042.341,
+    -8703.073,
+    8232.699
+   ],
+   "triangles": 288
+  },
+  "OfficeEntrance00": {
+   "sha256": "11a24874cd7a001898454efd973a6524fc8f9836875a7d00137540a7e2b534b7",
+   "path": "/Game/Gate/SliceAssets/M_11a24874cd7a0018/Meshes/OfficeEntrance00",
+   "slots": [
+    "Cream",
+    "Coping",
+    "Limewash",
+    "Oak",
+    "Eaves",
+    "Shutters",
+    "Lantern",
+    "Ink",
+    "Honey",
+    "Iron",
+    "Window"
+   ],
+   "collision": true,
+   "hidden": false,
+   "minimum": [
+    1737.616,
+    -10309.43,
+    7400.0
+   ],
+   "maximum": [
+    3113.144,
+    -8696.57,
+    8541.861
+   ],
+   "triangles": 56376
+  },
+  "OfficeProps00": {
+   "sha256": "0d0273ac196339d99af0b0326465dd33911737624a09d2e26dbd6bf85be5f9ac",
+   "path": "/Game/Gate/SliceAssets/M_0d0273ac196339d9/Meshes/OfficeProps00",
+   "slots": [
+    "Oak",
+    "Eaves",
+    "Runner",
+    "Linen"
+   ],
+   "collision": true,
+   "hidden": false,
+   "minimum": [
+    1843.425,
+    -10182.557,
+    7423.0
+   ],
+   "maximum": [
+    2813.834,
+    -8869.908,
+    7670.0
+   ],
+   "triangles": 1496
+  },
+  "DecoOffice00": {
+   "sha256": "c6f5634ed0749f079a70cc87e0e80044695480c3e6baf9230d350ec8e1b08580",
+   "path": "/Game/Gate/SliceAssets/M_c6f5634ed0749f07/Meshes/DecoOffice00",
+   "slots": [
+    "Coping",
+    "Oak",
+    "Eaves",
+    "Shutters",
+    "Lantern",
+    "Paper",
+    "Vellum",
+    "Wax",
+    "Runner",
+    "Honey",
+    "Iron",
+    "Window",
+    "Daylight"
+   ],
+   "collision": false,
+   "hidden": false,
+   "minimum": [
+    1792.009,
+    -10256.267,
+    7419.2
+   ],
+   "maximum": [
+    2989.946,
+    -8749.734,
+    7805.0
+   ],
+   "triangles": 30902
+  },
+  "GateEntry00": {
+   "sha256": "bc256c3d9132e3b908a9d90e1e9151fd0ae40511e67744205edc9ee3eb5900a9",
+   "path": "/Game/Gate/SliceAssets/M_bc256c3d9132e3b9/Meshes/GateEntry00",
+   "slots": [
+    "Ashlar",
+    "Coping",
+    "Masonry",
+    "Slate",
+    "SlateLight",
+    "Oak",
+    "Lantern",
+    "Vault",
+    "Ink",
+    "Honey",
+    "Iron"
+   ],
+   "collision": true,
+   "hidden": false,
+   "minimum": [
+    8071.114,
+    -15764.88,
+    7302.0
+   ],
+   "maximum": [
+    9328.884,
+    -15155.121,
+    8613.499
+   ],
+   "triangles": 37512
+  },
+  "GroundTown00": {
+   "sha256": "27d65d001a6135d569c4829b64f416b85933b18a1a5cbde9db16a926b5a5d4dc",
+   "path": "/Game/Gate/SliceAssets/M_27d65d001a6135d5/Meshes/GroundTown00",
+   "slots": [
+    "Cream",
+    "Ashlar",
+    "Coping",
+    "Paving",
+    "Limewash",
+    "Ink"
+   ],
+   "collision": true,
+   "hidden": false,
+   "minimum": [
+    -1262.993,
+    -16900.0,
+    5125.0
+   ],
+   "maximum": [
+    10256.999,
+    -4300.06,
+    8496.291
+   ],
+   "triangles": 50045
+  },
+  "BridgeChapel00": {
+   "sha256": "9319b24e3b42ac2579ba07107b1c2453cebc941dadb022fc5d02e8594ab065b9",
+   "path": "/Game/Gate/ArtAssets/M_9319b24e3b42ac25/Meshes/BridgeChapel00",
+   "slots": [
+    "Cream",
+    "Ashlar",
+    "Coping",
+    "Masonry",
+    "Paving",
+    "Ink"
+   ],
+   "collision": true,
+   "hidden": false,
+   "minimum": [
+    2290.5,
+    -4603.0,
+    6100.0
+   ],
+   "maximum": [
+    2909.5,
+    -2800.0,
+    8523.0
+   ],
+   "triangles": 35732
+  },
+  "GroundAbbey00": {
+   "sha256": "aef9855f68757610fcc9b8eada62807e330b75cb38e50885a0a3c7a709b67ef0",
+   "path": "/Game/Gate/SliceAssets/M_aef9855f68757610/Meshes/GroundAbbey00",
+   "slots": [
+    "Cream",
+    "Ashlar",
+    "Coping",
+    "Masonry",
+    "Paving",
+    "Limewash",
+    "Ink"
+   ],
+   "collision": true,
+   "hidden": false,
+   "minimum": [
+    -1432.584,
+    -13404.153,
+    6255.0
+   ],
+   "maximum": [
+    8780.5,
+    1200.0,
+    9700.486
+   ],
+   "triangles": 200940
+  },
+  "BridgeEntry00": {
+   "sha256": "130ab20d3f0c4baf6f484e4f0d510c830765fc3963096a5578d8afeeaeaddd6b",
+   "path": "/Game/Gate/SliceAssets/M_130ab20d3f0c4baf/Meshes/BridgeEntry00",
+   "slots": [
+    "Rock",
+    "Ashlar",
+    "Coping",
+    "Paving",
+    "Oak",
+    "Planks"
+   ],
+   "collision": true,
+   "hidden": false,
+   "minimum": [
+    -8517.002,
+    -28756.721,
+    2514.917
+   ],
+   "maximum": [
+    13896.618,
+    -13256.999,
+    6777.5
+   ],
+   "triangles": 3996
+  },
+  "RailsPerimeter00": {
+   "sha256": "d511e324d40f59bcb5b742d382245f55d5dada791c180683ce07bf6421f07efd",
+   "path": "/Game/Gate/SliceAssets/M_d511e324d40f59bc/Meshes/RailsPerimeter00",
+   "slots": [
+    "Cream",
+    "Coping",
+    "Limewash",
+    "Slate",
+    "Terracotta",
+    "Oak",
+    "Wax",
+    "Window"
+   ],
+   "collision": true,
+   "hidden": false,
+   "minimum": [
+    -3988.438,
+    -28686.191,
+    2600.0
+   ],
+   "maximum": [
+    17719.209,
+    20299.191,
+    12200.0
+   ],
+   "triangles": 10418
+  },
+  "GroundLand00": {
+   "sha256": "16c39778d6d0c86f3e01123e9c255ac225aa29d81164d69f4684d0732bf7f32d",
+   "path": "/Game/Gate/SliceAssets/M_16c39778d6d0c86f/Meshes/GroundLand00",
+   "slots": [
+    "Terrain",
+    "Rock",
+    "TerrainWest",
+    "TerrainEast",
+    "TerrainShore"
+   ],
+   "collision": true,
+   "hidden": false,
+   "minimum": [
+    -25200.004,
+    -40300.004,
+    -3873.177
+   ],
+   "maximum": [
+    27700.0,
+    -400.001,
+    25325.949
+   ],
+   "triangles": 360000
+  },
+  "GroundLand01": {
+   "sha256": "882494f72e3f5409a7aa30a7271db9234937c696a816fcfdcddef6bd5c278f42",
+   "path": "/Game/Gate/SliceAssets/M_882494f72e3f5409/Meshes/GroundLand01",
+   "slots": [
+    "Rock",
+    "TerrainWest",
+    "TerrainEast",
+    "TerrainNW",
+    "TerrainShore"
+   ],
+   "collision": true,
+   "hidden": false,
+   "minimum": [
+    -25200.0,
+    -13900.0,
+    -3800.0
+   ],
+   "maximum": [
+    27700.002,
+    25200.002,
+    14300.0
+   ],
+   "triangles": 210898
+  },
+  "StoneGate00": {
+   "sha256": "67ac416a51128ee645b50e64ab159a1d5610e1a1f7f8472c5c62885a74cc5eb3",
+   "path": "/Game/Gate/SliceAssets/M_67ac416a51128ee6/Meshes/StoneGate00",
+   "slots": [
+    "Terrain",
+    "Rock"
+   ],
+   "collision": true,
+   "hidden": false,
+   "minimum": [
+    7494.767,
+    -18621.979,
+    6094.0
+   ],
+   "maximum": [
+    9536.636,
+    -15712.678,
+    7364.438
+   ],
+   "triangles": 65976
+  },
+  "PropsTown00": {
+   "sha256": "6ce1a7d853414a8240d1ec12a879c59df35fa5869f9bb524c4089b5bf06588f4",
+   "path": "/Game/Gate/SliceAssets/M_6ce1a7d853414a82/Meshes/PropsTown00",
+   "slots": [
+    "Grass",
+    "Dirt",
+    "Cream",
+    "Ashlar",
+    "Coping",
+    "Slate",
+    "SlateLight",
+    "Terracotta",
+    "Brick",
+    "Oak",
+    "Eaves",
+    "Honey"
+   ],
+   "collision": true,
+   "hidden": false,
+   "minimum": [
+    -231.717,
+    -15167.736,
+    7408.9
+   ],
+   "maximum": [
+    10066.289,
+    969.05,
+    9741.807
+   ],
+   "triangles": 81788
+  },
+  "WallsTown00": {
+   "sha256": "665368d9a0a7136e50d0760b5b66fea32b947339f05d51b50148e5eef393a823",
+   "path": "/Game/Gate/SliceAssets/M_665368d9a0a7136e/Meshes/WallsTown00",
+   "slots": [
+    "Cream",
+    "Ashlar",
+    "Coping",
+    "Masonry",
+    "Paving",
+    "Limewash",
+    "Oak",
+    "Ink"
+   ],
+   "collision": true,
+   "hidden": false,
+   "minimum": [
+    -1389.983,
+    -16900.0,
+    5200.0
+   ],
+   "maximum": [
+    10335.37,
+    -4123.12,
+    8543.1
+   ],
+   "triangles": 137265
+  },
+  "WallsHouses00": {
+   "sha256": "692f9b45a503ba1ac7206070bca21c45fe51320eb549b9e48f76fd25fdc69984",
+   "path": "/Game/Gate/SliceAssets/M_692f9b45a503ba1a/Meshes/WallsHouses00",
+   "slots": [
+    "Cream",
+    "Coping",
+    "Limewash",
+    "Oak"
+   ],
+   "collision": true,
+   "hidden": false,
+   "minimum": [
+    -1066.001,
+    -15141.962,
+    7349.5
+   ],
+   "maximum": [
+    9998.298,
+    -4442.854,
+    9180.252
+   ],
+   "triangles": 70364
+  },
+  "WallsChurch00": {
+   "sha256": "18b85811083d117d6563ce506bec02ff52b449e1c64cf642122776d1a7e18368",
+   "path": "/Game/Gate/ArtAssets/M_18b85811083d117d/Meshes/WallsChurch00",
+   "slots": [
+    "Grass",
+    "Dirt",
+    "Cream",
+    "Coping",
+    "Masonry",
+    "Limewash",
+    "Slate",
+    "SlateLight",
+    "Terracotta",
+    "Brick",
+    "Oak",
+    "Eaves",
+    "Ink",
+    "Honey",
+    "Window"
+   ],
+   "collision": true,
+   "hidden": false,
+   "minimum": [
+    1300.0,
+    -3122.901,
+    8514.601
+   ],
+   "maximum": [
+    7904.9,
+    1105.9,
+    12166.796
+   ],
+   "triangles": 148160
+  },
+  "WallsAbbey00": {
+   "sha256": "5f89a42e90802c7336274dc2b95eeb9abd1d27c964edae4b9414309cb8257af5",
+   "path": "/Game/Gate/SliceAssets/M_5f89a42e90802c73/Meshes/WallsAbbey00",
+   "slots": [
+    "Ashlar",
+    "Coping",
+    "Masonry",
+    "Paving"
+   ],
+   "collision": true,
+   "hidden": false,
+   "minimum": [
+    704.0,
+    -3264.501,
+    6430.0
+   ],
+   "maximum": [
+    8133.419,
+    1296.0,
+    9755.0
+   ],
+   "triangles": 360000
+  },
+  "WallsAbbey01": {
+   "sha256": "683e6b521cb3dfc2dfe67188b115a65d1d4c8480d17ea9f83459396302543ce8",
+   "path": "/Game/Gate/SliceAssets/M_683e6b521cb3dfc2/Meshes/WallsAbbey01",
+   "slots": [
+    "Ashlar",
+    "Coping",
+    "Masonry",
+    "Paving"
+   ],
+   "collision": true,
+   "hidden": false,
+   "minimum": [
+    2224.0,
+    -3296.0,
+    6200.0
+   ],
+   "maximum": [
+    8799.0,
+    568.0,
+    9417.95
+   ],
+   "triangles": 212140
+  },
+  "WallsFarm00": {
+   "sha256": "7f65466f7865ba140b0017f4328c5bf5aecc26f804e30cf8d7fd24e44d5a3b81",
+   "path": "/Game/Gate/SliceAssets/M_7f65466f7865ba14/Meshes/WallsFarm00",
+   "slots": [
+    "Rock",
+    "Cream",
+    "Coping",
+    "Limewash",
+    "Slate",
+    "SlateLight",
+    "Terracotta",
+    "Brick",
+    "Oak",
+    "Shutters",
+    "Ink",
+    "Honey",
+    "Iron",
+    "Window"
+   ],
+   "collision": true,
+   "hidden": false,
+   "minimum": [
+    -17995.002,
+    -19630.166,
+    5093.0
+   ],
+   "maximum": [
+    5192.113,
+    -12034.93,
+    8333.943
+   ],
+   "triangles": 61296
+  },
+  "StoneCliffs00": {
+   "sha256": "17ca8b174fe7fa57a8fe9c516bd3e7b57505a7f9ce0098626c9573e309f3bed8",
+   "path": "/Game/Gate/SliceAssets/M_17ca8b174fe7fa57/Meshes/StoneCliffs00",
+   "slots": [
+    "Rock",
+    "Grass"
+   ],
+   "collision": true,
+   "hidden": false,
+   "minimum": [
+    -20957.256,
+    -39192.711,
+    -1328.739
+   ],
+   "maximum": [
+    22938.07,
+    25151.119,
+    23729.932
+   ],
+   "triangles": 206401
+  },
+  "WaterSea00": {
+   "sha256": "8a4cf06da86c358644b8b60c946a9fdfd0b54849080a065f98fc0c48183e821d",
+   "path": "/Game/Gate/SliceAssets/M_8a4cf06da86c3586/Meshes/WaterSea00",
+   "slots": [
+    "Sea"
+   ],
+   "collision": false,
+   "hidden": false,
+   "minimum": [
+    -450000.031,
+    -450000.031,
+    0.0
+   ],
+   "maximum": [
+    450000.031,
+    450000.031,
+    0.0
+   ],
+   "triangles": 2
+  },
+  "WaterStreams00": {
+   "sha256": "3da0bcfad60a2514b226ceb72518b88a9ae8d27b4f34e4ba8895e37fdab826f4",
+   "path": "/Game/Gate/SliceAssets/M_3da0bcfad60a2514/Meshes/WaterStreams00",
+   "slots": [
+    "Rock",
+    "Cream",
+    "Coping",
+    "River",
+    "Foam",
+    "Spray"
+   ],
+   "collision": false,
+   "hidden": false,
+   "minimum": [
+    -11900.002,
+    -28300.002,
+    -70.0
+   ],
+   "maximum": [
+    18099.998,
+    -10916.26,
+    9600.0
+   ],
+   "triangles": 55064
+  },
+  "DecoCourts00": {
+   "sha256": "52b7968b30b1b795b0d8c656f3cde278e47bbb344432ba94704c81fca5564aa4",
+   "path": "/Game/Gate/SliceAssets/M_52b7968b30b1b795/Meshes/DecoCourts00",
+   "slots": [
+    "Dirt",
+    "Cream",
+    "Ashlar",
+    "Coping",
+    "Oak",
+    "Eaves",
+    "Lantern",
+    "Honey",
+    "Iron"
+   ],
+   "collision": false,
+   "hidden": false,
+   "minimum": [
+    -297.961,
+    -15166.153,
+    7405.7
+   ],
+   "maximum": [
+    10065.121,
+    1068.999,
+    9721.88
+   ],
+   "triangles": 135772
+  },
+  "DecoRoof00": {
+   "sha256": "ef77416439deb88be8db254b102cfd9337ca18ba351955f48b44b9fecc6b53e0",
+   "path": "/Game/Gate/SliceAssets/M_ef77416439deb88b/Meshes/DecoRoof00",
+   "slots": [
+    "Cream",
+    "Coping",
+    "Limewash",
+    "Slate",
+    "SlateLight",
+    "Terracotta",
+    "Brick",
+    "Ink"
+   ],
+   "collision": false,
+   "hidden": false,
+   "minimum": [
+    1711.854,
+    -15157.835,
+    7797.463
+   ],
+   "maximum": [
+    10023.077,
+    -7882.687,
+    8676.636
+   ],
+   "triangles": 360000
+  },
+  "DecoRoof01": {
+   "sha256": "5731d1b32efabcade544bee4ca9e5d0bfa1aeaa433a4ce0b5008ea13eda17706",
+   "path": "/Game/Gate/SliceAssets/M_5731d1b32efabcad/Meshes/DecoRoof01",
+   "slots": [
+    "Cream",
+    "Coping",
+    "Limewash",
+    "Slate",
+    "SlateLight",
+    "Terracotta",
+    "Brick",
+    "Ink"
+   ],
+   "collision": false,
+   "hidden": false,
+   "minimum": [
+    -1088.447,
+    -14658.525,
+    7797.462
+   ],
+   "maximum": [
+    6834.335,
+    -4418.608,
+    9274.547
+   ],
+   "triangles": 197392
+  },
+  "DecoHouses00": {
+   "sha256": "293b8fbb21557a933be15fd318239d4d765d356bd5db17674e16b6abb0ea97e1",
+   "path": "/Game/Gate/ArtAssets/M_293b8fbb21557a93/Meshes/DecoHouses00",
+   "slots": [
+    "Coping",
+    "Terracotta",
+    "Brick",
+    "Oak",
+    "Eaves",
+    "Shutters",
+    "Lantern",
+    "Ink",
+    "Honey",
+    "Iron",
+    "Window",
+    "Garden01",
+    "Garden02",
+    "Garden03",
+    "Blossom01",
+    "Blossom02",
+    "Blossom03",
+    "Blossom04"
+   ],
+   "collision": false,
+   "hidden": false,
+   "minimum": [
+    5144.4,
+    -15142.707,
+    7399.75
+   ],
+   "maximum": [
+    9991.457,
+    -7928.277,
+    8491.966
+   ],
+   "triangles": 360000
+  },
+  "DecoHouses01": {
+   "sha256": "28edec2f8733bd429608c16e81caf3ea4d9701bfdb189ea578614f2dc37cbc7f",
+   "path": "/Game/Gate/ArtAssets/M_28edec2f8733bd42/Meshes/DecoHouses01",
+   "slots": [
+    "Coping",
+    "Terracotta",
+    "Brick",
+    "Oak",
+    "Eaves",
+    "Shutters",
+    "Lantern",
+    "Ink",
+    "Honey",
+    "Iron",
+    "Window",
+    "Garden01",
+    "Garden02",
+    "Garden03",
+    "Blossom01",
+    "Blossom02",
+    "Blossom03",
+    "Blossom04"
+   ],
+   "collision": false,
+   "hidden": false,
+   "minimum": [
+    -1079.075,
+    -14648.672,
+    7399.75
+   ],
+   "maximum": [
+    6855.599,
+    -7917.626,
+    8558.5
+   ],
+   "triangles": 360000
+  },
+  "DecoHouses02": {
+   "sha256": "1d8bce28e697acbbfb79e177177d5deaad397659ae9d6ead1da40f65be798ead",
+   "path": "/Game/Gate/ArtAssets/M_1d8bce28e697acbb/Meshes/DecoHouses02",
+   "slots": [
+    "Coping",
+    "Terracotta",
+    "Brick",
+    "Oak",
+    "Eaves",
+    "Shutters",
+    "Lantern",
+    "Ink",
+    "Honey",
+    "Iron",
+    "Window",
+    "Garden01",
+    "Garden02",
+    "Garden03",
+    "Blossom01",
+    "Blossom02",
+    "Blossom03",
+    "Blossom04"
+   ],
+   "collision": false,
+   "hidden": false,
+   "minimum": [
+    -1079.075,
+    -12858.875,
+    7505.75
+   ],
+   "maximum": [
+    3800.769,
+    -4441.553,
+    9038.5
+   ],
+   "triangles": 184243
+  },
+  "FoliageRoad00": {
+   "sha256": "b5a32c571215fa912c130fcbfd4646219828fdd80ff616d59238c22446d2336e",
+   "path": "/Game/Gate/SliceAssets/M_b5a32c571215fa91/Meshes/FoliageRoad00",
+   "slots": [
+    "Leaves"
+   ],
+   "collision": false,
+   "hidden": false,
+   "minimum": [
+    6949.42,
+    -33906.152,
+    3688.777
+   ],
+   "maximum": [
+    14814.479,
+    -15687.065,
+    7428.03
+   ],
+   "triangles": 360000
+  },
+  "FoliageRoad01": {
+   "sha256": "9170d215f3cd1c1278c68e90fa266a983010901385348a3c1ee037c5eb83c78b",
+   "path": "/Game/Gate/SliceAssets/M_9170d215f3cd1c12/Meshes/FoliageRoad01",
+   "slots": [
+    "Leaves"
+   ],
+   "collision": false,
+   "hidden": false,
+   "minimum": [
+    7898.177,
+    -40273.855,
+    2277.462
+   ],
+   "maximum": [
+    18793.684,
+    21138.736,
+    9535.298
+   ],
+   "triangles": 360000
+  },
+  "FoliageRoad02": {
+   "sha256": "05353379a0ee91464a6edc9e092848841395d3e6676f7fb8f79cabc408c7dcf6",
+   "path": "/Game/Gate/SliceAssets/M_05353379a0ee9146/Meshes/FoliageRoad02",
+   "slots": [
+    "Leaves"
+   ],
+   "collision": false,
+   "hidden": false,
+   "minimum": [
+    -15422.581,
+    -16325.331,
+    5935.246
+   ],
+   "maximum": [
+    8221.11,
+    20032.326,
+    8207.543
+   ],
+   "triangles": 360000
+  },
+  "FoliageRoad03": {
+   "sha256": "2748bc40c7876fda4e60d0d77783837c668f3065cfec062fa8276e5c7003c82b",
+   "path": "/Game/Gate/SliceAssets/M_2748bc40c7876fda/Meshes/FoliageRoad03",
+   "slots": [
+    "Leaves"
+   ],
+   "collision": false,
+   "hidden": false,
+   "minimum": [
+    -17032.789,
+    -40197.727,
+    760.668
+   ],
+   "maximum": [
+    20353.51,
+    21071.719,
+    13587.608
+   ],
+   "triangles": 360000
+  },
+  "FoliageRoad04": {
+   "sha256": "fe963f9e3e7c2dad73661c4a6f2052dcb8475c1ea67630aca19b2c407b88d29c",
+   "path": "/Game/Gate/SliceAssets/M_fe963f9e3e7c2dad/Meshes/FoliageRoad04",
+   "slots": [
+    "Leaves"
+   ],
+   "collision": false,
+   "hidden": false,
+   "minimum": [
+    -15227.226,
+    -26518.254,
+    2795.728
+   ],
+   "maximum": [
+    18462.316,
+    20933.523,
+    9537.433
+   ],
+   "triangles": 227391
+  },
+  "FoliageMeadow00": {
+   "sha256": "c19281879738b497c47721ce0ec6eda0be6ff66ab85eaa38f9cb52ed38e080e5",
+   "path": "/Game/Gate/SliceAssets/M_c19281879738b497/Meshes/FoliageMeadow00",
+   "slots": [
+    "Leaves"
+   ],
+   "collision": false,
+   "hidden": false,
+   "minimum": [
+    -12505.884,
+    -9652.875,
+    5997.432
+   ],
+   "maximum": [
+    -3291.081,
+    508.255,
+    8326.526
+   ],
+   "triangles": 360000
+  },
+  "FoliageMeadow01": {
+   "sha256": "b6fd7f4be14217c8ab4fbd74d3814f15df2e405c871beb49454d1cb32d0cb01b",
+   "path": "/Game/Gate/SliceAssets/M_b6fd7f4be14217c8/Meshes/FoliageMeadow01",
+   "slots": [
+    "Leaves"
+   ],
+   "collision": false,
+   "hidden": false,
+   "minimum": [
+    -12509.473,
+    -9658.081,
+    6150.88
+   ],
+   "maximum": [
+    -3295.732,
+    -1175.935,
+    8309.135
+   ],
+   "triangles": 220690
+  },
+  "FoliageTree00": {
+   "sha256": "126d21a3d3cd97bec1a80962733c64f385108ae9251ff49c2e6a709638d0969a",
+   "path": "/Game/Gate/SliceAssets/M_126d21a3d3cd97be/Meshes/FoliageTree00",
+   "slots": [
+    "Leaves"
+   ],
+   "collision": false,
+   "hidden": false,
+   "minimum": [
+    -19701.584,
+    -37664.664,
+    579.198
+   ],
+   "maximum": [
+    20015.791,
+    20937.645,
+    20023.1
+   ],
+   "triangles": 360000
+  },
+  "FoliageTree01": {
+   "sha256": "36c76f5aa5066cd581997e4198f1f23114effa67636b488ec38aa1ce93404bae",
+   "path": "/Game/Gate/SliceAssets/M_36c76f5aa5066cd5/Meshes/FoliageTree01",
+   "slots": [
+    "Leaves"
+   ],
+   "collision": false,
+   "hidden": false,
+   "minimum": [
+    -16682.746,
+    -23878.404,
+    629.546
+   ],
+   "maximum": [
+    22610.389,
+    24420.141,
+    9864.267
+   ],
+   "triangles": 360000
+  },
+  "FoliageTree02": {
+   "sha256": "3bc592ae6ba50fd8243dc56d57e8e5eae53b199855575b3dd1884e97e8d0b3ed",
+   "path": "/Game/Gate/SliceAssets/M_3bc592ae6ba50fd8/Meshes/FoliageTree02",
+   "slots": [
+    "Leaves"
+   ],
+   "collision": false,
+   "hidden": false,
+   "minimum": [
+    -5965.835,
+    -7103.013,
+    3035.825
+   ],
+   "maximum": [
+    11193.229,
+    16133.387,
+    9228.318
+   ],
+   "triangles": 32715
+  },
+  "FoliageWild00": {
+   "sha256": "b6d76ee16d73049cd5f70f56c49f0c90b70e134d78ca2d4e8712b0fb23ae07d2",
+   "path": "/Game/Gate/SliceAssets/M_b6d76ee16d73049c/Meshes/FoliageWild00",
+   "slots": [
+    "Leaves"
+   ],
+   "collision": false,
+   "hidden": false,
+   "minimum": [
+    -17667.008,
+    -27913.115,
+    2426.121
+   ],
+   "maximum": [
+    11928.214,
+    64.485,
+    16172.638
+   ],
+   "triangles": 360000
+  },
+  "FoliageWild01": {
+   "sha256": "2831b49295a2e249e8371a0e1b73bfd41123a2f25014079ab798ceb2ccbf0f8c",
+   "path": "/Game/Gate/SliceAssets/M_2831b49295a2e249/Meshes/FoliageWild01",
+   "slots": [
+    "Leaves"
+   ],
+   "collision": false,
+   "hidden": false,
+   "minimum": [
+    -19106.576,
+    -28416.908,
+    1186.588
+   ],
+   "maximum": [
+    16510.805,
+    9944.446,
+    16153.249
+   ],
+   "triangles": 360000
+  },
+  "FoliageWild02": {
+   "sha256": "9e4645d18cfb5a85a11a62442749e792c396e51a46e30d05a96807c100c98cce",
+   "path": "/Game/Gate/SliceAssets/M_9e4645d18cfb5a85/Meshes/FoliageWild02",
+   "slots": [
+    "Leaves"
+   ],
+   "collision": false,
+   "hidden": false,
+   "minimum": [
+    -17000.002,
+    -26158.883,
+    5983.247
+   ],
+   "maximum": [
+    -2256.861,
+    -7540.585,
+    13678.415
+   ],
+   "triangles": 27176
+  },
+  "FoliageGardens00": {
+   "sha256": "84a80d8221ed9037a5da08b30accbc528b933422b93fc6b9f6d304cf0f397882",
+   "path": "/Game/Gate/SliceAssets/M_84a80d8221ed9037/Meshes/FoliageGardens00",
+   "slots": [
+    "Leaves"
+   ],
+   "collision": false,
+   "hidden": false,
+   "minimum": [
+    898.038,
+    -3283.035,
+    8124.032
+   ],
+   "maximum": [
+    8800.786,
+    1225.953,
+    10597.062
+   ],
+   "triangles": 360000
+  },
+  "FoliageGardens01": {
+   "sha256": "fc85aa842b0e09484f7b5ebdbddc3a5b4ec648c18432d72968eaeca157ef2bff",
+   "path": "/Game/Gate/SliceAssets/M_fc85aa842b0e0948/Meshes/FoliageGardens01",
+   "slots": [
+    "Leaves"
+   ],
+   "collision": false,
+   "hidden": false,
+   "minimum": [
+    -336.296,
+    -15170.078,
+    7432.444
+   ],
+   "maximum": [
+    10048.146,
+    1318.257,
+    9123.896
+   ],
+   "triangles": 360000
+  },
+  "FoliageGardens02": {
+   "sha256": "312f5eec34549ec2068dad5f43e6d54c8fccfab74c9e37cb5b980faf15d6b898",
+   "path": "/Game/Gate/SliceAssets/M_312f5eec34549ec2/Meshes/FoliageGardens02",
+   "slots": [
+    "Leaves"
+   ],
+   "collision": false,
+   "hidden": false,
+   "minimum": [
+    1320.902,
+    -15594.806,
+    6799.937
+   ],
+   "maximum": [
+    10324.302,
+    -5454.757,
+    8400.448
+   ],
+   "triangles": 235124
+  },
+  "DecoFront00": {
+   "sha256": "bbd28d6717236cc61085c54fc479cfdec9f9ec93691138c7d11ea611807556f5",
+   "path": "/Game/Gate/ArtAssets/M_bbd28d6717236cc6/Meshes/DecoFront00",
+   "slots": [
+    "DHTrim",
+    "DHWood",
+    "DHStone",
+    "DHMetal"
+   ],
+   "collision": false,
+   "hidden": false,
+   "minimum": [
+    -1088.101,
+    -15155.673,
+    7423.35
+   ],
+   "maximum": [
+    10022.604,
+    -4419.056,
+    9218.1
+   ],
+   "triangles": 85516
+  },
+  "Market00": {
+   "sha256": "004fd62a664517170d2751be63f11fb56e0dedb5c28c930e96a73fd50d3ec966",
+   "path": "/Game/Gate/ArtAssets/M_004fd62a66451717/Meshes/Market00",
+   "slots": [
+    "DHTrim",
+    "DHWood",
+    "DHMetal"
+   ],
+   "collision": true,
+   "hidden": false,
+   "minimum": [
+    4747.696,
+    -13291.663,
+    7407.818
+   ],
+   "maximum": [
+    8692.593,
+    -10712.001,
+    7696.944
+   ],
+   "triangles": 15452
+  },
+  "DecoFruit00": {
+   "sha256": "32a3bb8bca72d797bad0e7dd275df83b00d73d4e696e0a59397e05ef2617212d",
+   "path": "/Game/Gate/ArtAssets/M_32a3bb8bca72d797/Meshes/DecoFruit00",
+   "slots": [
+    "DHTrim",
+    "DHWood",
+    "DHMetal"
+   ],
+   "collision": false,
+   "hidden": false,
+   "minimum": [
+    4741.843,
+    -13284.313,
+    7408.5
+   ],
+   "maximum": [
+    8493.257,
+    -10717.0,
+    7702.887
+   ],
+   "triangles": 48410
+  },
+  "DecoGrove00": {
+   "sha256": "d2c25fd26a980b9343219f93e7610b633d9bfac3a380b7c35d001b90b2747084",
+   "path": "/Game/Gate/ArtAssets/M_d2c25fd26a980b93/Meshes/DecoGrove00",
+   "slots": [
+    "DHLeaf"
+   ],
+   "collision": false,
+   "hidden": false,
+   "minimum": [
+    -365.645,
+    -15169.118,
+    7449.711
+   ],
+   "maximum": [
+    10055.804,
+    969.136,
+    10542.5
+   ],
+   "triangles": 230000
+  },
+  "DecoGrove01": {
+   "sha256": "0f59fb7a3c87009d62af0a745de7ece5e4f372c497545e49c13fc309a1bcd970",
+   "path": "/Game/Gate/ArtAssets/M_0f59fb7a3c87009d/Meshes/DecoGrove01",
+   "slots": [
+    "DHLeaf"
+   ],
+   "collision": false,
+   "hidden": false,
+   "minimum": [
+    -1090.694,
+    -14661.889,
+    7449.112
+   ],
+   "maximum": [
+    8440.886,
+    -4459.373,
+    8576.912
+   ],
+   "triangles": 80134
+  },
+  "AddedStone00": {
+   "sha256": "d5086def8ce4cc16ec46281cdd240d4b7081e1749335b583480d49585c7d0f1b",
+   "path": "/Game/Gate/ArtAssets/M_d5086def8ce4cc16/Meshes/AddedStone00",
+   "slots": [
+    "DHStone",
+    "DHMetal",
+    "DHGlow"
+   ],
+   "collision": true,
+   "hidden": false,
+   "minimum": [
+    87.049,
+    -16898.85,
+    6325.0
+   ],
+   "maximum": [
+    9149.898,
+    1238.45,
+    9760.601
+   ],
+   "triangles": 130496
+  },
+  "DecoRiser00": {
+   "sha256": "b584275f8a62a928688fa39d49e2d6fe8ec68532c848d1f610c30c2a3711d2ff",
+   "path": "/Game/Gate/ArtAssets/M_b584275f8a62a928/Meshes/DecoRiser00",
+   "slots": [
+    "DHStone"
+   ],
+   "collision": false,
+   "hidden": false,
+   "minimum": [
+    2387.25,
+    -4600.7,
+    8400.1
+   ],
+   "maximum": [
+    6001.05,
+    -708.6,
+    9607.6
+   ],
+   "triangles": 5788
+  }
+ }
+}

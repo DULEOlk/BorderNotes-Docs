@@ -1,0 +1,8 @@
+00:01.906  blend            | Read blend: "F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-16-layout-yard\PitYard.blend"
+00:02.125  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\DULEOLK\.thumbnails\large\blender_6080_3e78c840dbb620e18fe18cdd9e50e725.png.png"
+00:02.140  blend            | Read blend: "F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-16-shore\Restored.blend"
+信息: 已另存为 "Restored.blend"
+MATCH 347680 positions and colors 33 visibility states
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

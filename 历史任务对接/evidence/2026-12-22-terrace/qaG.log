@@ -1,0 +1,70 @@
+00:03.891  blend            | Read blend: "F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\G_Town.blend"
+0 Main 49.23 0 dz 0.08 obstacles 0 []
+1 Lane 50.98 0 dz 0.05 obstacles 0 []
+2 Lane 49.98 0 dz 0.0 obstacles 0 []
+3 Lower 25.04 0 dz 0.12 obstacles 0 []
+4 Lower 20.92 0 dz 0.02 obstacles 0 []
+5 Chapel approach 18.75 0 dz 0.02 obstacles 0 []
+6 Alley 22.1 0 dz 0.07 obstacles 0 []
+7 Lower 42.52 0 dz 0.11 obstacles 0 []
+8 Alley 22.3 0 dz 0.03 obstacles 0 []
+9 Alley 13.11 0 dz 0.0 obstacles 0 []
+10 Upper 20.25 0 dz 0.11 obstacles 0 []
+11 Upper 8.06 0 dz 0.0 obstacles 0 []
+12 Back 62.01 0 dz 0.05 obstacles 0 []
+13 Back 33.51 0 dz 0.06 obstacles 0 []
+14 Back 12.62 0 dz 0.06 obstacles 0 []
+15 Cliff 11.0 0 dz 0.02 obstacles 0 []
+16 Cliff 20.06 0 dz 0.03 obstacles 0 []
+17 Road 13.0 0 dz 0.03 obstacles 0 []
+18 LeftPromenade 29.21 0 dz 0.02 obstacles 0 []
+19 RightOverlook 11.29 0 dz 0.0 obstacles 0 []
+full_entry 76.45 0 dz 0.15 obstacles 0 []
+rise 36.65 0 dz 0.17 obstacles 0 []
+single ascent 64.92 0 dz 0.21 obstacles 0 []
+Gate_to_tree 54.23 0 dz 0.08 obstacles 0 []
+board 30.97 0 dz 0.04 obstacles 0 []
+Tavern 16.13 0 dz 0.02 obstacles 0 []
+lots 26
+rear lane 31.86 0 dz 0.06 obstacles 0 []
+upper to chapel 132.03 0 dz 0.18 obstacles 0 []
+view 21.16 0 dz 0.19 obstacles 0 []
+rear door 11.97 0 dz 0.06 obstacles 0 []
+side return 45.77 0 dz 0.21 obstacles 0 []
+tavern loop 69.09 0 dz 0.12 obstacles 0 []
+cross lane 53.0 0 dz 0.17 obstacles 0 []
+gallery 8.4 0 dz 0.01 obstacles 0 []
+grade 65 110 74.0
+grade 5 101 78.5
+grade 23 52 83.9
+grade 36 5 96.0
+grade -11 100 78.5
+grade -16 100 66.5
+grade -19 100 57.17
+grade 61 29 85.0
+saved project F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\G_Town.blend
+notice 5.32 0 dz 0.0 obstacles 0 []
+left corner 15.71 0 dz 0.01 obstacles 0 []
+right corner 16.25 0 dz 0.07 obstacles 0 []
+to junction 54.46 0 dz 0.17 obstacles 0 []
+street overlook 6.48 0 dz 0.0 obstacles 0 []
+workshop entrance 7.8 0 dz 0.01 obstacles 0 []
+right to left 56.35 0 dz 0.21 obstacles 0 []
+upper link 22.1 0 dz 0.0 obstacles 0 []
+right foot 9.17 0 dz 0.13 obstacles 0 []
+door by turn 4.63 0 dz 0.0 obstacles 0 []
+shop to stair 23.98 0 dz 0.21 obstacles 0 []
+upstairs rear walk 12.37 0 dz 0.19 obstacles 0 []
+registry front 19.37 0 dz 0.01 obstacles 0 []
+between doors 19.89 0 dz 0.05 obstacles 0 []
+floor Registry [74.0, 74.0, 74.0, 74.0, 74.0, 74.0, 74.0, 74.0, 74.0]
+floor Workshop [74.0, 74.0, 74.0, 74.0, 74.0, 74.0, 74.0, 74.0, 74.0]
+MOVED 11 (25.0, 94.0, 74.0) Registry
+MOVED 23 (22.85, 107.55, 74.0) Workshop
+verified changes [11, 23] 26 buildings
+left former flight, upper level & registry [78.68, 78.68, 78.63, 79.54, 78.56, 74.45, 74.45, 74.45, 74.45, 74.45, 74.45]
+right flight [78.68, 78.29, 77.79, 77.29, 76.95, 76.45, 75.95, 75.62, 75.12, 74.62, 74.29]
+PASS
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

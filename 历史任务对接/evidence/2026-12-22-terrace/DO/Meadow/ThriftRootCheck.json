@@ -1,0 +1,20 @@
+{
+  "DOThrift": {
+    "root_vertices": 2097,
+    "lowest_m": -0.046234130859375,
+    "highest_m": -0.03141021728515625,
+    "detached_blade_bases": 0,
+    "worst_pair_max_buried_m": null,
+    "stem_max_m": -0.03141021728515625,
+    "outlying_corner_count": 0
+  },
+  "DOThrift_Far": {
+    "root_vertices": 2024,
+    "lowest_m": -0.0478515625,
+    "highest_m": -0.02971649169921875,
+    "detached_blade_bases": 0,
+    "worst_pair_max_buried_m": null,
+    "stem_max_m": -0.02971649169921875,
+    "outlying_corner_count": 0
+  }
+}

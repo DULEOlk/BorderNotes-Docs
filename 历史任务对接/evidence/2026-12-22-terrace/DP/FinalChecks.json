@@ -1,0 +1,101 @@
+{
+ "preDI": {
+  "verified": 3275,
+  "different": []
+ },
+ "DI": {
+  "verified": 310,
+  "different": []
+ },
+ "DJ": {
+  "verified": 37,
+  "different": []
+ },
+ "DK": {
+  "verified": 27,
+  "different": []
+ },
+ "DL": {
+  "verified": 15,
+  "different": []
+ },
+ "DM": {
+  "verified": 31,
+  "different": []
+ },
+ "DN": {
+  "verified": 58,
+  "different": []
+ },
+ "DO": {
+  "verified": 77,
+  "different": []
+ },
+ "DP": {
+  "added": 60,
+  "bytes": 308981858,
+  "sha256": "3344dbb033a08d38854825108674be04e3acd63a76cc180513912af5beabf622",
+  "files": {
+   "Content/MarinaDP/Data/Current.uasset": "e6571943ed8763633b58ab44913fc14869ddffb458f49b396bd3c267d48a56d4",
+   "Content/MarinaDP/Data/Paths.uasset": "2da1a622aa4073144c3b3522a5292d2594d0aa4ae1c32771dd8fed804eeb261f",
+   "Content/MarinaDP/Details/DPCourts.uasset": "21201fa23e0d3060f39a68b3231c2aeb0b9d8308829247e5597165223febaa01",
+   "Content/MarinaDP/Details/DPHeadbank.uasset": "189faaae710ef7430e1d4ab873fa0e0023efcc0c58a6e023efbbd0d3628a6a38",
+   "Content/MarinaDP/Details/DPLandings.uasset": "df9d572c8df745e7a9385c762ed3d99f94a71221ee47b20ff559709f816fc742",
+   "Content/MarinaDP/Details/DPLantern.uasset": "0702a7d3a50b97e21f598e137fdc9ffe8eb51a1f68b48622c2dfa204f4248d95",
+   "Content/MarinaDP/Details/DPMortar.uasset": "a21144eb85e2223de7cb89f1fb642511187a45c1267b2202a4db6e5512acd7c3",
+   "Content/MarinaDP/Details/DPShelves.uasset": "cf4ed9f76fbf3f99da8546d5e7dc0fd34da79f3e3ba32c50b72d9239558544ca",
+   "Content/MarinaDP/Details/DPSpurs.uasset": "ce134208733abb367d208607eaa4bcc945baf89c2583ea9e10906c66af2e7897",
+   "Content/MarinaDP/Faults/DPCape.uasset": "fc6351c2a427b0f3827b1433edbf2830b05dc2a1bdcd438922db32fdb6782b20",
+   "Content/MarinaDP/Faults/StoneCliffs00.uasset": "af1a8bb9816c5ff392ad3a98ca571f345ee1e80a98cb3f9670e02e96aab23e4b",
+   "Content/MarinaDP/L_Bay.umap": "887379efe4a273ca2eda3ac617426538cc77aac31d57c36e941265a99bdd98f3",
+   "Content/MarinaDP/Materials/M_DP_Bank_Terrain.uasset": "7e0577e1972e6348970c396f3739eed6f0d57419a0d417b8dde603c07249c8b0",
+   "Content/MarinaDP/Materials/M_DP_Bank_TerrainEast.uasset": "890167d1aa03882e7abf311e88c089ea37ebeeda07aecdc5c324e37df7870fd4",
+   "Content/MarinaDP/Materials/M_DP_Bank_TerrainNW.uasset": "0d544ddf0af226b602fdcf0810df858acedd1d0a7042c8b115d6d7f6e748d927",
+   "Content/MarinaDP/Materials/M_DP_Bank_TerrainShore.uasset": "651c1245fcf532be7e1babeed3348792199a7d461c8d526bed759ff7679eae77",
+   "Content/MarinaDP/Materials/M_DP_Bank_TerrainWest.uasset": "b40c348a27dc71e9b836242a847279f68e5edb4dfaab9a94f1914b2e444f3324",
+   "Content/MarinaDP/Materials/M_DP_Channel.uasset": "328f60fb021d15bbe99a21356ab71123f30965da0e3198f3aeeae5b023fc5680",
+   "Content/MarinaDP/Materials/M_DP_Crest.uasset": "30668eb6b35d3dd1028e30df540c4cce835e9b77069e59ac2736608052069ec9",
+   "Content/MarinaDP/Materials/M_DP_Field.uasset": "f6ff49aeb57349be8cc7eac74879894c1114b9916b8c901531c29b7ce0a15b22",
+   "Content/MarinaDP/Materials/M_DP_LaceCrest.uasset": "1a2d100a77d6baf4f7f4eb8d46e231857e202531447ced2f40db5d6cbeba9a4b",
+   "Content/MarinaDP/Materials/M_DP_LacePlume.uasset": "085d69e834bfba4b2fe5853e3a2f942bdbc4c7907610f934504e9d3c8505bba5",
+   "Content/MarinaDP/Materials/M_DP_LaceVeil.uasset": "81d783096a8f79ae2d808d61fed25036824f900f23b2c426e4a562261ddbe8d6",
+   "Content/MarinaDP/Materials/M_DP_Pigment.uasset": "7d0446f0ad75ce4d37df82bcc518adc2f1e5e154b661d7192f4665ae2e3ba251",
+   "Content/MarinaDP/Materials/M_DP_Sea.uasset": "6cf326be856748bc05a841433401d217f990b5f5b5a1930f9b5dff8088d046e1",
+   "Content/MarinaDP/Materials/M_DP_WashFoam.uasset": "de1ad52ca3761e8c7d2404fb3b44705b2a45818ea043a3237e0c8de0f9c75fd7",
+   "Content/MarinaDP/Materials/M_DP_WashSpray.uasset": "3c361687b50ee25a614705e1a9553fa5820822505c897b832eb4614f97c01c2d",
+   "Content/MarinaDP/Rim/DPBreakwater.uasset": "fcd9134ab0f7547ef3a9c8315cedf039292259a019ea131d10d3709971853d5e",
+   "Content/MarinaDP/Rim/DPHeadland.uasset": "8f605b947405ff79f1278cce074f72c6ece3b82b043c37fd728cbb9bf12f6f98",
+   "Content/MarinaDP/Trees/Forest/DPWood00.uasset": "e31fc346d969bdac8c4d711d9535ba7f8c0e1a618a1cec71adf48b7603153257",
+   "Content/MarinaDP/Trees/Forest/DPWood01.uasset": "6953ba544b6a472da0d971385441ea18919019ff9e2b51b72d4c9f30e1d6c9d6",
+   "Content/MarinaDP/Trees/Forest/DPWood02.uasset": "526ea96df81891655dceea08cb2cda38026e2b9466b66c9e5ff8ad4af71b70c0",
+   "Content/MarinaDP/Trees/Forest/DPWood03.uasset": "222711b6da7954cee109514bae34c625dc8edf7184a1dafa1d72efd82e5ca4d5",
+   "Content/MarinaDP/Trees/Forest/DPWood04.uasset": "d9fab499e96cfe8e80a868ca04c40e356c60365a716f3738c5d22ebec1dfb121",
+   "Content/MarinaDP/Trees/Forest/DPWood05.uasset": "255791bd16677e8eb9c8e911237e9b1d51f0c8138bd537ed21fc0ae266531f75",
+   "Content/MarinaDP/Trees/Forest/DPWood06.uasset": "be5527eb9baa690d220ae28756d05b768a6de9fdb62519b2bbf7f0fe69a12f3e",
+   "Content/MarinaDP/Trees/Forest/DPWood07.uasset": "a2eac3a7d048754a47b5fc0694e99b338ff35cd5506dde99f56c0dfe1fa05b4f",
+   "Content/MarinaDP/Trees/Forest/DPWood08.uasset": "67f98b0218139e8db873de5978fffefca94b8524bccba4839a417194a406d4d2",
+   "Content/MarinaDP/Trees/Forest/DPWood09.uasset": "6caaecf20cc72a5e203ba0f0cff44ca9547a93266ef5091c39954a789ea9ed16",
+   "Content/MarinaDP/Trees/Forest/DPWood10.uasset": "2829bca9137dff8202b8e2086ac9010b8cd2f1eef3d65d955ca096ab0257dd42",
+   "Content/MarinaDP/Trees/Forest/DPWood11.uasset": "4be1e0a679bc66ba2bbd7ec0c3299c44f7dd11a8c57bb908433c12d479033164",
+   "Content/MarinaDP/Trees/Trim/DICanopy.uasset": "b9d390110a0a1591080b14cb99ff8e602e22a777ee559007356878be722c3513",
+   "Content/MarinaDP/Trees/Trim/FoliageTree00.uasset": "3436fae4cdf4dcf25540877d540a58ad1f0a970efd1eeefa44d8c7af47c4b6bd",
+   "Content/MarinaDP/Trees/Trim/FoliageWild00.uasset": "7479eda9c23d1a0ee278f77e7a8fe6ccca998f7f6eb5f5c6d9092c5defd36e70",
+   "Content/MarinaDP/Trees/Trim/FoliageWild01.uasset": "5bb5da85865aefda9bd2b54140a629741be9f4a89f581e23ca9a7c52f27da21e",
+   "Content/MarinaDP/Trees/Trim/FoliageWild02.uasset": "5a5603fa36805f0b09e4243dc2d79215452754a17cc419ba8b105092935f1fbd",
+   "Content/MarinaDP/Uplands/DOFallsRock.uasset": "f577a57edc6fe2f3761b887920c626342200d2476c5aff8dfacde26f0bb2a7a0",
+   "Content/MarinaDP/Uplands/DOIslet.uasset": "f9b7b0376c5b1a30581fc6e6e08a36609f546a1e3ab9e4e09aa16e7e5ca5e0d9",
+   "Content/MarinaDP/Uplands/FallsBase.uasset": "bf562a12260df56fd0c172a57eb7d2c0f90e0eadf7624208b5ef451e035fde41",
+   "Content/MarinaDP/Verge/DPVerge01.uasset": "6590efe560a41cac944e2ae28d1a60d7b9b51523c116fb495b997205f4587574",
+   "Content/MarinaDP/Verge/DPVerge02.uasset": "30772a9fbc960fa81771f50adc10523c6c2ceab6e6c81d2b969a4e573bd5e919",
+   "Content/MarinaDP/Verge/DPVerge03.uasset": "f67a07c6edc83101127113028fa6d22b1862cb065e6dcd1c594d2dd7ee540797",
+   "Content/MarinaDP/Verge/DPVerge04.uasset": "6e43fae8f194b35e469f43a489be4e501df756adde6ebd47cdef6a2d2131bc06",
+   "Content/MarinaDP/Verge/DPVerge05.uasset": "9c6831481cf60ecc8d1e57a49bbe32aa56dc8673bae3485c14d53f57afe78b1e",
+   "Content/MarinaDP/Verge/DPVerge06.uasset": "20fe4e16b3d355f004b79b10a155c48ad99994f26015db0aa244d3d7abf90055",
+   "Content/MarinaDP/Verge/DPVerge07.uasset": "576a8e7ba3e6b25e8505b02051138a747815bcdcf3099fe757ada8cf837a3e6d",
+   "Content/MarinaDP/Verge/DPVerge08.uasset": "33b754493b539c0173addab1b5e45798de8766864f8439ae1d412b4bb17097c4",
+   "Content/MarinaDP/Water/DPWaterBank.uasset": "560cf50260b6361f9c8c2da104c6a062783acecc9d35b5e01ac699f9d4f77e4f",
+   "Content/MarinaDP/Water/DPWaterFlow.uasset": "15b2dda2c9718f720c617725bb9e985c5c28231d4bf8f5f34fc52501cbb015df",
+   "Content/MarinaDP/Water/DPWaterNeighbour.uasset": "ea0d031399b25f26d841eac1c38bf90c8601806618cebc639f2c8648097172fc"
+  }
+ }
+}

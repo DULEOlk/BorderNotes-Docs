@@ -1,0 +1,17 @@
+spring [21.9713, 96.0, 78.0, 0.5674, -0.0071, -0.0071]
+spill [77.6762, 78.0, 43.0, 0.74, 0.0, 0.1601]
+canal [96.2925, 78.0, 65.4, 0.7297, 0.0, 0.1995]
+orchard [29.976, 66.6, 65.78, 0.5606, -0.0039, 0.0577]
+furrow [17.1281, 66.0, 65.6, 0.6156, -0.0037, 0.0279]
+lower [29.7491, 65.6, 64.99, 0.6229, -0.0033, 0.035]
+tail [53.4007, 65.4, 43.0, 0.74, -0.0125, -0.0125]
+gully [214.9093, 43.0, -0.7, 0.74, -0.0021, -0.0021]
+spill reachable True
+canal reachable True
+orchard reachable True
+furrow reachable True
+lower reachable True
+tail reachable True
+gully reachable True
+sea 62
+fork 39.064649838262476 39.0

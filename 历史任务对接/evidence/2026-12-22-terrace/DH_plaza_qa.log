@@ -1,0 +1,14 @@
+00:01.625  blend            | Read blend: "F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\DF1_Town.blend"
+base [(('BW Terraces | 01 | Steps of the town', 74.152), 1248)]
+DH_MARKET Pegs braces and crates 1384 1038
+DH_MARKET Ties nails and orchard medallion 1428 964
+DH_MARKET Madder stripe and scalloped linen 8824 2692
+DH_MARKET Peaches pears and red apples 10440 8986
+DH_MARKET Glazed jugs and pelargonium 6065 4650
+DH_ORCHARD_READY 5 23
+mesh [('DH Market | Pegs braces and crates', 7612), ('DH Market | Ties nails and orchard medallion', 2644), ('DH Market | Madder stripe and scalloped linen', 5600), ('DH Market | Peaches pears and red apples', 19540), ('DH Market | Glazed jugs and pelargonium', 10862)]
+Route.csv 3.7840855177572266
+Route_Tour.csv 3.7840855177572266
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

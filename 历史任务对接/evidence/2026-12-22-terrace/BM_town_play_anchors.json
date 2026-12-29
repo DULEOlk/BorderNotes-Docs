@@ -1,0 +1,269 @@
+{
+  "map": "BH_BorderTown.blend",
+  "town": "BM_TownPlaySlice.blend",
+  "anchors": [
+    {
+      "id": "TOWN_TOWNGATE",
+      "name": "TownGate",
+      "kind": "town_entry",
+      "location": [
+        87,
+        136,
+        74.8
+      ],
+      "qa": "QA-E01,QA-F01",
+      "description": "从外部道路进入镇区"
+    },
+    {
+      "id": "TOWN_TOWNSQUARE",
+      "name": "TownSquare",
+      "kind": "town_square",
+      "location": [
+        65,
+        110,
+        75
+      ],
+      "qa": "QA-E01,QA-E03",
+      "description": "广场中心与公共集会空间"
+    },
+    {
+      "id": "TOWN_NOTICEBOARD",
+      "name": "NoticeBoard",
+      "kind": "commission_discovery",
+      "location": [
+        40.5,
+        96,
+        84.4
+      ],
+      "qa": "QA-F01",
+      "description": "委托所前告示牌"
+    },
+    {
+      "id": "TOWN_DISPATCHDESK",
+      "name": "DispatchDesk",
+      "kind": "commission_office",
+      "location": [
+        42.5,
+        91.5,
+        84.4
+      ],
+      "qa": "QA-F01",
+      "description": "委托所内的派遣准备位置"
+    },
+    {
+      "id": "TOWN_TAVERNFRONT",
+      "name": "TavernFront",
+      "kind": "tavern_feedback",
+      "location": [
+        74.5,
+        84.5,
+        81.4
+      ],
+      "qa": "QA-E03,QA-F03",
+      "description": "酒馆门前的返回反馈位置"
+    },
+    {
+      "id": "TOWN_CHURCHCOURT",
+      "name": "ChurchCourt",
+      "kind": "church_bell",
+      "location": [
+        35,
+        7,
+        96.5
+      ],
+      "qa": "QA-E02",
+      "description": "教堂前院与钟声起点"
+    },
+    {
+      "id": "TOWN_SEAOVERLOOK",
+      "name": "SeaOverlook",
+      "kind": "overlook",
+      "location": [
+        61,
+        34,
+        85.6
+      ],
+      "qa": "QA-E01,QA-E02",
+      "description": "临海观景台与边缘小径"
+    },
+    {
+      "id": "TOWN_WRITINGDESK",
+      "name": "WritingDesk",
+      "kind": "daily_writing",
+      "location": [
+        47,
+        88,
+        84.4
+      ],
+      "qa": "QA-F02",
+      "description": "记录本整理与提交的临时空间"
+    },
+    {
+      "id": "TOWN_TOWNEXIT",
+      "name": "TownExit",
+      "kind": "town_exit",
+      "location": [
+        22,
+        145,
+        71
+      ],
+      "qa": "QA-E01,QA-F03",
+      "description": "离开镇区回到外部道路的出口"
+    }
+  ],
+  "routes": {
+    "QA-E01_Entry-Overlook-Return": [
+      [
+        87,
+        136,
+        75
+      ],
+      [
+        78,
+        125,
+        75
+      ],
+      [
+        65,
+        110,
+        75
+      ],
+      [
+        52,
+        94,
+        84
+      ],
+      [
+        48,
+        74,
+        84
+      ],
+      [
+        55,
+        50,
+        85
+      ],
+      [
+        61,
+        34,
+        86
+      ],
+      [
+        55,
+        50,
+        85
+      ],
+      [
+        48,
+        74,
+        84
+      ],
+      [
+        52,
+        94,
+        84
+      ],
+      [
+        65,
+        110,
+        75
+      ],
+      [
+        78,
+        125,
+        75
+      ],
+      [
+        87,
+        136,
+        75
+      ]
+    ],
+    "QA-E02_Church-Edge-Back": [
+      [
+        35,
+        7,
+        97
+      ],
+      [
+        43,
+        18,
+        93
+      ],
+      [
+        53,
+        27,
+        88
+      ],
+      [
+        61,
+        34,
+        86
+      ],
+      [
+        53,
+        27,
+        88
+      ],
+      [
+        43,
+        18,
+        93
+      ],
+      [
+        35,
+        7,
+        97
+      ]
+    ],
+    "QA-F01_Notice-Dispatch-Exit": [
+      [
+        40.5,
+        96,
+        84.4
+      ],
+      [
+        42.5,
+        91.5,
+        84.4
+      ],
+      [
+        55,
+        105,
+        77
+      ],
+      [
+        65,
+        110,
+        75
+      ],
+      [
+        78,
+        125,
+        75
+      ],
+      [
+        87,
+        136,
+        75
+      ]
+    ],
+    "QA-F02_Desk-Square": [
+      [
+        47,
+        88,
+        84.4
+      ],
+      [
+        52,
+        99,
+        78
+      ],
+      [
+        65,
+        110,
+        75
+      ]
+    ]
+  }
+}

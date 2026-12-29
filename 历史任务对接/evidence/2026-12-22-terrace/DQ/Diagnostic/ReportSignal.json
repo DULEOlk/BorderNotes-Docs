@@ -1,0 +1,272 @@
+[
+  {
+    "key": "FarmBack",
+    "roi": 0,
+    "lens": 133,
+    "rays": 220100,
+    "hits": 159135,
+    "faceCount": 887,
+    "close3cm": 1559,
+    "samples": 90836,
+    "edgeFraction": 0.429,
+    "ablationPearson": 0.1346,
+    "shifted": [
+      -0.0082,
+      -0.0234,
+      -0.0243,
+      -0.0252,
+      -0.0234,
+      -0.0177
+    ],
+    "baselineHP": 0.2952,
+    "afterHP": 0.0007,
+    "meanRemoved": 8.959683418273926,
+    "components": {
+      "Shoulder": 0.0033,
+      "Chalk": -0.0054,
+      "Freestone": 0.0046
+    },
+    "featherBrighten": -4.374,
+    "fleckDim": null
+  },
+  {
+    "key": "FarmBack",
+    "roi": 1,
+    "lens": 133,
+    "rays": 80150,
+    "hits": 80150,
+    "faceCount": 967,
+    "close3cm": 364,
+    "samples": 28961,
+    "edgeFraction": 0.639,
+    "ablationPearson": 0.3515,
+    "shifted": [
+      -0.0214,
+      -0.0181,
+      -0.0215,
+      -0.0381,
+      -0.0164,
+      -0.0124
+    ],
+    "baselineHP": 0.242,
+    "afterHP": -0.0009,
+    "meanRemoved": 1.969331979751587,
+    "components": {
+      "Shoulder": 0.0015,
+      "Chalk": 0.0066,
+      "Freestone": 0.014
+    },
+    "featherBrighten": 3.205,
+    "fleckDim": -2.353
+  },
+  {
+    "key": "DI_HighCascade",
+    "roi": 0,
+    "lens": 133,
+    "rays": 128060,
+    "hits": 126986,
+    "faceCount": 184,
+    "close3cm": 1395,
+    "samples": 90178,
+    "edgeFraction": 0.29,
+    "ablationPearson": 0.4461,
+    "shifted": [
+      -0.0594,
+      -0.058,
+      -0.0139,
+      -0.0142,
+      -0.0545,
+      -0.047
+    ],
+    "baselineHP": 0.3163,
+    "afterHP": -0.006,
+    "meanRemoved": 2.767148971557617,
+    "components": {
+      "Shoulder": -0.0092,
+      "Chalk": -0.0139,
+      "Freestone": 0.0004
+    },
+    "featherBrighten": 6.032,
+    "fleckDim": -3.213
+  },
+  {
+    "key": "DI_HighCascade",
+    "roi": 1,
+    "lens": 133,
+    "rays": 126643,
+    "hits": 115157,
+    "faceCount": 260,
+    "close3cm": 423,
+    "samples": 77714,
+    "edgeFraction": 0.325,
+    "ablationPearson": 0.3514,
+    "shifted": [
+      -0.0586,
+      -0.0579,
+      -0.0141,
+      -0.0018,
+      -0.0513,
+      -0.0481
+    ],
+    "baselineHP": 0.1627,
+    "afterHP": 0.0025,
+    "meanRemoved": 2.4133565425872803,
+    "components": {
+      "Shoulder": 0.0067,
+      "Chalk": 0.0043,
+      "Freestone": -0.0005
+    },
+    "featherBrighten": 3.97,
+    "fleckDim": null
+  },
+  {
+    "key": "NorthForest",
+    "roi": 0,
+    "lens": 133,
+    "rays": 140998,
+    "hits": 139098,
+    "faceCount": 242,
+    "close3cm": 1116,
+    "samples": 102376,
+    "edgeFraction": 0.264,
+    "ablationPearson": 0.2561,
+    "shifted": [
+      0.0654,
+      0.0735,
+      0.0936,
+      0.0742,
+      0.0321,
+      0.0126
+    ],
+    "baselineHP": 0.2022,
+    "afterHP": -0.0021,
+    "meanRemoved": 6.517090797424316,
+    "components": {
+      "Shoulder": -0.0117,
+      "Chalk": -0.0081,
+      "Freestone": -0.0
+    },
+    "featherBrighten": 3.17,
+    "fleckDim": null
+  },
+  {
+    "key": "NorthForest",
+    "roi": 1,
+    "lens": 133,
+    "rays": 69630,
+    "hits": 59103,
+    "faceCount": 348,
+    "close3cm": 201,
+    "samples": 31531,
+    "edgeFraction": 0.467,
+    "ablationPearson": 0.2709,
+    "shifted": [
+      0.0043,
+      -0.0119,
+      -0.039,
+      -0.0289,
+      -0.0378,
+      -0.0253
+    ],
+    "baselineHP": 0.2684,
+    "afterHP": 0.0036,
+    "meanRemoved": 2.4852070808410645,
+    "components": {
+      "Shoulder": 0.0079,
+      "Chalk": -0.0107,
+      "Freestone": -0.0149
+    },
+    "featherBrighten": 2.228,
+    "fleckDim": -13.02
+  },
+  {
+    "key": "DL_Ridge",
+    "roi": 0,
+    "lens": 133,
+    "rays": 64800,
+    "hits": 46306,
+    "faceCount": 615,
+    "close3cm": 270,
+    "samples": 22628,
+    "edgeFraction": 0.511,
+    "ablationPearson": 0.4029,
+    "shifted": [
+      -0.0289,
+      -0.0331,
+      -0.0548,
+      -0.0395,
+      -0.0494,
+      -0.0218
+    ],
+    "baselineHP": 0.4038,
+    "afterHP": -0.004,
+    "meanRemoved": 2.777606248855591,
+    "components": {
+      "Shoulder": 0.004,
+      "Chalk": -0.01,
+      "Freestone": 0.0068
+    },
+    "featherBrighten": 5.037,
+    "fleckDim": null
+  },
+  {
+    "key": "DL_Ridge",
+    "roi": 1,
+    "lens": 133,
+    "rays": 24320,
+    "hits": 19760,
+    "faceCount": 729,
+    "close3cm": 93,
+    "samples": 5296,
+    "edgeFraction": 0.732,
+    "ablationPearson": 0.3364,
+    "shifted": [
+      -0.0097,
+      0.0452,
+      0.0123,
+      -0.0161,
+      -0.0756,
+      -0.0739
+    ],
+    "baselineHP": 0.3753,
+    "afterHP": -0.0157,
+    "meanRemoved": 3.3232927322387695,
+    "components": {
+      "Shoulder": 0.0633,
+      "Chalk": 0.0319,
+      "Freestone": 0.0253
+    },
+    "featherBrighten": 4.565,
+    "fleckDim": null
+  },
+  {
+    "key": "29_Meadow",
+    "roi": 0,
+    "lens": 133,
+    "rays": 126350,
+    "hits": 111783,
+    "faceCount": 1887,
+    "close3cm": 216,
+    "samples": 47020,
+    "edgeFraction": 0.579,
+    "ablationPearson": 0.1708,
+    "shifted": [
+      0.021,
+      0.0086,
+      -0.0219,
+      -0.0183,
+      0.0064,
+      0.0093
+    ],
+    "baselineHP": 0.1884,
+    "afterHP": 0.0065,
+    "meanRemoved": 1.31853187084198,
+    "components": {
+      "Shoulder": -0.0009,
+      "Chalk": 0.0108,
+      "Freestone": -0.0104
+    },
+    "featherBrighten": -0.008,
+    "fleckDim": null
+  }
+]

@@ -1,0 +1,63 @@
+{
+  "object": "DPWaterFlow",
+  "vertices": 29262,
+  "triangles": 35912,
+  "slots": [
+    "River",
+    "Spray",
+    "Foam"
+  ],
+  "materials": {
+    "Foam": 12188,
+    "Spray": 23196,
+    "River": 528
+  },
+  "components": {
+    "canal_threads": 198,
+    "fork": 66,
+    "headrace": 1,
+    "wheel_edge": 2,
+    "wheel_return": 1,
+    "wheel_crest": 8,
+    "wheel_pool": 29,
+    "riffles": 221,
+    "freshet": 148,
+    "rapid": 77,
+    "surf_lip": 4,
+    "rip_front": 26,
+    "sea_fan": 40,
+    "foam_pockets": 73,
+    "wet_shoulder": 16,
+    "spill_streak": 21,
+    "wrap": 5
+  },
+  "range_xyz": [
+    [
+      -105.45317840576172,
+      109.70752716064453,
+      -0.5048164129257202
+    ],
+    [
+      185.1221160888672,
+      293.523193359375,
+      74.73929595947266
+    ]
+  ],
+  "vertexColor_linearRGB_minmax": [
+    [
+      0.15166503190994263,
+      0.09719999879598618,
+      0.04342146962881088,
+      1.0
+    ],
+    [
+      0.7252500057220459,
+      0.8519999980926514,
+      0.7409999966621399,
+      1.0
+    ]
+  ],
+  "uvMinDoubleArea": 0.0005048114689998329,
+  "bad_tangents": 0,
+  "sha256": "2c9e06a4a8827fd1916b4ef5c07fd5baa6ae94a46b54c60ab5f2778c38d85579"
+}

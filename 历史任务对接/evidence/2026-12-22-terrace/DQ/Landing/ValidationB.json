@@ -1,0 +1,104 @@
+{
+  "DQMillB": {
+    "stem_root_downward_normals": 1,
+    "spill_contacts": 0,
+    "sha256": "8466051568810e82ee8519aa9badf46bd3012edaeb5466dd045301ca3ea31670",
+    "wheel_overlap": 0,
+    "water_intersections_by_material": {
+      "DQMasonry": 702
+    },
+    "leaf_min_normal_z": 0.8864911794662476,
+    "route_distance_min_m": 5.299336910247803,
+    "triangles": 92566,
+    "materials": [
+      "DNGrass",
+      "DNPetal",
+      "DNStem",
+      "DNRock",
+      "DQMasonry",
+      "DQWood",
+      "DQIron"
+    ],
+    "possible_sweep_overlap": 0,
+    "rotor_radius_m": 4.021948221687948,
+    "axial_closest_m": 0.9073333740234375,
+    "direct_support_contacts": 457,
+    "structural_components": 481,
+    "unseated_components": [],
+    "detached_groups": [],
+    "roots": 20512,
+    "individual_high_root_corners": 0,
+    "max_base_corner_above_ground": -0.0215606689453125
+  },
+  "DQMillB_Far": {
+    "stem_root_downward_normals": 1,
+    "spill_contacts": 0,
+    "sha256": "8b9b487bcc3927505adf6cc8e38863db233799054da00be078bb1a61e2847d56",
+    "wheel_overlap": 0,
+    "water_intersections_by_material": {
+      "DQMasonry": 702
+    },
+    "leaf_min_normal_z": 0.8862683773040771,
+    "route_distance_min_m": 5.299336910247803,
+    "triangles": 42324,
+    "materials": [
+      "DNGrass",
+      "DNPetal",
+      "DNStem",
+      "DNRock",
+      "DQMasonry",
+      "DQWood",
+      "DQIron"
+    ],
+    "possible_sweep_overlap": 0,
+    "rotor_radius_m": 4.021948221687948,
+    "axial_closest_m": 0.9073333740234375,
+    "direct_support_contacts": 453,
+    "structural_components": 465,
+    "unseated_components": [],
+    "detached_groups": [],
+    "roots": 10036,
+    "individual_high_root_corners": 0,
+    "max_base_corner_above_ground": -0.020381927490234375
+  },
+  "DQGateFeet": {
+    "stem_root_downward_normals": 0,
+    "spill_contacts": 0,
+    "sha256": "0d08920ba9f3c4299fd1e6a6a75db136bb5b1829ed1725dad402922e995e9362",
+    "wheel_overlap": 0,
+    "water_intersections_by_material": {},
+    "leaf_min_normal_z": 0.8872808814048767,
+    "route_distance_min_m": 2.6728293895721436,
+    "triangles": 6480,
+    "materials": [
+      "DNGrass",
+      "DNPetal",
+      "DNStem",
+      "DNRock"
+    ],
+    "detached_groups": [],
+    "roots": 2684,
+    "individual_high_root_corners": 0,
+    "max_base_corner_above_ground": -0.03235626220703125
+  },
+  "DQGateFeet_Far": {
+    "stem_root_downward_normals": 0,
+    "spill_contacts": 0,
+    "sha256": "70dbd62854dc0d0cd1040760358136f8f2fc7fa6682638771d76bb7eb2dbc7d4",
+    "wheel_overlap": 0,
+    "water_intersections_by_material": {},
+    "leaf_min_normal_z": 0.886378288269043,
+    "route_distance_min_m": 2.677525520324707,
+    "triangles": 1394,
+    "materials": [
+      "DNGrass",
+      "DNPetal",
+      "DNStem",
+      "DNRock"
+    ],
+    "detached_groups": [],
+    "roots": 1208,
+    "individual_high_root_corners": 0,
+    "max_base_corner_above_ground": -0.03069305419921875
+  }
+}

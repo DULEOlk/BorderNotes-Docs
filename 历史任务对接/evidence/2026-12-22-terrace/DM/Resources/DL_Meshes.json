@@ -1,0 +1,1519 @@
+[
+ {
+  "label": "OfficeMain00",
+  "mesh": "/Game/Gate/SliceAssets/M_42296b0a69f29f1d/Meshes/OfficeMain00.OfficeMain00",
+  "triangles": [
+   288
+  ],
+  "slots": 4,
+  "materials": [
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Coping.M_Coping",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Paving.M_Paving",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Limewash.M_Limewash",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Oak.M_Oak"
+  ],
+  "cast_shadow": true,
+  "collision": "BlockAll",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6840) {min: {x: 1744.119507, y: -10304.766602, z: 7349.500488}, max: {x: 3042.340576, y: -8703.073242, z: 8232.699219}, is_valid: True}>"
+ },
+ {
+  "label": "OfficeEntrance00",
+  "mesh": "/Game/Gate/SliceAssets/M_11a24874cd7a0018/Meshes/OfficeEntrance00.OfficeEntrance00",
+  "triangles": [
+   56376
+  ],
+  "slots": 11,
+  "materials": [
+   "/Game/Gate/Exterior/Materials/M_DI_Cream.M_DI_Cream",
+   "/Game/Gate/Exterior/Materials/M_DI_Coping.M_DI_Coping",
+   "/Game/Gate/Exterior/Materials/M_DI_Limewash.M_DI_Limewash",
+   "/Game/Gate/Exterior/Materials/M_DI_Oak.M_DI_Oak",
+   "/Game/Gate/Exterior/Materials/M_DI_Eaves.M_DI_Eaves",
+   "/Game/Gate/Exterior/Materials/M_DI_Shutters.M_DI_Shutters",
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_Lantern.M_Lantern",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Ink.M_Ink",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Honey.M_Honey",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Iron.M_Iron",
+   "/Game/Gate/Exterior/Materials/M_DI_Window.M_DI_Window"
+  ],
+  "cast_shadow": true,
+  "collision": "BlockAll",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6B00) {min: {x: 1737.616089, y: -10309.429688, z: 7400.000000}, max: {x: 3113.143555, y: -8696.570312, z: 8541.861328}, is_valid: True}>"
+ },
+ {
+  "label": "OfficeProps00",
+  "mesh": "/Game/Gate/SliceAssets/M_0d0273ac196339d9/Meshes/OfficeProps00.OfficeProps00",
+  "triangles": [
+   1496
+  ],
+  "slots": 4,
+  "materials": [
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Oak.M_Oak",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Eaves.M_Eaves",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Runner.M_Runner",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Linen.M_Linen"
+  ],
+  "cast_shadow": true,
+  "collision": "BlockAll",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6B00) {min: {x: 1843.424561, y: -10182.556641, z: 7423.000488}, max: {x: 2813.834229, y: -8869.908203, z: 7669.999512}, is_valid: True}>"
+ },
+ {
+  "label": "DecoOffice00",
+  "mesh": "/Game/Gate/SliceAssets/M_c6f5634ed0749f07/Meshes/DecoOffice00.DecoOffice00",
+  "triangles": [
+   30902
+  ],
+  "slots": 13,
+  "materials": [
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Coping.M_Coping",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Oak.M_Oak",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Eaves.M_Eaves",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Shutters.M_Shutters",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Lantern.M_Lantern",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Paper.M_Paper",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Vellum.M_Vellum",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Wax.M_Wax",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Runner.M_Runner",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Honey.M_Honey",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Iron.M_Iron",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Window.M_Window",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Daylight.M_Daylight"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6E80) {min: {x: 1792.008911, y: -10256.266602, z: 7419.200195}, max: {x: 2989.945801, y: -8749.734375, z: 7805.000488}, is_valid: True}>"
+ },
+ {
+  "label": "GateEntry00",
+  "mesh": "/Game/Gate/SliceAssets/M_bc256c3d9132e3b9/Meshes/GateEntry00.GateEntry00",
+  "triangles": [
+   37512
+  ],
+  "slots": 11,
+  "materials": [
+   "/Game/Gate/Exterior/Materials/M_DI_Ashlar.M_DI_Ashlar",
+   "/Game/Gate/Exterior/Materials/M_DI_Coping.M_DI_Coping",
+   "/Game/Gate/Exterior/Materials/M_DI_Masonry.M_DI_Masonry",
+   "/Game/Gate/Exterior/Materials/M_DI_Slate.M_DI_Slate",
+   "/Game/Gate/Exterior/Materials/M_DI_SlateLight.M_DI_SlateLight",
+   "/Game/Gate/Exterior/Materials/M_DI_Oak.M_DI_Oak",
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_Lantern.M_Lantern",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Vault.M_Vault",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Ink.M_Ink",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Honey.M_Honey",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Iron.M_Iron"
+  ],
+  "cast_shadow": true,
+  "collision": "BlockAll",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED62C0) {min: {x: 8071.113770, y: -15764.879883, z: 7302.000488}, max: {x: 9328.883789, y: -15155.121094, z: 8613.499023}, is_valid: True}>"
+ },
+ {
+  "label": "GroundTown00",
+  "mesh": "/Game/Gate/SliceAssets/M_27d65d001a6135d5/Meshes/GroundTown00.GroundTown00",
+  "triangles": [
+   50045
+  ],
+  "slots": 6,
+  "materials": [
+   "/Game/Gate/Exterior/Materials/M_DI_Cream.M_DI_Cream",
+   "/Game/Gate/Exterior/Materials/M_DI_Ashlar.M_DI_Ashlar",
+   "/Game/Gate/Exterior/Materials/M_DI_Stair.M_DI_Stair",
+   "/Game/TownStudyDJ/Materials/M_DJ_OldStone.M_DJ_OldStone",
+   "/Game/TownStudyDJ/Materials/M_DJ_Wash.M_DJ_Wash",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Ink.M_Ink"
+  ],
+  "cast_shadow": true,
+  "collision": "BlockAll",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6C40) {min: {x: -1262.993164, y: -16900.000000, z: 5125.000000}, max: {x: 10256.999023, y: -4300.060059, z: 8496.291016}, is_valid: True}>"
+ },
+ {
+  "label": "BridgeChapel00",
+  "mesh": "/Game/Gate/ArtAssets/M_9319b24e3b42ac25/Meshes/BridgeChapel00.BridgeChapel00",
+  "triangles": [
+   35732
+  ],
+  "slots": 6,
+  "materials": [
+   "/Game/Gate/Exterior/Materials/M_DI_Finish_Bridge.M_DI_Finish_Bridge",
+   "/Game/Gate/Exterior/Materials/M_DI_Ashlar.M_DI_Ashlar",
+   "/Game/Gate/Exterior/Materials/M_DI_Coping.M_DI_Coping",
+   "/Game/Gate/Exterior/Materials/M_DI_Masonry.M_DI_Masonry",
+   "/Game/Gate/Exterior/Materials/M_DI_Finish_Bridge.M_DI_Finish_Bridge",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Ink.M_Ink"
+  ],
+  "cast_shadow": true,
+  "collision": "BlockAll",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6840) {min: {x: 2290.499512, y: -4603.000000, z: 6100.000000}, max: {x: 2909.499756, y: -2800.000244, z: 8523.000000}, is_valid: True}>"
+ },
+ {
+  "label": "GroundAbbey00",
+  "mesh": "/Game/Gate/SliceAssets/M_aef9855f68757610/Meshes/GroundAbbey00.GroundAbbey00",
+  "triangles": [
+   200940
+  ],
+  "slots": 7,
+  "materials": [
+   "/Game/Gate/Exterior/Materials/M_DI_Cream.M_DI_Cream",
+   "/Game/Gate/Exterior/Materials/M_DI_Ashlar.M_DI_Ashlar",
+   "/Game/Gate/Exterior/Materials/M_DI_Stair.M_DI_Stair",
+   "/Game/Gate/Exterior/Materials/M_DI_Masonry.M_DI_Masonry",
+   "/Game/Gate/Exterior/Materials/M_DI_ChurchPaving.M_DI_ChurchPaving",
+   "/Game/Gate/Exterior/Materials/M_DI_Limewash.M_DI_Limewash",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Ink.M_Ink"
+  ],
+  "cast_shadow": true,
+  "collision": "BlockAll",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6040) {min: {x: -1432.583618, y: -13404.153320, z: 6255.000000}, max: {x: 8780.500000, y: 1199.999756, z: 9700.486328}, is_valid: True}>"
+ },
+ {
+  "label": "BridgeEntry00",
+  "mesh": "/Game/Gate/SliceAssets/M_130ab20d3f0c4baf/Meshes/BridgeEntry00.BridgeEntry00",
+  "triangles": [
+   3996
+  ],
+  "slots": 6,
+  "materials": [
+   "/Game/Gate/Exterior/Materials/M_DI_Finish_Rock.M_DI_Finish_Rock",
+   "/Game/Gate/Exterior/Materials/M_DI_Ashlar.M_DI_Ashlar",
+   "/Game/Gate/Exterior/Materials/M_DI_Coping.M_DI_Coping",
+   "/Game/Gate/Exterior/Materials/M_DI_Court.M_DI_Court",
+   "/Game/Gate/Exterior/Materials/M_DI_Oak.M_DI_Oak",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Planks.M_Planks"
+  ],
+  "cast_shadow": true,
+  "collision": "BlockAll",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED64C0) {min: {x: -8517.001953, y: -28756.720703, z: 2514.917236}, max: {x: 13896.618164, y: -13256.999023, z: 6777.500000}, is_valid: True}>"
+ },
+ {
+  "label": "RailsPerimeter00",
+  "mesh": "/Game/Gate/SliceAssets/M_d511e324d40f59bc/Meshes/RailsPerimeter00.RailsPerimeter00",
+  "triangles": [
+   10418
+  ],
+  "slots": 8,
+  "materials": [
+   "/Game/Gate/Exterior/Materials/M_DI_Cream.M_DI_Cream",
+   "/Game/Gate/Exterior/Materials/M_DI_Coping.M_DI_Coping",
+   "/Game/Gate/Exterior/Materials/M_DI_Limewash.M_DI_Limewash",
+   "/Game/Gate/Exterior/Materials/M_DI_Slate.M_DI_Slate",
+   "/Game/Gate/Exterior/Materials/M_DI_Terracotta.M_DI_Terracotta",
+   "/Game/Gate/Exterior/Materials/M_DI_Oak.M_DI_Oak",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Wax.M_Wax",
+   "/Game/Gate/Exterior/Materials/M_DI_Window.M_DI_Window"
+  ],
+  "cast_shadow": true,
+  "collision": "BlockAll",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6E40) {min: {x: -3988.438477, y: -28686.191406, z: 2600.000000}, max: {x: 17719.208984, y: 20299.191406, z: 12200.000000}, is_valid: True}>"
+ },
+ {
+  "label": "GroundLand00",
+  "mesh": "/Game/CliffStudyDK/Surface/GroundLand00.GroundLand00",
+  "triangles": [
+   356095
+  ],
+  "slots": 5,
+  "materials": [
+   "/Game/Gate/Exterior/Materials/M_DI_Finish_Terrain.M_DI_Finish_Terrain",
+   "/Game/Gate/Exterior/Materials/M_DI_Finish_Rock.M_DI_Finish_Rock",
+   "/Game/Gate/Exterior/Materials/M_DI_Finish_TerrainWest.M_DI_Finish_TerrainWest",
+   "/Game/Gate/Exterior/Materials/M_DI_Finish_TerrainEast.M_DI_Finish_TerrainEast",
+   "/Game/Gate/Exterior/Materials/M_DI_Finish_TerrainShore.M_DI_Finish_TerrainShore"
+  ],
+  "cast_shadow": true,
+  "collision": "BlockAll",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6800) {min: {x: -25200.003906, y: -40300.003906, z: -3873.177246}, max: {x: 27700.000000, y: -400.001282, z: 25325.949219}, is_valid: True}>"
+ },
+ {
+  "label": "GroundLand01",
+  "mesh": "/Game/CliffStudyDK/Surface/GroundLand01.GroundLand01",
+  "triangles": [
+   210530
+  ],
+  "slots": 5,
+  "materials": [
+   "/Game/Gate/Exterior/Materials/M_DI_Finish_Rock.M_DI_Finish_Rock",
+   "/Game/Gate/Exterior/Materials/M_DI_Finish_TerrainWest.M_DI_Finish_TerrainWest",
+   "/Game/Gate/Exterior/Materials/M_DI_Finish_TerrainEast.M_DI_Finish_TerrainEast",
+   "/Game/Gate/Exterior/Materials/M_DI_Finish_TerrainNW.M_DI_Finish_TerrainNW",
+   "/Game/Gate/Exterior/Materials/M_DI_Finish_TerrainShore.M_DI_Finish_TerrainShore"
+  ],
+  "cast_shadow": true,
+  "collision": "BlockAll",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6880) {min: {x: -25200.000000, y: -13900.000000, z: -3800.000000}, max: {x: 27700.001953, y: 25200.001953, z: 14300.000000}, is_valid: True}>"
+ },
+ {
+  "label": "StoneGate00",
+  "mesh": "/Game/Gate/SliceAssets/M_67ac416a51128ee6/Meshes/StoneGate00.StoneGate00",
+  "triangles": [
+   65976
+  ],
+  "slots": 2,
+  "materials": [
+   "/Game/Gate/Exterior/Materials/M_DI_Finish_Terrain.M_DI_Finish_Terrain",
+   "/Game/Gate/Exterior/Materials/M_DI_Finish_Rock.M_DI_Finish_Rock"
+  ],
+  "cast_shadow": true,
+  "collision": "BlockAll",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6F80) {min: {x: 7494.766602, y: -18621.978516, z: 6094.000000}, max: {x: 9536.635742, y: -15712.677734, z: 7364.437988}, is_valid: True}>"
+ },
+ {
+  "label": "PropsTown00",
+  "mesh": "/Game/Gate/SliceAssets/M_6ce1a7d853414a82/Meshes/PropsTown00.PropsTown00",
+  "triangles": [
+   81788
+  ],
+  "slots": 12,
+  "materials": [
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Grass.M_Grass",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Dirt.M_Dirt",
+   "/Game/Gate/Exterior/Materials/M_DI_Cream.M_DI_Cream",
+   "/Game/Gate/Exterior/Materials/M_DI_Ashlar.M_DI_Ashlar",
+   "/Game/Gate/Exterior/Materials/M_DI_Coping.M_DI_Coping",
+   "/Game/Gate/Exterior/Materials/M_DI_Slate.M_DI_Slate",
+   "/Game/Gate/Exterior/Materials/M_DI_SlateLight.M_DI_SlateLight",
+   "/Game/Gate/Exterior/Materials/M_DI_Terracotta.M_DI_Terracotta",
+   "/Game/Gate/Exterior/Materials/M_DI_Brick.M_DI_Brick",
+   "/Game/Gate/Exterior/Materials/M_DI_Oak.M_DI_Oak",
+   "/Game/Gate/Exterior/Materials/M_DI_Eaves.M_DI_Eaves",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Honey.M_Honey"
+  ],
+  "cast_shadow": true,
+  "collision": "BlockAll",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6BC0) {min: {x: -231.717484, y: -15167.736328, z: 7408.899902}, max: {x: 10066.289062, y: 969.049622, z: 9741.806641}, is_valid: True}>"
+ },
+ {
+  "label": "WallsTown00",
+  "mesh": "/Game/Gate/SliceAssets/M_665368d9a0a7136e/Meshes/WallsTown00.WallsTown00",
+  "triangles": [
+   137265
+  ],
+  "slots": 8,
+  "materials": [
+   "/Game/Gate/Exterior/Materials/M_DI_Cream.M_DI_Cream",
+   "/Game/Gate/Exterior/Materials/M_DI_Ashlar.M_DI_Ashlar",
+   "/Game/Gate/Exterior/Materials/M_DI_Stair.M_DI_Stair",
+   "/Game/Gate/Exterior/Materials/M_DI_Masonry.M_DI_Masonry",
+   "/Game/Gate/Exterior/Materials/M_DI_Court.M_DI_Court",
+   "/Game/Gate/Exterior/Materials/M_DI_Limewash.M_DI_Limewash",
+   "/Game/Gate/Exterior/Materials/M_DI_Oak.M_DI_Oak",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Ink.M_Ink"
+  ],
+  "cast_shadow": true,
+  "collision": "BlockAll",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CE186B0) {min: {x: -1389.983398, y: -16900.000000, z: 5200.000000}, max: {x: 10335.370117, y: -4123.119629, z: 8543.099609}, is_valid: True}>"
+ },
+ {
+  "label": "WallsHouses00",
+  "mesh": "/Game/Gate/SliceAssets/M_692f9b45a503ba1a/Meshes/WallsHouses00.WallsHouses00",
+  "triangles": [
+   70364
+  ],
+  "slots": 4,
+  "materials": [
+   "/Game/Gate/Exterior/Materials/M_DI_Cream.M_DI_Cream",
+   "/Game/Gate/Exterior/Materials/M_DI_Coping.M_DI_Coping",
+   "/Game/TownStudyDJ/Materials/M_DJ_Wash.M_DJ_Wash",
+   "/Game/TownStudyDJ/Materials/M_DJ_Heartwood.M_DJ_Heartwood"
+  ],
+  "cast_shadow": true,
+  "collision": "BlockAll",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6200) {min: {x: -1066.000854, y: -15141.961914, z: 7349.500488}, max: {x: 9998.297852, y: -4442.853516, z: 9180.251953}, is_valid: True}>"
+ },
+ {
+  "label": "WallsChurch00",
+  "mesh": "/Game/Gate/ArtAssets/M_18b85811083d117d/Meshes/WallsChurch00.WallsChurch00",
+  "triangles": [
+   148160
+  ],
+  "slots": 15,
+  "materials": [
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Grass.M_Grass",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Dirt.M_Dirt",
+   "/Game/Gate/Exterior/Materials/M_DI_Cream.M_DI_Cream",
+   "/Game/Gate/Exterior/Materials/M_DI_Coping.M_DI_Coping",
+   "/Game/Gate/Exterior/Materials/M_DI_Masonry.M_DI_Masonry",
+   "/Game/Gate/Exterior/Materials/M_DI_Limewash.M_DI_Limewash",
+   "/Game/Gate/Exterior/Materials/M_DI_Slate.M_DI_Slate",
+   "/Game/Gate/Exterior/Materials/M_DI_SlateLight.M_DI_SlateLight",
+   "/Game/Gate/Exterior/Materials/M_DI_Terracotta.M_DI_Terracotta",
+   "/Game/Gate/Exterior/Materials/M_DI_Brick.M_DI_Brick",
+   "/Game/Gate/Exterior/Materials/M_DI_Oak.M_DI_Oak",
+   "/Game/Gate/Exterior/Materials/M_DI_Eaves.M_DI_Eaves",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Ink.M_Ink",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Honey.M_Honey",
+   "/Game/Gate/Exterior/Materials/M_DI_Window.M_DI_Window"
+  ],
+  "cast_shadow": true,
+  "collision": "BlockAll",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6940) {min: {x: 1299.999878, y: -3122.900635, z: 8514.600586}, max: {x: 7904.900391, y: 1105.899658, z: 12166.795898}, is_valid: True}>"
+ },
+ {
+  "label": "WallsAbbey00",
+  "mesh": "/Game/Gate/SliceAssets/M_5f89a42e90802c73/Meshes/WallsAbbey00.WallsAbbey00",
+  "triangles": [
+   360000
+  ],
+  "slots": 4,
+  "materials": [
+   "/Game/Gate/Exterior/Materials/M_DI_Ashlar.M_DI_Ashlar",
+   "/Game/Gate/Exterior/Materials/M_DI_ChurchStone.M_DI_ChurchStone",
+   "/Game/Gate/Exterior/Materials/M_DI_Masonry.M_DI_Masonry",
+   "/Game/Gate/Exterior/Materials/M_DI_ChurchPaving.M_DI_ChurchPaving"
+  ],
+  "cast_shadow": true,
+  "collision": "BlockAll",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6840) {min: {x: 703.999878, y: -3264.500732, z: 6430.000488}, max: {x: 8133.418945, y: 1295.999756, z: 9755.000000}, is_valid: True}>"
+ },
+ {
+  "label": "WallsAbbey01",
+  "mesh": "/Game/Gate/SliceAssets/M_683e6b521cb3dfc2/Meshes/WallsAbbey01.WallsAbbey01",
+  "triangles": [
+   212140
+  ],
+  "slots": 4,
+  "materials": [
+   "/Game/Gate/Exterior/Materials/M_DI_Ashlar.M_DI_Ashlar",
+   "/Game/Gate/Exterior/Materials/M_DI_ChurchStone.M_DI_ChurchStone",
+   "/Game/Gate/Exterior/Materials/M_DI_Masonry.M_DI_Masonry",
+   "/Game/Gate/Exterior/Materials/M_DI_ChurchPaving.M_DI_ChurchPaving"
+  ],
+  "cast_shadow": true,
+  "collision": "BlockAll",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6340) {min: {x: 2223.999756, y: -3296.000488, z: 6200.000000}, max: {x: 8799.000000, y: 567.999512, z: 9417.950195}, is_valid: True}>"
+ },
+ {
+  "label": "WallsFarm00",
+  "mesh": "/Game/Gate/SliceAssets/M_7f65466f7865ba14/Meshes/WallsFarm00.WallsFarm00",
+  "triangles": [
+   61296
+  ],
+  "slots": 14,
+  "materials": [
+   "/Game/Gate/Exterior/Materials/M_DI_Finish_Rock.M_DI_Finish_Rock",
+   "/Game/Gate/Exterior/Materials/M_DI_Cream.M_DI_Cream",
+   "/Game/Gate/Exterior/Materials/M_DI_Coping.M_DI_Coping",
+   "/Game/Gate/Exterior/Materials/M_DI_Limewash.M_DI_Limewash",
+   "/Game/Gate/Exterior/Materials/M_DI_Slate.M_DI_Slate",
+   "/Game/Gate/Exterior/Materials/M_DI_SlateLight.M_DI_SlateLight",
+   "/Game/Gate/Exterior/Materials/M_DI_Terracotta.M_DI_Terracotta",
+   "/Game/Gate/Exterior/Materials/M_DI_Brick.M_DI_Brick",
+   "/Game/Gate/Exterior/Materials/M_DI_Oak.M_DI_Oak",
+   "/Game/Gate/Exterior/Materials/M_DI_Shutters.M_DI_Shutters",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Ink.M_Ink",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Honey.M_Honey",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Iron.M_Iron",
+   "/Game/Gate/Exterior/Materials/M_DI_Window.M_DI_Window"
+  ],
+  "cast_shadow": true,
+  "collision": "BlockAll",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6FC0) {min: {x: -17995.001953, y: -19630.166016, z: 5093.000000}, max: {x: 5192.112793, y: -12034.929688, z: 8333.943359}, is_valid: True}>"
+ },
+ {
+  "label": "StoneCliffs00",
+  "mesh": "/Game/CliffStudyDK/Toe/StoneCliffs00.StoneCliffs00",
+  "triangles": [
+   195890
+  ],
+  "slots": 2,
+  "materials": [
+   "/Game/Gate/Exterior/Materials/M_DI_Finish_Rock.M_DI_Finish_Rock",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Grass.M_Grass"
+  ],
+  "cast_shadow": true,
+  "collision": "BlockAll",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6D80) {min: {x: -20957.255859, y: -39192.710938, z: -1328.738770}, max: {x: 22938.070312, y: 25151.119141, z: 23729.931641}, is_valid: True}>"
+ },
+ {
+  "label": "WaterSea00",
+  "mesh": "/Game/Gate/SliceAssets/M_8a4cf06da86c3586/Meshes/WaterSea00.WaterSea00",
+  "triangles": [
+   2
+  ],
+  "slots": 1,
+  "materials": [
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Sea.M_Sea"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED69C0) {min: {x: -450000.031250, y: -450000.031250, z: 0.000000}, max: {x: 450000.031250, y: 450000.031250, z: 0.000000}, is_valid: True}>"
+ },
+ {
+  "label": "WaterStreams00",
+  "mesh": "/Game/Gate/SliceAssets/M_3da0bcfad60a2514/Meshes/WaterStreams00.WaterStreams00",
+  "triangles": [
+   55064
+  ],
+  "slots": 6,
+  "materials": [
+   "/Game/Gate/Exterior/Materials/M_DI_Finish_Rock.M_DI_Finish_Rock",
+   "/Game/Gate/Exterior/Materials/M_DI_Cream.M_DI_Cream",
+   "/Game/Gate/Exterior/Materials/M_DI_Coping.M_DI_Coping",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_River.M_River",
+   "/Game/Gate/Exterior/Materials/M_DI_Foam.M_DI_Foam",
+   "/Game/Gate/Exterior/Materials/M_DI_Spray.M_DI_Spray"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED65C0) {min: {x: -11900.001953, y: -28300.001953, z: -70.000000}, max: {x: 18099.998047, y: -10916.259766, z: 9600.000000}, is_valid: True}>"
+ },
+ {
+  "label": "DecoCourts00",
+  "mesh": "/Game/Gate/SliceAssets/M_52b7968b30b1b795/Meshes/DecoCourts00.DecoCourts00",
+  "triangles": [
+   135772
+  ],
+  "slots": 9,
+  "materials": [
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Dirt.M_Dirt",
+   "/Game/Gate/Exterior/Materials/M_DI_Cream.M_DI_Cream",
+   "/Game/Gate/Exterior/Materials/M_DI_Ashlar.M_DI_Ashlar",
+   "/Game/Gate/Exterior/Materials/M_DI_Stair.M_DI_Stair",
+   "/Game/Gate/Exterior/Materials/M_DI_Oak.M_DI_Oak",
+   "/Game/Gate/Exterior/Materials/M_DI_Eaves.M_DI_Eaves",
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_Lantern.M_Lantern",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Honey.M_Honey",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Iron.M_Iron"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED64C0) {min: {x: -297.960724, y: -15166.153320, z: 7405.699707}, max: {x: 10065.121094, y: 1068.999390, z: 9721.879883}, is_valid: True}>"
+ },
+ {
+  "label": "DecoRoof00",
+  "mesh": "/Game/Gate/SliceAssets/M_ef77416439deb88b/Meshes/DecoRoof00.DecoRoof00",
+  "triangles": [
+   360000
+  ],
+  "slots": 8,
+  "materials": [
+   "/Game/Gate/Exterior/Materials/M_DI_Cream.M_DI_Cream",
+   "/Game/Gate/Exterior/Materials/M_DI_Coping.M_DI_Coping",
+   "/Game/Gate/Exterior/Materials/M_DI_Limewash.M_DI_Limewash",
+   "/Game/Gate/Exterior/Materials/M_DI_Slate.M_DI_Slate",
+   "/Game/Gate/Exterior/Materials/M_DI_SlateLight.M_DI_SlateLight",
+   "/Game/Gate/Exterior/Materials/M_DI_Terracotta.M_DI_Terracotta",
+   "/Game/Gate/Exterior/Materials/M_DI_Brick.M_DI_Brick",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Ink.M_Ink"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6940) {min: {x: 1711.854004, y: -15157.834961, z: 7797.463379}, max: {x: 10023.077148, y: -7882.686523, z: 8676.635742}, is_valid: True}>"
+ },
+ {
+  "label": "DecoRoof01",
+  "mesh": "/Game/Gate/SliceAssets/M_5731d1b32efabcad/Meshes/DecoRoof01.DecoRoof01",
+  "triangles": [
+   197392
+  ],
+  "slots": 8,
+  "materials": [
+   "/Game/Gate/Exterior/Materials/M_DI_Cream.M_DI_Cream",
+   "/Game/Gate/Exterior/Materials/M_DI_Coping.M_DI_Coping",
+   "/Game/Gate/Exterior/Materials/M_DI_Limewash.M_DI_Limewash",
+   "/Game/Gate/Exterior/Materials/M_DI_Slate.M_DI_Slate",
+   "/Game/Gate/Exterior/Materials/M_DI_SlateLight.M_DI_SlateLight",
+   "/Game/Gate/Exterior/Materials/M_DI_Terracotta.M_DI_Terracotta",
+   "/Game/Gate/Exterior/Materials/M_DI_Brick.M_DI_Brick",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Ink.M_Ink"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6280) {min: {x: -1088.446899, y: -14658.525391, z: 7797.462402}, max: {x: 6834.334961, y: -4418.607910, z: 9274.546875}, is_valid: True}>"
+ },
+ {
+  "label": "DecoHouses00",
+  "mesh": "/Game/Gate/ArtAssets/M_293b8fbb21557a93/Meshes/DecoHouses00.DecoHouses00",
+  "triangles": [
+   360000
+  ],
+  "slots": 18,
+  "materials": [
+   "/Game/Gate/Exterior/Materials/M_DI_Coping.M_DI_Coping",
+   "/Game/Gate/Exterior/Materials/M_DI_Terracotta.M_DI_Terracotta",
+   "/Game/Gate/Exterior/Materials/M_DI_Brick.M_DI_Brick",
+   "/Game/TownStudyDJ/Materials/M_DJ_Heartwood.M_DJ_Heartwood",
+   "/Game/Gate/Exterior/Materials/M_DI_Eaves.M_DI_Eaves",
+   "/Game/Gate/Exterior/Materials/M_DI_Shutters.M_DI_Shutters",
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_Lantern.M_Lantern",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Ink.M_Ink",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Honey.M_Honey",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Iron.M_Iron",
+   "/Game/TownStudyDJ/Materials/M_DJ_Casement.M_DJ_Casement",
+   "/Game/Gate/ArtAssets/Look_57f79778f9bf/Materials/M_Garden01.M_Garden01",
+   "/Game/Gate/ArtAssets/Look_57f79778f9bf/Materials/M_Garden02.M_Garden02",
+   "/Game/Gate/ArtAssets/Look_57f79778f9bf/Materials/M_Garden03.M_Garden03",
+   "/Game/Gate/ArtAssets/Look_57f79778f9bf/Materials/M_Blossom01.M_Blossom01",
+   "/Game/Gate/ArtAssets/Look_57f79778f9bf/Materials/M_Blossom02.M_Blossom02",
+   "/Game/Gate/ArtAssets/Look_57f79778f9bf/Materials/M_Blossom03.M_Blossom03",
+   "/Game/Gate/ArtAssets/Look_57f79778f9bf/Materials/M_Blossom04.M_Blossom04"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6700) {min: {x: 5144.399902, y: -15142.707031, z: 7399.750000}, max: {x: 9991.457031, y: -7928.277344, z: 8491.965820}, is_valid: True}>"
+ },
+ {
+  "label": "DecoHouses01",
+  "mesh": "/Game/Gate/ArtAssets/M_28edec2f8733bd42/Meshes/DecoHouses01.DecoHouses01",
+  "triangles": [
+   360000
+  ],
+  "slots": 18,
+  "materials": [
+   "/Game/Gate/Exterior/Materials/M_DI_Coping.M_DI_Coping",
+   "/Game/Gate/Exterior/Materials/M_DI_Terracotta.M_DI_Terracotta",
+   "/Game/Gate/Exterior/Materials/M_DI_Brick.M_DI_Brick",
+   "/Game/TownStudyDJ/Materials/M_DJ_Heartwood.M_DJ_Heartwood",
+   "/Game/Gate/Exterior/Materials/M_DI_Eaves.M_DI_Eaves",
+   "/Game/Gate/Exterior/Materials/M_DI_Shutters.M_DI_Shutters",
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_Lantern.M_Lantern",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Ink.M_Ink",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Honey.M_Honey",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Iron.M_Iron",
+   "/Game/TownStudyDJ/Materials/M_DJ_Casement.M_DJ_Casement",
+   "/Game/Gate/ArtAssets/Look_57f79778f9bf/Materials/M_Garden01.M_Garden01",
+   "/Game/Gate/ArtAssets/Look_57f79778f9bf/Materials/M_Garden02.M_Garden02",
+   "/Game/Gate/ArtAssets/Look_57f79778f9bf/Materials/M_Garden03.M_Garden03",
+   "/Game/Gate/ArtAssets/Look_57f79778f9bf/Materials/M_Blossom01.M_Blossom01",
+   "/Game/Gate/ArtAssets/Look_57f79778f9bf/Materials/M_Blossom02.M_Blossom02",
+   "/Game/Gate/ArtAssets/Look_57f79778f9bf/Materials/M_Blossom03.M_Blossom03",
+   "/Game/Gate/ArtAssets/Look_57f79778f9bf/Materials/M_Blossom04.M_Blossom04"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED69C0) {min: {x: -1079.074707, y: -14648.671875, z: 7399.750000}, max: {x: 6855.598633, y: -7917.625977, z: 8558.500000}, is_valid: True}>"
+ },
+ {
+  "label": "DecoHouses02",
+  "mesh": "/Game/Gate/ArtAssets/M_1d8bce28e697acbb/Meshes/DecoHouses02.DecoHouses02",
+  "triangles": [
+   184243
+  ],
+  "slots": 18,
+  "materials": [
+   "/Game/Gate/Exterior/Materials/M_DI_Coping.M_DI_Coping",
+   "/Game/Gate/Exterior/Materials/M_DI_Terracotta.M_DI_Terracotta",
+   "/Game/Gate/Exterior/Materials/M_DI_Brick.M_DI_Brick",
+   "/Game/TownStudyDJ/Materials/M_DJ_Heartwood.M_DJ_Heartwood",
+   "/Game/Gate/Exterior/Materials/M_DI_Eaves.M_DI_Eaves",
+   "/Game/Gate/Exterior/Materials/M_DI_Shutters.M_DI_Shutters",
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_Lantern.M_Lantern",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Ink.M_Ink",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Honey.M_Honey",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Iron.M_Iron",
+   "/Game/TownStudyDJ/Materials/M_DJ_Casement.M_DJ_Casement",
+   "/Game/Gate/ArtAssets/Look_57f79778f9bf/Materials/M_Garden01.M_Garden01",
+   "/Game/Gate/ArtAssets/Look_57f79778f9bf/Materials/M_Garden02.M_Garden02",
+   "/Game/Gate/ArtAssets/Look_57f79778f9bf/Materials/M_Garden03.M_Garden03",
+   "/Game/Gate/ArtAssets/Look_57f79778f9bf/Materials/M_Blossom01.M_Blossom01",
+   "/Game/Gate/ArtAssets/Look_57f79778f9bf/Materials/M_Blossom02.M_Blossom02",
+   "/Game/Gate/ArtAssets/Look_57f79778f9bf/Materials/M_Blossom03.M_Blossom03",
+   "/Game/Gate/ArtAssets/Look_57f79778f9bf/Materials/M_Blossom04.M_Blossom04"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6340) {min: {x: -1079.074707, y: -12858.875000, z: 7505.749512}, max: {x: 3800.769043, y: -4441.552734, z: 9038.500000}, is_valid: True}>"
+ },
+ {
+  "label": "FoliageRoad00",
+  "mesh": "/Game/Gate/SliceAssets/M_b5a32c571215fa91/Meshes/FoliageRoad00.FoliageRoad00",
+  "triangles": [
+   360000
+  ],
+  "slots": 1,
+  "materials": [
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_Leaves.M_Leaves"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6980) {min: {x: 6949.419922, y: -33906.152344, z: 3688.776855}, max: {x: 14814.479492, y: -15687.065430, z: 7428.030273}, is_valid: True}>"
+ },
+ {
+  "label": "FoliageRoad01",
+  "mesh": "/Game/Gate/SliceAssets/M_9170d215f3cd1c12/Meshes/FoliageRoad01.FoliageRoad01",
+  "triangles": [
+   360000
+  ],
+  "slots": 1,
+  "materials": [
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_Leaves.M_Leaves"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6AC0) {min: {x: 7898.177246, y: -40273.855469, z: 2277.461914}, max: {x: 18793.683594, y: 21138.736328, z: 9535.297852}, is_valid: True}>"
+ },
+ {
+  "label": "FoliageRoad02",
+  "mesh": "/Game/Gate/SliceAssets/M_05353379a0ee9146/Meshes/FoliageRoad02.FoliageRoad02",
+  "triangles": [
+   360000
+  ],
+  "slots": 1,
+  "materials": [
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_Leaves.M_Leaves"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6600) {min: {x: -15422.581055, y: -16325.331055, z: 5935.246094}, max: {x: 8221.110352, y: 20032.326172, z: 8207.542969}, is_valid: True}>"
+ },
+ {
+  "label": "FoliageRoad03",
+  "mesh": "/Game/Gate/SliceAssets/M_2748bc40c7876fda/Meshes/FoliageRoad03.FoliageRoad03",
+  "triangles": [
+   360000
+  ],
+  "slots": 1,
+  "materials": [
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_Leaves.M_Leaves"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6640) {min: {x: -17032.789062, y: -40197.726562, z: 760.668274}, max: {x: 20353.509766, y: 21071.718750, z: 13587.608398}, is_valid: True}>"
+ },
+ {
+  "label": "FoliageRoad04",
+  "mesh": "/Game/Gate/SliceAssets/M_fe963f9e3e7c2dad/Meshes/FoliageRoad04.FoliageRoad04",
+  "triangles": [
+   227391
+  ],
+  "slots": 1,
+  "materials": [
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_Leaves.M_Leaves"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED66C0) {min: {x: -15227.225586, y: -26518.253906, z: 2795.728027}, max: {x: 18462.316406, y: 20933.523438, z: 9537.432617}, is_valid: True}>"
+ },
+ {
+  "label": "FoliageMeadow00",
+  "mesh": "/Game/Gate/SliceAssets/M_c19281879738b497/Meshes/FoliageMeadow00.FoliageMeadow00",
+  "triangles": [
+   360000
+  ],
+  "slots": 1,
+  "materials": [
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_Leaves.M_Leaves"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6AC0) {min: {x: -12505.883789, y: -9652.875000, z: 5997.432129}, max: {x: -3291.081299, y: 508.254608, z: 8326.526367}, is_valid: True}>"
+ },
+ {
+  "label": "FoliageMeadow01",
+  "mesh": "/Game/Gate/SliceAssets/M_b6fd7f4be14217c8/Meshes/FoliageMeadow01.FoliageMeadow01",
+  "triangles": [
+   220690
+  ],
+  "slots": 1,
+  "materials": [
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_Leaves.M_Leaves"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED66C0) {min: {x: -12509.472656, y: -9658.081055, z: 6150.879883}, max: {x: -3295.732178, y: -1175.935059, z: 8309.134766}, is_valid: True}>"
+ },
+ {
+  "label": "FoliageTree00",
+  "mesh": "/Game/CliffStudyDK/Green/FoliageTree00.FoliageTree00",
+  "triangles": [
+   356048
+  ],
+  "slots": 1,
+  "materials": [
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_Leaves.M_Leaves"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6200) {min: {x: -19701.583984, y: -37664.664062, z: 579.197754}, max: {x: 20015.791016, y: 20937.644531, z: 20023.099609}, is_valid: True}>"
+ },
+ {
+  "label": "FoliageTree01",
+  "mesh": "/Game/Gate/SliceAssets/M_36c76f5aa5066cd5/Meshes/FoliageTree01.FoliageTree01",
+  "triangles": [
+   360000
+  ],
+  "slots": 1,
+  "materials": [
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_Leaves.M_Leaves"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6440) {min: {x: -16682.746094, y: -23878.404297, z: 629.546448}, max: {x: 22610.388672, y: 24420.140625, z: 9864.266602}, is_valid: True}>"
+ },
+ {
+  "label": "FoliageTree02",
+  "mesh": "/Game/Gate/SliceAssets/M_3bc592ae6ba50fd8/Meshes/FoliageTree02.FoliageTree02",
+  "triangles": [
+   32715
+  ],
+  "slots": 1,
+  "materials": [
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_Leaves.M_Leaves"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6980) {min: {x: -5965.835449, y: -7103.013184, z: 3035.825439}, max: {x: 11193.229492, y: 16133.386719, z: 9228.318359}, is_valid: True}>"
+ },
+ {
+  "label": "FoliageWild00",
+  "mesh": "/Game/CliffStudyDK/Green/FoliageWild00.FoliageWild00",
+  "triangles": [
+   351360
+  ],
+  "slots": 1,
+  "materials": [
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_Leaves.M_Leaves"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6C80) {min: {x: -17667.007812, y: -27913.115234, z: 2426.120850}, max: {x: 11928.213867, y: 64.485428, z: 16172.637695}, is_valid: True}>"
+ },
+ {
+  "label": "FoliageWild01",
+  "mesh": "/Game/Gate/SliceAssets/M_2831b49295a2e249/Meshes/FoliageWild01.FoliageWild01",
+  "triangles": [
+   360000
+  ],
+  "slots": 1,
+  "materials": [
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_Leaves.M_Leaves"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6940) {min: {x: -19106.576172, y: -28416.908203, z: 1186.587524}, max: {x: 16510.804688, y: 9944.446289, z: 16153.249023}, is_valid: True}>"
+ },
+ {
+  "label": "FoliageWild02",
+  "mesh": "/Game/Gate/SliceAssets/M_9e4645d18cfb5a85/Meshes/FoliageWild02.FoliageWild02",
+  "triangles": [
+   27176
+  ],
+  "slots": 1,
+  "materials": [
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_Leaves.M_Leaves"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6800) {min: {x: -17000.001953, y: -26158.882812, z: 5983.247070}, max: {x: -2256.861084, y: -7540.584961, z: 13678.415039}, is_valid: True}>"
+ },
+ {
+  "label": "FoliageGardens00",
+  "mesh": "/Game/TownStudyDJ/Strip/FoliageGardens00.FoliageGardens00",
+  "triangles": [
+   342704
+  ],
+  "slots": 1,
+  "materials": [
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_Leaves.M_Leaves"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED66C0) {min: {x: 947.016602, y: -3283.035400, z: 8124.031738}, max: {x: 8800.786133, y: 1225.952881, z: 10000.173828}, is_valid: True}>"
+ },
+ {
+  "label": "FoliageGardens01",
+  "mesh": "/Game/CliffStudyDK/TrimGreen/FoliageGardens01.FoliageGardens01",
+  "triangles": [
+   313359
+  ],
+  "slots": 1,
+  "materials": [
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_Leaves.M_Leaves"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6AC0) {min: {x: -336.295715, y: -15170.078125, z: 7443.158203}, max: {x: 10048.145508, y: 1318.256592, z: 9123.896484}, is_valid: True}>"
+ },
+ {
+  "label": "FoliageGardens02",
+  "mesh": "/Game/Gate/SliceAssets/M_312f5eec34549ec2/Meshes/FoliageGardens02.FoliageGardens02",
+  "triangles": [
+   235124
+  ],
+  "slots": 1,
+  "materials": [
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_Leaves.M_Leaves"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6980) {min: {x: 1320.902222, y: -15594.805664, z: 6799.936523}, max: {x: 10324.301758, y: -5454.756836, z: 8400.448242}, is_valid: True}>"
+ },
+ {
+  "label": "DecoFront00",
+  "mesh": "/Game/Gate/ArtAssets/M_bbd28d6717236cc6/Meshes/DecoFront00.DecoFront00",
+  "triangles": [
+   85516
+  ],
+  "slots": 4,
+  "materials": [
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_DHTrim.M_DHTrim",
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_DHWood.M_DHWood",
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_DHStone.M_DHStone",
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_DHMetal.M_DHMetal"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6440) {min: {x: -1088.100830, y: -15155.672852, z: 7423.349609}, max: {x: 10022.603516, y: -4419.056152, z: 9218.099609}, is_valid: True}>"
+ },
+ {
+  "label": "Market00",
+  "mesh": "/Game/Gate/ArtAssets/M_004fd62a66451717/Meshes/Market00.Market00",
+  "triangles": [
+   15452
+  ],
+  "slots": 3,
+  "materials": [
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_DHTrim.M_DHTrim",
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_DHWood.M_DHWood",
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_DHMetal.M_DHMetal"
+  ],
+  "cast_shadow": true,
+  "collision": "BlockAll",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6640) {min: {x: 4747.696289, y: -13291.663086, z: 7407.818359}, max: {x: 8692.592773, y: -10712.000977, z: 7696.944336}, is_valid: True}>"
+ },
+ {
+  "label": "DecoFruit00",
+  "mesh": "/Game/Gate/ArtAssets/M_32a3bb8bca72d797/Meshes/DecoFruit00.DecoFruit00",
+  "triangles": [
+   48410
+  ],
+  "slots": 3,
+  "materials": [
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_DHTrim.M_DHTrim",
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_DHWood.M_DHWood",
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_DHMetal.M_DHMetal"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6700) {min: {x: 4741.843262, y: -13284.313477, z: 7408.500000}, max: {x: 8493.256836, y: -10717.000000, z: 7702.886719}, is_valid: True}>"
+ },
+ {
+  "label": "DecoGrove00",
+  "mesh": "/Game/TownStudyDJ/Strip/DecoGrove00.DecoGrove00",
+  "triangles": [
+   156000
+  ],
+  "slots": 1,
+  "materials": [
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_DHLeaf.M_DHLeaf"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6040) {min: {x: -365.645111, y: -15169.118164, z: 7449.710938}, max: {x: 10055.803711, y: 763.636230, z: 9990.936523}, is_valid: True}>"
+ },
+ {
+  "label": "DecoGrove01",
+  "mesh": "/Game/Gate/ArtAssets/M_0f59fb7a3c87009d/Meshes/DecoGrove01.DecoGrove01",
+  "triangles": [
+   80134
+  ],
+  "slots": 1,
+  "materials": [
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_DHLeaf.M_DHLeaf"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED69C0) {min: {x: -1090.693726, y: -14661.888672, z: 7449.111816}, max: {x: 8440.885742, y: -4459.373047, z: 8576.912109}, is_valid: True}>"
+ },
+ {
+  "label": "AddedStone00",
+  "mesh": "/Game/Gate/ArtAssets/M_d5086def8ce4cc16/Meshes/AddedStone00.AddedStone00",
+  "triangles": [
+   130496
+  ],
+  "slots": 3,
+  "materials": [
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_DHStone.M_DHStone",
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_DHMetal.M_DHMetal",
+   "/Game/Gate/ArtAssets/Look_57f79778f9bf/Materials/M_DHGlow.M_DHGlow"
+  ],
+  "cast_shadow": true,
+  "collision": "BlockAll",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6C40) {min: {x: 87.049316, y: -16898.849609, z: 6325.000000}, max: {x: 9149.898438, y: 1238.449707, z: 9760.600586}, is_valid: True}>"
+ },
+ {
+  "label": "DecoRiser00",
+  "mesh": "/Game/Gate/ArtAssets/M_b584275f8a62a928/Meshes/DecoRiser00.DecoRiser00",
+  "triangles": [
+   5788
+  ],
+  "slots": 1,
+  "materials": [
+   "/Game/Gate/ArtAssets/Look_126a2b4166bc/Materials/M_DHStone.M_DHStone"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6E40) {min: {x: 2387.249512, y: -4600.700195, z: 8400.099609}, max: {x: 6001.050293, y: -708.600403, z: 9607.599609}, is_valid: True}>"
+ },
+ {
+  "label": "DIAbutment",
+  "mesh": "/Game/Gate/Exterior/Bridge/DIAbutment.DIAbutment",
+  "triangles": [
+   12474
+  ],
+  "slots": 5,
+  "materials": [
+   "/Game/Gate/Exterior/Materials/M_DI_Finish_Rock.M_DI_Finish_Rock",
+   "/Game/Gate/Exterior/Materials/M_DI_Ashlar.M_DI_Ashlar",
+   "/Game/Gate/Exterior/Materials/M_DI_Masonry.M_DI_Masonry",
+   "/Game/Gate/Exterior/Materials/M_DI_Coping.M_DI_Coping",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Grass.M_Grass"
+  ],
+  "cast_shadow": true,
+  "collision": "BlockAll",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6940) {min: {x: 2006.835205, y: -4103.729980, z: 6279.867676}, max: {x: 3604.595703, y: -3244.362061, z: 7644.453613}, is_valid: True}>"
+ },
+ {
+  "label": "DICascade",
+  "mesh": "/Game/Gate/Exterior/Outdoors/DICascade.DICascade",
+  "triangles": [
+   37956
+  ],
+  "slots": 5,
+  "materials": [
+   "/Game/Gate/Exterior/Materials/M_DI_Finish_Rock.M_DI_Finish_Rock",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Grass.M_Grass",
+   "/Game/Gate/Exterior/Materials/M_DI_Foam.M_DI_Foam",
+   "/Game/Gate/Exterior/Materials/M_DI_Spray.M_DI_Spray",
+   "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_River.M_River"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6040) {min: {x: -12803.389648, y: -24574.916016, z: 3219.574707}, max: {x: -3285.668701, y: -18160.787109, z: 9641.248047}, is_valid: True}>"
+ },
+ {
+  "label": "DICanopy",
+  "mesh": "/Game/TownStudyDJ/Strip/DICanopy.DICanopy",
+  "triangles": [
+   48648
+  ],
+  "slots": 5,
+  "materials": [
+   "/Game/Gate/Exterior/Materials/M_DI_LeafDeep.M_DI_LeafDeep",
+   "/Game/Gate/Exterior/Materials/M_DI_LeafMid.M_DI_LeafMid",
+   "/Game/Gate/Exterior/Materials/M_DI_LeafLight.M_DI_LeafLight",
+   "/Game/Gate/Exterior/Materials/M_DI_LeafSun.M_DI_LeafSun",
+   "/Game/Gate/Exterior/Materials/M_DI_Branch.M_DI_Branch"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6CC0) {min: {x: -5666.687500, y: -29172.832031, z: 3888.262451}, max: {x: 11388.794922, y: 807.838562, z: 9929.000977}, is_valid: True}>"
+ },
+ {
+  "label": "DJJoinery",
+  "mesh": "/Game/TownStudyDJ/Joinery/DJJoinery.DJJoinery",
+  "triangles": [
+   23068
+  ],
+  "slots": 8,
+  "materials": [
+   "/Game/Gate/Exterior/Materials/M_DI_Ashlar.M_DI_Ashlar",
+   "/Game/Gate/Exterior/Materials/M_DI_Coping.M_DI_Coping",
+   "/Game/TownStudyDJ/Materials/M_DJ_Iron.M_DJ_Iron",
+   "/Game/TownStudyDJ/Materials/M_DJ_Bronze.M_DJ_Bronze",
+   "/Game/TownStudyDJ/Materials/M_DJ_Brass.M_DJ_Brass",
+   "/Game/TownStudyDJ/Materials/M_DJ_Heartwood.M_DJ_Heartwood",
+   "/Game/Gate/Exterior/Materials/M_DI_Eaves.M_DI_Eaves",
+   "/Game/TownStudyDJ/Materials/M_DJ_Copper.M_DJ_Copper"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CE18E30) {min: {x: 5209.885742, y: -14008.742188, z: 7406.400391}, max: {x: 8889.382812, y: -9169.125977, z: 8181.392578}, is_valid: True}>"
+ },
+ {
+  "label": "DJSetts",
+  "mesh": "/Game/TownStudyDJ/Setts/DJSetts.DJSetts",
+  "triangles": [
+   31152
+  ],
+  "slots": 1,
+  "materials": [
+   "/Game/TownStudyDJ/Materials/M_DJ_OldStone.M_DJ_OldStone"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6600) {min: {x: 5189.614746, y: -14092.740234, z: 7407.743164}, max: {x: 8946.411133, y: -9969.946289, z: 7415.987305}, is_valid: True}>"
+ },
+ {
+  "label": "DJLinden0",
+  "mesh": "/Game/TownStudyDJ/Trees/DJLinden.DJLinden",
+  "triangles": [
+   14018,
+   2486
+  ],
+  "slots": 2,
+  "materials": [
+   "/Game/TownStudyDJ/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+   "/Game/TownStudyDJ/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6E40) {min: {x: -471.472549, y: -428.322083, z: -16.651489}, max: {x: 463.527817, y: 509.157562, z: 1089.432983}, is_valid: True}>"
+ },
+ {
+  "label": "DJCypress1",
+  "mesh": "/Game/TownStudyDJ/Trees/DJCypress.DJCypress",
+  "triangles": [
+   2632,
+   382
+  ],
+  "slots": 2,
+  "materials": [
+   "/Game/TownStudyDJ/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+   "/Game/TownStudyDJ/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6540) {min: {x: -92.671150, y: -95.129860, z: -13.318041}, max: {x: 97.796684, y: 103.384270, z: 649.137756}, is_valid: True}>"
+ },
+ {
+  "label": "DJCypress2",
+  "mesh": "/Game/TownStudyDJ/Trees/DJCypress.DJCypress",
+  "triangles": [
+   2632,
+   382
+  ],
+  "slots": 2,
+  "materials": [
+   "/Game/TownStudyDJ/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+   "/Game/TownStudyDJ/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6CC0) {min: {x: -92.671150, y: -95.129860, z: -13.318041}, max: {x: 97.796684, y: 103.384270, z: 649.137756}, is_valid: True}>"
+ },
+ {
+  "label": "DJCypress3",
+  "mesh": "/Game/TownStudyDJ/Trees/DJCypress.DJCypress",
+  "triangles": [
+   2632,
+   382
+  ],
+  "slots": 2,
+  "materials": [
+   "/Game/TownStudyDJ/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+   "/Game/TownStudyDJ/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED64C0) {min: {x: -92.671150, y: -95.129860, z: -13.318041}, max: {x: 97.796684, y: 103.384270, z: 649.137756}, is_valid: True}>"
+ },
+ {
+  "label": "DJCypress4",
+  "mesh": "/Game/TownStudyDJ/Trees/DJCypress.DJCypress",
+  "triangles": [
+   2632,
+   382
+  ],
+  "slots": 2,
+  "materials": [
+   "/Game/TownStudyDJ/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+   "/Game/TownStudyDJ/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6480) {min: {x: -92.671150, y: -95.129860, z: -13.318041}, max: {x: 97.796684, y: 103.384270, z: 649.137756}, is_valid: True}>"
+ },
+ {
+  "label": "DJCypress5",
+  "mesh": "/Game/TownStudyDJ/Trees/DJCypress.DJCypress",
+  "triangles": [
+   2632,
+   382
+  ],
+  "slots": 2,
+  "materials": [
+   "/Game/TownStudyDJ/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+   "/Game/TownStudyDJ/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6840) {min: {x: -92.671150, y: -95.129860, z: -13.318041}, max: {x: 97.796684, y: 103.384270, z: 649.137756}, is_valid: True}>"
+ },
+ {
+  "label": "DJCypress6",
+  "mesh": "/Game/TownStudyDJ/Trees/DJCypress.DJCypress",
+  "triangles": [
+   2632,
+   382
+  ],
+  "slots": 2,
+  "materials": [
+   "/Game/TownStudyDJ/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+   "/Game/TownStudyDJ/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6AC0) {min: {x: -92.671150, y: -95.129860, z: -13.318041}, max: {x: 97.796684, y: 103.384270, z: 649.137756}, is_valid: True}>"
+ },
+ {
+  "label": "DJLinden7",
+  "mesh": "/Game/TownStudyDJ/Trees/DJLinden.DJLinden",
+  "triangles": [
+   14018,
+   2486
+  ],
+  "slots": 2,
+  "materials": [
+   "/Game/TownStudyDJ/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+   "/Game/TownStudyDJ/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6D80) {min: {x: -471.472549, y: -428.322083, z: -16.651489}, max: {x: 463.527817, y: 509.157562, z: 1089.432983}, is_valid: True}>"
+ },
+ {
+  "label": "DJCypress8",
+  "mesh": "/Game/TownStudyDJ/Trees/DJCypress.DJCypress",
+  "triangles": [
+   2632,
+   382
+  ],
+  "slots": 2,
+  "materials": [
+   "/Game/TownStudyDJ/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+   "/Game/TownStudyDJ/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6D00) {min: {x: -92.671150, y: -95.129860, z: -13.318041}, max: {x: 97.796684, y: 103.384270, z: 649.137756}, is_valid: True}>"
+ },
+ {
+  "label": "DJCypress9",
+  "mesh": "/Game/TownStudyDJ/Trees/DJCypress.DJCypress",
+  "triangles": [
+   2632,
+   382
+  ],
+  "slots": 2,
+  "materials": [
+   "/Game/TownStudyDJ/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+   "/Game/TownStudyDJ/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6AC0) {min: {x: -92.671150, y: -95.129860, z: -13.318041}, max: {x: 97.796684, y: 103.384270, z: 649.137756}, is_valid: True}>"
+ },
+ {
+  "label": "DJCypress10",
+  "mesh": "/Game/TownStudyDJ/Trees/DJCypress.DJCypress",
+  "triangles": [
+   2632,
+   382
+  ],
+  "slots": 2,
+  "materials": [
+   "/Game/TownStudyDJ/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+   "/Game/TownStudyDJ/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6B00) {min: {x: -92.671150, y: -95.129860, z: -13.318041}, max: {x: 97.796684, y: 103.384270, z: 649.137756}, is_valid: True}>"
+ },
+ {
+  "label": "DJCypress11",
+  "mesh": "/Game/TownStudyDJ/Trees/DJCypress.DJCypress",
+  "triangles": [
+   2632,
+   382
+  ],
+  "slots": 2,
+  "materials": [
+   "/Game/TownStudyDJ/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+   "/Game/TownStudyDJ/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6480) {min: {x: -92.671150, y: -95.129860, z: -13.318041}, max: {x: 97.796684, y: 103.384270, z: 649.137756}, is_valid: True}>"
+ },
+ {
+  "label": "DJCypress12",
+  "mesh": "/Game/TownStudyDJ/Trees/DJCypress.DJCypress",
+  "triangles": [
+   2632,
+   382
+  ],
+  "slots": 2,
+  "materials": [
+   "/Game/TownStudyDJ/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+   "/Game/TownStudyDJ/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6340) {min: {x: -92.671150, y: -95.129860, z: -13.318041}, max: {x: 97.796684, y: 103.384270, z: 649.137756}, is_valid: True}>"
+ },
+ {
+  "label": "DJCypress13",
+  "mesh": "/Game/TownStudyDJ/Trees/DJCypress.DJCypress",
+  "triangles": [
+   2632,
+   382
+  ],
+  "slots": 2,
+  "materials": [
+   "/Game/TownStudyDJ/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+   "/Game/TownStudyDJ/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6CC0) {min: {x: -92.671150, y: -95.129860, z: -13.318041}, max: {x: 97.796684, y: 103.384270, z: 649.137756}, is_valid: True}>"
+ },
+ {
+  "label": "DJCypress14",
+  "mesh": "/Game/TownStudyDJ/Trees/DJCypress.DJCypress",
+  "triangles": [
+   2632,
+   382
+  ],
+  "slots": 2,
+  "materials": [
+   "/Game/TownStudyDJ/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+   "/Game/TownStudyDJ/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED63C0) {min: {x: -92.671150, y: -95.129860, z: -13.318041}, max: {x: 97.796684, y: 103.384270, z: 649.137756}, is_valid: True}>"
+ },
+ {
+  "label": "DJBox0",
+  "mesh": "/Game/TownStudyDJ/Trees/DJBox.DJBox",
+  "triangles": [
+   748,
+   306
+  ],
+  "slots": 2,
+  "materials": [
+   "/Game/TownStudyDJ/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+   "/Game/TownStudyDJ/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6FC0) {min: {x: -65.313416, y: -61.145885, z: -5.500000}, max: {x: 75.647377, y: 52.600311, z: 58.669800}, is_valid: True}>"
+ },
+ {
+  "label": "DJBox1",
+  "mesh": "/Game/TownStudyDJ/Trees/DJBox.DJBox",
+  "triangles": [
+   748,
+   306
+  ],
+  "slots": 2,
+  "materials": [
+   "/Game/TownStudyDJ/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+   "/Game/TownStudyDJ/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6D00) {min: {x: -65.313416, y: -61.145885, z: -5.500000}, max: {x: 75.647377, y: 52.600311, z: 58.669800}, is_valid: True}>"
+ },
+ {
+  "label": "DJBox2",
+  "mesh": "/Game/TownStudyDJ/Trees/DJBox.DJBox",
+  "triangles": [
+   748,
+   306
+  ],
+  "slots": 2,
+  "materials": [
+   "/Game/TownStudyDJ/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+   "/Game/TownStudyDJ/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6BC0) {min: {x: -65.313416, y: -61.145885, z: -5.500000}, max: {x: 75.647377, y: 52.600311, z: 58.669800}, is_valid: True}>"
+ },
+ {
+  "label": "DJBox3",
+  "mesh": "/Game/TownStudyDJ/Trees/DJBox.DJBox",
+  "triangles": [
+   748,
+   306
+  ],
+  "slots": 2,
+  "materials": [
+   "/Game/TownStudyDJ/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+   "/Game/TownStudyDJ/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6A00) {min: {x: -65.313416, y: -61.145885, z: -5.500000}, max: {x: 75.647377, y: 52.600311, z: 58.669800}, is_valid: True}>"
+ },
+ {
+  "label": "DJBox4",
+  "mesh": "/Game/TownStudyDJ/Trees/DJBox.DJBox",
+  "triangles": [
+   748,
+   306
+  ],
+  "slots": 2,
+  "materials": [
+   "/Game/TownStudyDJ/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+   "/Game/TownStudyDJ/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6340) {min: {x: -65.313416, y: -61.145885, z: -5.500000}, max: {x: 75.647377, y: 52.600311, z: 58.669800}, is_valid: True}>"
+ },
+ {
+  "label": "DJBox5",
+  "mesh": "/Game/TownStudyDJ/Trees/DJBox.DJBox",
+  "triangles": [
+   748,
+   306
+  ],
+  "slots": 2,
+  "materials": [
+   "/Game/TownStudyDJ/Materials/M_DJ_LindenBark.M_DJ_LindenBark",
+   "/Game/TownStudyDJ/Materials/M_DJ_FineSpray.M_DJ_FineSpray"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6540) {min: {x: -65.313416, y: -61.145885, z: -5.500000}, max: {x: 75.647377, y: 52.600311, z: 58.669800}, is_valid: True}>"
+ },
+ {
+  "label": "DJSeat",
+  "mesh": "/Game/CliffStudyDK/Surface/DJSeat.DJSeat",
+  "triangles": [
+   2720
+  ],
+  "slots": 2,
+  "materials": [
+   "/Game/Gate/Exterior/Materials/M_DI_Ashlar.M_DI_Ashlar",
+   "/Game/Gate/Exterior/Materials/M_DI_Coping.M_DI_Coping"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6CC0) {min: {x: 711.319580, y: -4552.439941, z: 7305.399902}, max: {x: 2390.192383, y: -4068.256592, z: 7936.500000}, is_valid: True}>"
+ },
+ {
+  "label": "DKHeadland",
+  "mesh": "/Game/FacetStudyDL/Mass/DLCleft.DLCleft",
+  "triangles": [
+   70314,
+   13567
+  ],
+  "slots": 2,
+  "materials": [
+   "/Game/CliffStudyDK/Materials/M_DK_ShelvedGneiss.M_DK_ShelvedGneiss",
+   "/Game/FacetStudyDL/Materials/M_DL_Riven.M_DL_Riven"
+  ],
+  "cast_shadow": true,
+  "collision": "BlockAll",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6E40) {min: {x: 469.746399, y: -5403.290527, z: 2491.764893}, max: {x: 10682.664062, y: 882.556580, z: 8771.147461}, is_valid: True}>"
+ },
+ {
+  "label": "DKPlants",
+  "mesh": "/Game/FacetStudyDL/Plants/DLHeath.DLHeath",
+  "triangles": [
+   44488
+  ],
+  "slots": 7,
+  "materials": [
+   "/Game/CliffStudyDK/Materials/M_DK_Blade.M_DK_Blade",
+   "/Game/CliffStudyDK/Materials/M_DK_BladeDark.M_DK_BladeDark",
+   "/Game/CliffStudyDK/Materials/M_DK_BladeTip.M_DK_BladeTip",
+   "/Game/TownStudyDJ/Materials/M_DJ_FineSpray.M_DJ_FineSpray",
+   "/Game/CliffStudyDK/Materials/M_DK_Gold.M_DK_Gold",
+   "/Game/CliffStudyDK/Materials/M_DK_Petal.M_DK_Petal",
+   "/Game/TownStudyDJ/Materials/M_DJ_LindenBark.M_DJ_LindenBark"
+  ],
+  "cast_shadow": true,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6440) {min: {x: 1058.027466, y: -4843.321777, z: 5420.387695}, max: {x: 9868.982422, y: -1418.912354, z: 8258.428711}, is_valid: True}>"
+ },
+ {
+  "label": "Clear | Maritime sky",
+  "mesh": "/Game/FacetStudyDL/Sky/DLSkyDome.DLSkyDome",
+  "triangles": [
+   15520
+  ],
+  "slots": 1,
+  "materials": [
+   "/Game/FacetStudyDL/Sky/MI_MaritimeNoon.MI_MaritimeNoon"
+  ],
+  "cast_shadow": false,
+  "collision": "NoCollision",
+  "kind": "StaticMeshComponent",
+  "box": "<Struct 'Box' (0x000001F80CED6A00) {min: {x: -10000.000000, y: -10000.000000, z: -1045.284668}, max: {x: 10000.000000, y: 10000.000000, z: 10000.000000}, is_valid: True}>"
+ }
+]

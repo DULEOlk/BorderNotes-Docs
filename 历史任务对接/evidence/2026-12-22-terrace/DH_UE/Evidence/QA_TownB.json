@@ -1,0 +1,18 @@
+{
+  "map": "/Game/Gate/SliceTownB/L_Slice",
+  "old": 45,
+  "actors": 52,
+  "blocking_added": [
+    "Market00",
+    "AddedStone00"
+  ],
+  "floor_misses": [],
+  "floor_probes": 2283,
+  "blocked": [],
+  "Route.csv": 3045,
+  "Route_Tour.csv": 1268,
+  "positive_hits": {
+    "Market00": 2,
+    "AddedStone00": 5
+  }
+}

@@ -1,0 +1,90 @@
+{
+ "preDI": {
+  "verified": 3275,
+  "different": []
+ },
+ "DI": {
+  "verified": 310,
+  "different": []
+ },
+ "DJ": {
+  "verified": 37,
+  "different": []
+ },
+ "DK": {
+  "verified": 27,
+  "different": []
+ },
+ "DL": {
+  "verified": 15,
+  "different": []
+ },
+ "DM": {
+  "verified": 31,
+  "different": []
+ },
+ "DN": {
+  "verified": 58,
+  "different": []
+ },
+ "DO": {
+  "verified": 77,
+  "different": []
+ },
+ "DP": {
+  "verified": 60,
+  "different": []
+ },
+ "DQ": {
+  "added": 45,
+  "bytes": 9095057,
+  "sha256": "1016aa17ff8f4e7b0a3a689d64a113ed8fdc3b3ae2804923a961a5567b0919dc",
+  "files": {
+   "Content/SlateDQ/Art/LimeCloud.uasset": "ee9f0fe6f364a96574677034dc227fc2176e013f34a3872390a6897a36d34d10",
+   "Content/SlateDQ/Art/Seams.uasset": "ed2f544a84bf8194e3a0e9f248a7a8b064df36111f1b944c17ca76051c15c3c5",
+   "Content/SlateDQ/Art/SlateChip.uasset": "60131223446010b1f593ae40daeee6595c45dfb47020b41cb4dff40fa572bb8f",
+   "Content/SlateDQ/L_FaultTest.umap": "98fc625910749d9a49605dc40663d7cb3f79367b50cb911ac6923ed1e0a0b30a",
+   "Content/SlateDQ/L_Highlands.umap": "619b959069559aaf01dc9223dd72afbbc281a7f32928de7ee424723e30889fab",
+   "Content/SlateDQ/Landing/DQGateFeet.uasset": "902b04b2774cc705ceb914884ed58b2d80dbbe327f4e2834cc2d6230c93dbc83",
+   "Content/SlateDQ/Landing/DQMillB.uasset": "e076f4e7df09820b83957d340a0ebc3054cb1d0e99e50243335480ae28ec6f22",
+   "Content/SlateDQ/Materials/M_DQ_Chapel.uasset": "2b3b3fa40a2588671254b838241a477a98e60cff79fc1253d20bf79a89a1a640",
+   "Content/SlateDQ/Materials/M_DQ_Cleft.uasset": "eeb398bf34d82c3ac06bc5631d49dd36f33ce83f797de515abb8600423604c7d",
+   "Content/SlateDQ/Materials/M_DQ_DQIron.uasset": "b047e4693688ec12c1948d5555fd3f13ce31d857421103b9f4e263e1c44688f9",
+   "Content/SlateDQ/Materials/M_DQ_DQMasonry.uasset": "ef314573c179560bb479a3a521f4c1bd87cf8dbf3485c7164cdb39993eb18a55",
+   "Content/SlateDQ/Materials/M_DQ_DQWood.uasset": "c6d7c6f8ff64b49f0c43140fedf2d345af4b2aac85cc43f935f62cc44726c6f3",
+   "Content/SlateDQ/Materials/M_DQ_FieldsAir.uasset": "1c8401f99ff5fe0f785db52434b64e9ba36ea6f23f41270b3a307427ac82e7d2",
+   "Content/SlateDQ/Materials/M_DQ_Gneiss.uasset": "edfd474fb3feeb6cc27ded025b35bf3d2e2c6ddf00d04d82da2413aefa115bfa",
+   "Content/SlateDQ/Materials/M_DQ_Mill1.uasset": "9ac9b2b7ac006630c4ee529f3131536b81093f0fa1d2a676653e5375dcdf818a",
+   "Content/SlateDQ/Materials/M_DQ_Mill2.uasset": "06e425c43d1dabcfb14908930b7c46f59986ccaab346940347ebb2f8d0a0f867",
+   "Content/SlateDQ/Materials/M_DQ_Mill3.uasset": "098448b7961102062be7bcc23eda5f0197e6550e24edb887e387eaad3920f097",
+   "Content/SlateDQ/Materials/M_DQ_Mill7.uasset": "58707962c7e45b35b84e4d8282b68494bd59f342533a1ea9811765fb762bdffd",
+   "Content/SlateDQ/Materials/M_DQ_Mill8.uasset": "4fafc7562e90300949c4d773776ed6c06a0f2841467cc9525f52ed85288304fa",
+   "Content/SlateDQ/Materials/M_DQ_Mill9.uasset": "d18465c6af4ae0409b2157f9ecb4d5e2631eb935c8479315f26920b41fa78c6d",
+   "Content/SlateDQ/Materials/M_DQ_MillShade.uasset": "188e5ddd4949969a846b6ce04952ed920050bdb3517caf0ed53a7d801ded4b82",
+   "Content/SlateDQ/Materials/M_DQ_NoStripes.uasset": "14dd353f9b4a691d11131b9dd61e1e9d9ecc60a9c193bfab430bc7e7b8aefab3",
+   "Content/SlateDQ/Materials/M_DQ_Patina.uasset": "d8ca693921b0e43c7d14911ccfaef98562e956e689cf32dfda53d029165e8465",
+   "Content/SlateDQ/Materials/M_DQ_Pennant.uasset": "85888588443e65121fdd1b33aa478e95497f519a67d59c8ad948733c3ca5dd0d",
+   "Content/SlateDQ/Materials/M_DQ_PourCrest.uasset": "04898997a9fd848312f7d480a95073c0b2e98e4dc18bcb91ba9ebd3e819f842f",
+   "Content/SlateDQ/Materials/M_DQ_PourPlume.uasset": "e88e87b4a4a1227d7863d6aefe890da551dc6a8cda26251bfe858c9758a25f8e",
+   "Content/SlateDQ/Materials/M_DQ_PourVeil.uasset": "38a384b62ac1993b7b248f3d903d19d09d7b75e9e72aae33f8a3f8a819350935",
+   "Content/SlateDQ/Materials/M_DQ_Quarry.uasset": "9d99836dac7bdc4013fea1b3bfa39ef4d440ec43cf1195d296d3751d412107c3",
+   "Content/SlateDQ/Materials/M_DQ_Rampart0.uasset": "1ec5f83bc19391a0d0c78cd5c1c1f217e8c8c00c68395f6f6032b0e64c63be45",
+   "Content/SlateDQ/Materials/M_DQ_Rampart1.uasset": "f1ff65518550036ebc87d4446d3f1af6b1cc0706fc83cf445a8491768920cf77",
+   "Content/SlateDQ/Materials/M_DQ_Rampart2.uasset": "1b7a3201532804ab9ec04ce51cc0a6ed5cef3f4460c5d21aaec424cb058a0fca",
+   "Content/SlateDQ/Materials/M_DQ_Soil_Terrain.uasset": "c17051f3f266601f3c3c9cd736892264f7afb22e56ea2b3ccc3dbbf3a263e3ed",
+   "Content/SlateDQ/Materials/M_DQ_Soil_TerrainEast.uasset": "8de2b48bd16d4954268cbbd3b4d3e3f2f51bc3d86bf96da36c14893694c57b9a",
+   "Content/SlateDQ/Materials/M_DQ_Soil_TerrainNW.uasset": "de95770e0123732f31520c7756818ed998da6f36c99dac23a030deaac629d5d0",
+   "Content/SlateDQ/Materials/M_DQ_Soil_TerrainShore.uasset": "869b837f06d21e734bedce3772c854e5ab9dc7551a105442b710f03b1509ad9f",
+   "Content/SlateDQ/Materials/M_DQ_Soil_TerrainWest.uasset": "e0c9c9b459ef9bde0d704fc568c7979a06e5f8aa33a96c5187cc11c9d3d9f56b",
+   "Content/SlateDQ/Materials/M_DQ_Tarn.uasset": "f3176d9202e3db06b0f89a8608fba2f0c78ae375bc7f0df7ae35118f8038d43b",
+   "Content/SlateDQ/Materials/MI_Crack.uasset": "6d191dfce4f38d69c3720b94c2a882385f9d9483d0536861686f12aca8fa5316",
+   "Content/SlateDQ/Materials/MI_RockDark.uasset": "c1f5aba106269a46cb6aca9a26d56e0f968fcb65c11c2713c1980b99911bfe2f",
+   "Content/SlateDQ/Materials/MI_RockLight.uasset": "02e271876cdeeb6ad1e74650b9153f05acc363187d7a19ba00c212222edb7ded",
+   "Content/SlateDQ/Materials/MI_RockWarm.uasset": "284e95a6083afbe584d8af107683182c2803318f29715acb0f53bed771a243a7",
+   "Content/SlateDQ/Materials/MI_TarnCrack.uasset": "b6edd33528878c460145908915e825431e7a8eb074e167c24d706a35f0408fe2",
+   "Content/SlateDQ/Materials/MI_TarnRockDark.uasset": "af9df0da7bf936958494c5c71d5abe6ddad6189a6ebf7915ec0837f147fc01c9",
+   "Content/SlateDQ/Materials/MI_TarnRockLight.uasset": "1344b930839609de577eff929d781e7799043f9fc5d0cb645e3bc907e88cc266",
+   "Content/SlateDQ/Materials/MI_TarnRockWarm.uasset": "5323523500a942fd420081d2f260ddd5292978e0c810dd88c96d4f6456fc6b0f"
+  }
+ }
+}

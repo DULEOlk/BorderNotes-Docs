@@ -1,0 +1,5 @@
+DN_VALID DN\WalkOld [('29_Meadow', 361.604, {'gpu_ms': 360, 'game_ms': 360, 'render_ms': 360, 'draw_calls': 360, 'triangles': 285}), ('03_Piazza', 361.604, {'gpu_ms': 360, 'game_ms': 360, 'render_ms': 360, 'draw_calls': 360, 'triangles': 276})]
+DN_VALID DN\WalkNew [('29_Meadow', 361.604, {'gpu_ms': 360, 'game_ms': 360, 'render_ms': 360, 'draw_calls': 360, 'triangles': 356}), ('03_Piazza', 361.604, {'gpu_ms': 360, 'game_ms': 360, 'render_ms': 360, 'draw_calls': 360, 'triangles': 356})]
+DN_VALID DN\WalkFinal [('29_Meadow', 361.604, {'gpu_ms': 360, 'game_ms': 360, 'render_ms': 360, 'draw_calls': 360, 'triangles': 356}), ('03_Piazza', 361.604, {'gpu_ms': 360, 'game_ms': 360, 'render_ms': 360, 'draw_calls': 360, 'triangles': 354})]
+DN_MATCH 1 720 positions, max difference (cm,deg) 0.0 0.0
+DN_MATCH 2 720 positions, max difference (cm,deg) 0.0 0.0

@@ -1,0 +1,1073 @@
+{
+  "images": {
+    "DO/01_Gate.png": "06d46f70c602cff5a1b94d871922ee61ae9dcdf7d5cb996174be800ef019681a",
+    "DO/03_Piazza.png": "140f55db72b751598f9e40a1409f3df10e1482c0ad5798063f3034dddd496492",
+    "DO/29_Meadow.png": "97c33ded64b10bf7a6ae347534c6a06513c28522bfbf363d57d0569a814b178f",
+    "DO/DI_HighCascade.png": "b2e4f8f2c13e9aeb30afbb031565550d285a8058e838047385b17d9a55c570ba",
+    "DO/03_ShoreRoad.png": "ede959f3e09e517369a4d1fbc40703c5f362ebad7d88f5d327da58d4c5a56d53",
+    "DO/GateDown.png": "250636589eb153663f90c5ec32072950cafbaf3a387c6d79e749643429183fa9",
+    "DO/02_EntryLane.png": "b2eef325c8d36dc557a33f4e5380570f0b4771e3d1dfd699f669d79addc9961e",
+    "DO/06_Stairs.png": "90ed5952db7eee7d065423a3e4ab699874a23b23cdb7ed2289f53ebd86955386",
+    "DO/08_TwinArch.png": "8eab8e9e2f8b93cc530ef2af4280abd97cda11eaebdaf4a6af723578802a6f1f",
+    "DO/DI_BridgeReverse.png": "a3fab8bd93efa4a5fcb57dadfdb2af2e769ae05373fd9639ca614b566cb3f268",
+    "DO/DI_PierShoe.png": "7fb7ebb91b955ea0eda90be1e885a3bfc482234297f8ccefb28ef46fc35339e2",
+    "DO/09_Church.png": "7281bbfaf3c0356c2e0ce0f1969747e1f819f16b42670c323e10e28ce49a370c",
+    "DO/Canal.png": "ea8c670395b594eb35d204537c44d962f8918f8e00c72884784d85765275f6c5",
+    "DO/MillBank.png": "5bcde376e83f23da2a5f6e6cd8da61f92e46b03867371c02e12761e85c4f9bf0",
+    "DO/FarmNorth.png": "3860201f34d54f23f8b768d1c53710c27c2b510efa39528284056a6bf21b0e26",
+    "DO/FarmBack.png": "347b0348e42f9b9afa5f9b3dafe071546f54c4ee10a979d804ea95cc4d5cd55c",
+    "DO/FarmMill.png": "cd25885d1c974aa552c189a99c7f3c9ecba26431301ff163dc63a51ea4ba4c02",
+    "DO/NorthForest.png": "add737b75dd3ad8f64f718ad91546774e6343dfd273dcd69646d5fa1cce6361c",
+    "DO/NorthReturn.png": "d4e50775605e4de21294a40f138b669dc1f61a9cefc0abc0d97f5cedf3465e05",
+    "DO/NorthCove.png": "3f61e938ee9bcbdb2061e28c4c778c21becdcc5263672e3ff425eb362f76d0ed",
+    "DO/DO_Bank.png": "8733a9ad5248adc0101ebc3b2fbf3a9c8bb726d44df22ad3a765dcc6ab37e7b2",
+    "DO/DO_Pool.png": "bcb872fa650903d740e2f40d4ed10e62a49b8e359d28bbebf2bd1508095eb006",
+    "DO/Beacon.png": "7e5fa2ddabdadea0d4a8114ab94ecaf8a8013b5571185bc652d3aef39f70e726",
+    "DO/BeaconTurn.png": "013ae4b6d811fe6a7ead19e2ffd35133efaccc7295341d78e4d2285301db6fdf",
+    "DO/DL_Ridge.png": "5378282014e1a69e645c602b1f1f206710b241099bd61b3edd3925169d43279d",
+    "DO/CliffLane.png": "248575b5ad99bb8331aace9d2ffadd4614661237b98cf193112312023fa2946e",
+    "DO/CliffReverse.png": "6f01f6ed3ff6eee86a9904e2ed5c371fbedfd1325f15d63dbece7a8bc76c2d1f",
+    "DO/WestShore.png": "a8f8734528e3a91e878a4beecf180dd791ef7ec70f950a6afdf30161c53790ad",
+    "DO/ShoreUp.png": "399d76586ecb575e92fea70c3144cf6056965f9a16d02ab755c4dec46bda5cb9",
+    "DO/SouthBend.png": "973f736d257194f5d3dfc00129617922bb815a239b5807f9bd06dfe822889f79",
+    "DO/Ford.png": "e8ad15698bb3c4840907eebaa0f8f7a807a74ef5988f4ea43e4881024db14f6e",
+    "DO/FordReturn.png": "e8a0c1fefd8c7079131011fad25a739b3ce57b4c935c3f57e89e2147d23f87ad",
+    "DO/Mouth.png": "7ddd7157dd2b6bf36088b757794267a4e71de96047f264209d1e6191c0b80221",
+    "DO/CampWall.png": "6de88db3575188e82c51ca685b455f146b55e9366dee59c7f1e26b571831bb53",
+    "DO/CampReturn.png": "02f3ab786432da66739d5bc770b3a885e3c16d3d376630e27b12ac827f9b5acb",
+    "DO/RimRoad.png": "e7987db1cd692c9108799e7dd1921274900c7b4870cbf34582ea400bcc9e7ca9",
+    "DO/RimOutside.png": "fb32d49e7fbac510960cf946a7fb6e54f81a3d200c870c68ac960fe9bb1fa6b3",
+    "DO/RimIn.png": "a6900c7dce484595ffd7749953c114c4ef75d83ce5eda831e6ee1acaac0492c9",
+    "DO/RimProfile.png": "c238cbbac549172a970223c1fc66fa44a6bec199c3bdc3f5b6e19b613bc4a989",
+    "DO/13_Townscape.png": "0fa4275d8b36f4ba58252ead4ebf4c027439df9e44e963f74a80ab9d17fa104d",
+    "DO/12_World.png": "622cb0db3d54f2fb56b19c8d41547f186ce2cd145d0c2b0a966c307f2805a221",
+    "AddDO/MillWheel.png": "19a99f1e89597775b484a677090e52188c5369bf8a2d986ddc59da0da85c5e8f",
+    "AddDO/Estuary.png": "68d598161638f8938061ce9d6a7f7dd0bef8af80c1422eb960dc5262973f3b51",
+    "AddDO/EastSea.png": "4ee8d7f930637e4b7f182d0a93124e1ab8c8a857803e87b4bcc16105fccfbecd",
+    "AddDO/BeaconHead.png": "076d5cbbca15c99fd9b8386a4071b829bd26227a3e5745bbc75c4ddc876d9d59",
+    "AddDO/CliffBend.png": "9fb1871c1231a22de9480a65defe45881115e1e8301352e1e9fa6e34531ce262",
+    "AddDO/MillChannel.png": "54ccf8fca4767d71944f6c2b10b19b9fc2608c788a44c05bc779c6c02137408e",
+    "AddDO/GateWall.png": "b417cb51836cee601bb0b773aaa476d4ca771fbac7dea7efcd749e4bf1356f5a",
+    "SideDO/RimSide.png": "a39c21d633efdf48a5afea86c331ea1730a5f4ae074bfc1a21f9642fef418858",
+    "SideDO/DP_Mouth.png": "47794aabeacf44eb6112382be4b61b7def19cb3e1ed7e88dcdf4fef2e31d4998",
+    "SideDO/DP_CanalHead.png": "6928c0d7d3cb8aa83f04dc4e0b1b8aa2a273f5da35732bcb6efe2fd8d5e38327",
+    "SideDO/DP_WheelHigh.png": "46a8deb538553ff9a497820190888e7131cebc66daa778a82cdb5f908567d978",
+    "SideDO/DP_RiverBend.png": "2965bfbad5f90a7a6bb38ddd3875ffe46c330acc1370094265d0ce9847fd9fbb",
+    "SideDO/DP_BridgeAlong.png": "5df7d134d69606093b935759714349bf2c1c16ecc1d37c5c2a2a0f1de9e8cacc",
+    "Final/01_Gate.png": "12c84f1a248343f3071697b757e64419eb1c0a855c02c89d118fbaeffc4146a2",
+    "Final/03_Piazza.png": "d8966bd7ca92fd9df6e835ee1c7cfcee94fe9addb5e454d767659fde1ffaf137",
+    "Final/29_Meadow.png": "5c88b27354815af8cf533e94d8920f30996e1ec1e0c0fdbe54efe406c50d4c5e",
+    "Final/DI_HighCascade.png": "4f1758e8968ca289d00b141d965cad57b5e947ff45a2e01f9d119b1a607ea6f3",
+    "Final/03_ShoreRoad.png": "1288a45e0d83154aeea3da50f4508216284ef2fb218269f6cd14ffbdf9e5f949",
+    "Final/GateDown.png": "660539eec8f9140fe98d324a95bffa5c3d5ea6bcde27d438679b0cfb2611e8b9",
+    "Final/02_EntryLane.png": "af7bde6395654d67b1bc41b94a19461df2f7bc49251db9d585019cea77adceba",
+    "Final/06_Stairs.png": "1f4f86542404ee0f59baf3e7d72f92bd8379f87b0e58d3e8fde453df1f0c0809",
+    "Final/08_TwinArch.png": "a549f39b211668cea16171932294978042ab4f92e46e18a75043c0e404740033",
+    "Final/DI_BridgeReverse.png": "19b481afcade91e42aac9069ec5dba0b80e8a7cfc3543e8b25802a750943b2a3",
+    "Final/DI_PierShoe.png": "f0c5907064ba3fc23409c49d43b9090d8b8255707c01591d81c3a48cf70ab6d0",
+    "Final/09_Church.png": "5d5e6b12088d66405f3ac80473b9dfa43b52b614ea5a03dffe51170266eab574",
+    "Final/Canal.png": "1433252bb76c4d3c83f5b3217f7ac4909d6c4e5b47898854340095ab426906e3",
+    "Final/MillBank.png": "d700ef4369253175a4eaf4bb1ce5cc4f772fe4cb1f3131d5f80df2c556e85d99",
+    "Final/FarmNorth.png": "2cfd493d7871e57258ce2c0c2b43c9b630b721be044e2ac1533c778203111b89",
+    "Final/FarmBack.png": "f58a065ff165278f3dd48cc01e3adfce5f8f98b61cc96b16445a8d79838254e2",
+    "Final/FarmMill.png": "b6e5e20a79a886f7dfee2d34f5740d8d66d9d3304897f961d26ec31e5acf0817",
+    "Final/NorthForest.png": "d0bb34455f484e816309281afdda77b5af4c8dc3ab9186e4760200c22155a445",
+    "Final/NorthReturn.png": "7becd20d72cbee668d9857bfd8d6a00289abbd19c60b95ae0facdea972ddaebd",
+    "Final/NorthCove.png": "0bada59d6e7ab4182c1c5fdf1ce4822ecfcdae7409419141c11df115ebc947f2",
+    "Final/DO_Bank.png": "967887dd4c58474c6bcf77520a77231595ea35ec13a78171dc96263b07895e55",
+    "Final/DO_Pool.png": "84a210a2677438c85513b8ff9a5cc6953968967f264f3ba325e58f952a7b1752",
+    "Final/Beacon.png": "53a9aea6f9553aebce9dd07351ab8da44cde55b2fad46a195cc2da52b50d6fd2",
+    "Final/BeaconTurn.png": "759d3de983b14a1ef3b49c571f482d5fac7718992ce97b70e3cc2ac0fb94c691",
+    "Final/DL_Ridge.png": "705b4b8c5e4835d40463f673654226216d54e3e820a02c78471aeb125c5b13a1",
+    "Final/CliffLane.png": "5b48b262b4948fff5d3725b5443e2c4829cb402b841a6e7bd25e0e1a52228d99",
+    "Final/CliffReverse.png": "f6545a4bdfec3d4c6663d07f276e083dd76be57c651a5932a491b807ed4e1fa1",
+    "Final/WestShore.png": "c8452b0b8f20ea76762ba4fbd180581ab0fb76e07fb875f07bf48bd3bcb1efd6",
+    "Final/ShoreUp.png": "5b15fd50e3b58abb40d81183411ef47581720cc57c9fb49fa245571206995f30",
+    "Final/SouthBend.png": "e36b57dce66c2aefcdafe3a461fda8b50b934277295f14498203b259a0da9db3",
+    "Final/Ford.png": "65fdec99b6a4c3c94260635f0631c52981dbdcb39bd1311c41833496d18b570b",
+    "Final/FordReturn.png": "a62ec61f31a2a4504a3b07b84c7df49daafca50c4ac437a9c08d186baae55b9e",
+    "Final/Mouth.png": "e4ee14ad2a1d602ca53f3b62aaceb7ccdd8349e0b0c35667d5b7135b1312c636",
+    "Final/CampWall.png": "a46e3dac5d3405b35bd83fa941209d502875caae27e8d933de1093f431f5108e",
+    "Final/CampReturn.png": "2bcadcb8633bb0e688487205a50ff006810d71fcef3b42edc50155180c98bcfd",
+    "Final/RimRoad.png": "d6b7493c48bf76affcc039ed161da2e1fcf2f0a8cdb6cddb577062aa0a25a134",
+    "Final/RimOutside.png": "d2aef4a0da7c977f4505cf96af7dd0c8f0aa5e89166adaad5f07d2033b16c2f4",
+    "Final/RimIn.png": "12df01f78f5960c479e20730ba91ee282d77f9e2ae02f9c383607eead9ce5cfb",
+    "Final/RimProfile.png": "394d8af4f202797d971c7c3ddd47b31330d28e0fc7313e064bd4b7ea2012005a",
+    "Final/13_Townscape.png": "8800b5c66ad258007c35eff4d1440a4e5acef5ed6d1cfe667e78f1efd75056f7",
+    "Final/12_World.png": "56df028ac95135f5918ff6600bebbaeeb99457b136f07488a35dbe9bd4b5dc1e",
+    "Final/MillWheel.png": "04aacbbf23bd39cae751527b15c63abdd190527694596209c75dd605cf42f257",
+    "Final/Estuary.png": "e7297a43b3ff700527b7055552d4d57d969fdbdb626f89dd170df1bbf3675fbf",
+    "Final/EastSea.png": "299b54fd31b7ab2aaa8d029f0dfaceeccfd846ff53e264abd4e4ab690bc92e5c",
+    "Final/BeaconHead.png": "d0c6ab02ff6a236f7f77669ca1dc0a8aaea49a9127a369ad349b0b8f232d8c16",
+    "Final/CliffBend.png": "dd1960ab411c878ae33dc674b61976a5e022e19352424c194f43de415bf94e27",
+    "Final/MillChannel.png": "7a85a136a1fca5cf627378c5f3f43d651ad5ed822c622a202b4bf0b84b23103a",
+    "Final/GateWall.png": "d1a8d5d7648689624106f3940cb8c4997fe1ef914a5b1b543e7f43837f606806",
+    "Final/RimSide.png": "8647acc3af6a8f57bb92706af102a72a2211972068cb4687be9bcb87cd03eb1e",
+    "Final/DP_Mouth.png": "c4f14ef257d6f144345d68453a8ca118794c21e85db61594123d74dda79e8e81",
+    "Final/DP_CanalHead.png": "761ed55fe11df767a261cb4e053f5e783ab709a68b1571f9bbf406f51b606f0e",
+    "Final/DP_WheelHigh.png": "ee01223b1bacca79a9bcf1f2a05f2729f896a56ecedeb0da3c939650f9f1f4ce",
+    "Final/DP_RiverBend.png": "2422fddc242b03a35e75630dd5cf48d0cbefc1ad3a375a376bf3c66712baeec0",
+    "Final/DP_BridgeAlong.png": "0db048f8f9cd37029302481c9844cadecc09588a105a7c5381d10a152ed0f89b"
+  },
+  "fps": {
+    "01_Gate": {
+      "old": 58.67,
+      "new": 52.93
+    },
+    "03_Piazza": {
+      "old": 52.84,
+      "new": 49.59
+    },
+    "29_Meadow": {
+      "old": 60.63,
+      "new": 53.68
+    },
+    "DI_HighCascade": {
+      "old": 82.0,
+      "new": 83.18
+    },
+    "03_ShoreRoad": {
+      "old": 71.53,
+      "new": 69.38
+    },
+    "GateDown": {
+      "old": 71.18,
+      "new": 67.97
+    },
+    "02_EntryLane": {
+      "old": 49.98,
+      "new": 49.77
+    },
+    "06_Stairs": {
+      "old": 60.29,
+      "new": 57.24
+    },
+    "08_TwinArch": {
+      "old": 58.53,
+      "new": 52.47
+    },
+    "DI_BridgeReverse": {
+      "old": 61.36,
+      "new": 56.77
+    },
+    "DI_PierShoe": {
+      "old": 58.53,
+      "new": 52.76
+    },
+    "09_Church": {
+      "old": 74.22,
+      "new": 65.74
+    },
+    "Canal": {
+      "old": 86.82,
+      "new": 69.58
+    },
+    "MillBank": {
+      "old": 91.02,
+      "new": 79.43
+    },
+    "FarmNorth": {
+      "old": 59.67,
+      "new": 52.3
+    },
+    "FarmBack": {
+      "old": 89.1,
+      "new": 67.22
+    },
+    "FarmMill": {
+      "old": 89.37,
+      "new": 76.31
+    },
+    "NorthForest": {
+      "old": 94.64,
+      "new": 79.05
+    },
+    "NorthReturn": {
+      "old": 61.94,
+      "new": 50.25
+    },
+    "NorthCove": {
+      "old": 107.2,
+      "new": 74.81
+    },
+    "DO_Bank": {
+      "old": 103.87,
+      "new": 95.37
+    },
+    "DO_Pool": {
+      "old": 92.99,
+      "new": 77.14
+    },
+    "Beacon": {
+      "old": 136.64,
+      "new": 111.03
+    },
+    "BeaconTurn": {
+      "old": 69.01,
+      "new": 58.74
+    },
+    "DL_Ridge": {
+      "old": 71.69,
+      "new": 63.23
+    },
+    "CliffLane": {
+      "old": 72.06,
+      "new": 64.93
+    },
+    "CliffReverse": {
+      "old": 98.47,
+      "new": 66.01
+    },
+    "WestShore": {
+      "old": 114.72,
+      "new": 104.24
+    },
+    "ShoreUp": {
+      "old": 92.91,
+      "new": 81.5
+    },
+    "SouthBend": {
+      "old": 95.44,
+      "new": 80.09
+    },
+    "Ford": {
+      "old": 63.36,
+      "new": 55.24
+    },
+    "FordReturn": {
+      "old": 104.32,
+      "new": 72.68
+    },
+    "Mouth": {
+      "old": 83.96,
+      "new": 70.22
+    },
+    "CampWall": {
+      "old": 56.2,
+      "new": 51.53
+    },
+    "CampReturn": {
+      "old": 62.57,
+      "new": 74.1
+    },
+    "RimRoad": {
+      "old": 142.42,
+      "new": 123.82
+    },
+    "RimOutside": {
+      "old": 114.62,
+      "new": 121.59
+    },
+    "RimIn": {
+      "old": 68.89,
+      "new": 60.49
+    },
+    "RimProfile": {
+      "old": 75.01,
+      "new": 64.4
+    },
+    "13_Townscape": {
+      "old": 55.47,
+      "new": 47.96
+    },
+    "12_World": {
+      "old": 88.28,
+      "new": 81.1
+    },
+    "MillWheel": {
+      "old": 77.01,
+      "new": 62.98
+    },
+    "Estuary": {
+      "old": 84.69,
+      "new": 70.03
+    },
+    "EastSea": {
+      "old": 71.58,
+      "new": 64.42
+    },
+    "BeaconHead": {
+      "old": 128.18,
+      "new": 109.83
+    },
+    "CliffBend": {
+      "old": 114.0,
+      "new": 103.69
+    },
+    "MillChannel": {
+      "old": 70.02,
+      "new": 57.08
+    },
+    "GateWall": {
+      "old": 58.48,
+      "new": 51.42
+    },
+    "RimSide": {
+      "old": 71.85,
+      "new": 64.37
+    },
+    "DP_Mouth": {
+      "old": 84.47,
+      "new": 67.72
+    },
+    "DP_CanalHead": {
+      "old": 92.71,
+      "new": 78.22
+    },
+    "DP_WheelHigh": {
+      "old": 66.86,
+      "new": 54.53
+    },
+    "DP_RiverBend": {
+      "old": 103.1,
+      "new": 63.77
+    },
+    "DP_BridgeAlong": {
+      "old": 116.98,
+      "new": 87.87
+    }
+  },
+  "poses": {
+    "01_Gate": [
+      "perspective",
+      8400.0,
+      -18400.0,
+      6627.2,
+      11.00662,
+      84.173658,
+      0.0,
+      79.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "03_Piazza": [
+      "perspective",
+      6834.5,
+      -11720.0,
+      7574.0,
+      4.719576,
+      139.300181,
+      0.0,
+      79.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "29_Meadow": [
+      "perspective",
+      -8700.0,
+      -1000.0,
+      7213.3,
+      -4.00077,
+      -71.774925,
+      0.0,
+      84.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "DI_HighCascade": [
+      "perspective",
+      -8100.0,
+      -19200.0,
+      8700.0,
+      -3.575561,
+      -125.676408,
+      0.0,
+      60.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "03_ShoreRoad": [
+      "perspective",
+      14915.57,
+      -5605.276,
+      2531.089,
+      5.097429,
+      93.875355,
+      0.0,
+      84.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "GateDown": [
+      "perspective",
+      8687.0,
+      -15750.0,
+      7520.0,
+      -18.920562,
+      -95.919975,
+      0.0,
+      76.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "02_EntryLane": [
+      "perspective",
+      8700.0,
+      -13920.0,
+      7574.0,
+      3.794558,
+      118.555814,
+      0.0,
+      78.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "06_Stairs": [
+      "perspective",
+      3220.0,
+      -8500.0,
+      7640.0,
+      18.041075,
+      98.841815,
+      0.0,
+      76.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "08_TwinArch": [
+      "perspective",
+      5300.0,
+      -3900.0,
+      8140.0,
+      -7.164808,
+      176.608661,
+      -0.0,
+      64.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "DI_BridgeReverse": [
+      "perspective",
+      750.0,
+      -3770.0,
+      8710.0,
+      -22.33979,
+      5.089962,
+      0.0,
+      67.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "DI_PierShoe": [
+      "perspective",
+      3740.0,
+      -3910.0,
+      7370.0,
+      -16.905786,
+      160.798006,
+      0.0,
+      71.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "09_Church": [
+      "perspective",
+      4965.0,
+      -900.0,
+      9779.0,
+      22.510137,
+      154.097724,
+      0.0,
+      95.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "Canal": [
+      "perspective",
+      -2120.0,
+      -13879.0,
+      6724.0,
+      -4.208832,
+      -179.32407,
+      0.0,
+      84.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "MillBank": [
+      "perspective",
+      -5392.0,
+      -16360.0,
+      6796.0,
+      -13.578328,
+      -76.306044,
+      -0.0,
+      75.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "FarmNorth": [
+      "perspective",
+      -8600.0,
+      -13900.0,
+      6798.0,
+      -0.73665,
+      -15.350136,
+      -0.0,
+      86.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "FarmBack": [
+      "perspective",
+      -4200.0,
+      -13865.0,
+      6755.0,
+      1.561141,
+      174.985945,
+      -0.0,
+      75.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "FarmMill": [
+      "perspective",
+      -5400.0,
+      -14200.0,
+      6770.0,
+      1.958677,
+      -88.492564,
+      0.0,
+      77.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "NorthForest": [
+      "perspective",
+      -14100.0,
+      -12200.0,
+      6547.0,
+      9.661819,
+      -107.37507,
+      -0.0,
+      81.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "NorthReturn": [
+      "perspective",
+      -14970.0,
+      -14800.0,
+      6965.0,
+      -4.042032,
+      60.42509,
+      0.0,
+      81.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "NorthCove": [
+      "perspective",
+      -11600.0,
+      6000.0,
+      6449.0,
+      5.962574,
+      61.313852,
+      0.0,
+      87.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "DO_Bank": [
+      "perspective",
+      -10450.0,
+      -21500.0,
+      8170.0,
+      3.519617,
+      -110.968508,
+      0.0,
+      75.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "DO_Pool": [
+      "ortho",
+      -7000.0,
+      -16700.0,
+      12200.0,
+      -34.509013,
+      -118.767649,
+      0.0,
+      84.0,
+      6900.0,
+      1600.0,
+      900.0
+    ],
+    "Beacon": [
+      "perspective",
+      14200.0,
+      18495.0,
+      9068.0,
+      18.226099,
+      33.784407,
+      0.0,
+      77.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "BeaconTurn": [
+      "perspective",
+      14500.0,
+      20480.0,
+      9507.0,
+      -9.453142,
+      -126.142041,
+      0.0,
+      90.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "DL_Ridge": [
+      "perspective",
+      9100.0,
+      18900.0,
+      6955.0,
+      -4.011019,
+      -108.434949,
+      0.0,
+      84.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "CliffLane": [
+      "perspective",
+      -1800.0,
+      13450.0,
+      8216.0,
+      0.84677,
+      -29.148072,
+      0.0,
+      84.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "CliffReverse": [
+      "perspective",
+      1350.0,
+      14000.0,
+      7998.0,
+      3.299846,
+      -178.339718,
+      0.0,
+      84.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "WestShore": [
+      "perspective",
+      18200.0,
+      6900.0,
+      4700.0,
+      -1.560164,
+      119.357754,
+      0.0,
+      79.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "ShoreUp": [
+      "perspective",
+      14555.0,
+      -7500.0,
+      2590.0,
+      5.120145,
+      -58.988393,
+      0.0,
+      86.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "SouthBend": [
+      "perspective",
+      17100.0,
+      -18600.0,
+      2967.0,
+      6.45259,
+      -107.281498,
+      -0.0,
+      85.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "Ford": [
+      "perspective",
+      13680.0,
+      -29200.0,
+      4139.0,
+      -5.912314,
+      108.671707,
+      0.0,
+      82.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "FordReturn": [
+      "perspective",
+      12400.0,
+      -24800.0,
+      4320.0,
+      -7.776137,
+      -76.328693,
+      -0.0,
+      78.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "Mouth": [
+      "perspective",
+      21700.0,
+      -25900.0,
+      3400.0,
+      -14.81695,
+      -157.796521,
+      -0.0,
+      78.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "CampWall": [
+      "perspective",
+      4130.0,
+      -18400.0,
+      6990.0,
+      -2.593087,
+      46.835156,
+      0.0,
+      85.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "CampReturn": [
+      "perspective",
+      6250.0,
+      -19000.0,
+      6845.0,
+      1.127893,
+      -145.058387,
+      0.0,
+      86.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "RimRoad": [
+      "perspective",
+      14200.0,
+      -37000.0,
+      4818.0,
+      0.688924,
+      -76.75948,
+      0.0,
+      81.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "RimOutside": [
+      "perspective",
+      14860.0,
+      -40200.0,
+      4960.0,
+      -3.360699,
+      -133.718838,
+      0.0,
+      87.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "RimIn": [
+      "perspective",
+      14860.0,
+      -40200.0,
+      4960.0,
+      -5.395499,
+      102.850691,
+      -0.0,
+      80.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "RimProfile": [
+      "ortho",
+      22800.0,
+      -43600.0,
+      10800.0,
+      -20.919499,
+      161.475105,
+      0.0,
+      84.0,
+      27100.0,
+      1600.0,
+      900.0
+    ],
+    "13_Townscape": [
+      "ortho",
+      20200.0,
+      -16100.0,
+      18300.0,
+      -29.745285,
+      152.581973,
+      0.0,
+      84.0,
+      12100.0,
+      1600.0,
+      900.0
+    ],
+    "12_World": [
+      "ortho",
+      71906.6,
+      -35838.4,
+      85138.0,
+      -46.384218,
+      158.720367,
+      0.0,
+      84.0,
+      57100.0,
+      1600.0,
+      900.0
+    ],
+    "MillWheel": [
+      "perspective",
+      -3100.0,
+      -19600.0,
+      6400.0,
+      -4.287068,
+      128.659808,
+      -0.0,
+      61.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "Estuary": [
+      "perspective",
+      18800.0,
+      -28400.0,
+      900.0,
+      -19.592075,
+      149.534455,
+      0.0,
+      71.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "EastSea": [
+      "perspective",
+      21800.0,
+      -48700.0,
+      10900.0,
+      -30.036311,
+      144.676271,
+      0.0,
+      83.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "BeaconHead": [
+      "perspective",
+      14500.0,
+      20480.0,
+      9507.0,
+      25.391887,
+      -17.175904,
+      0.0,
+      82.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "CliffBend": [
+      "perspective",
+      11300.0,
+      15900.0,
+      7740.0,
+      15.538937,
+      10.00798,
+      0.0,
+      81.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "MillChannel": [
+      "perspective",
+      -6200.0,
+      -13890.0,
+      6773.0,
+      -9.252183,
+      113.761569,
+      -0.0,
+      70.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "GateWall": [
+      "perspective",
+      8550.0,
+      -17610.0,
+      6955.0,
+      11.403359,
+      110.981576,
+      0.0,
+      78.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "RimSide": [
+      "perspective",
+      20100.0,
+      -44600.0,
+      5700.0,
+      -10.262605,
+      153.666914,
+      0.0,
+      85.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "DP_Mouth": [
+      "perspective",
+      20000.0,
+      -28500.0,
+      2300.0,
+      -19.629418,
+      164.875993,
+      0.0,
+      66.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "DP_CanalHead": [
+      "perspective",
+      -8200.0,
+      -13900.0,
+      6788.0,
+      -8.073905,
+      -90.846674,
+      0.0,
+      66.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "DP_WheelHigh": [
+      "perspective",
+      -2600.0,
+      -21400.0,
+      7800.0,
+      -20.494612,
+      119.396053,
+      0.0,
+      59.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "DP_RiverBend": [
+      "perspective",
+      9200.0,
+      -25000.0,
+      4200.0,
+      -30.858547,
+      -39.805571,
+      0.0,
+      71.0,
+      0.0,
+      1600.0,
+      900.0
+    ],
+    "DP_BridgeAlong": [
+      "perspective",
+      12820.0,
+      -26500.0,
+      4069.76,
+      -2.3286,
+      -72.057553,
+      -0.0,
+      72.0,
+      0.0,
+      1600.0,
+      900.0
+    ]
+  },
+  "sets": {
+    "DO": {
+      "count": 41,
+      "level": "L_Harbour"
+    },
+    "AddDO": {
+      "count": 7,
+      "level": "L_Harbour"
+    },
+    "SideDO": {
+      "count": 6,
+      "level": "L_Harbour"
+    },
+    "Final": {
+      "count": 54,
+      "level": "L_Bay"
+    }
+  },
+  "quality": [
+    "ViewDistanceQuality@3",
+    "AntiAliasingQuality@3",
+    "ShadowQuality@3",
+    "GlobalIlluminationQuality@3",
+    "ReflectionQuality@3",
+    "PostProcessQuality@3",
+    "TextureQuality@3",
+    "EffectsQuality@3",
+    "FoliageQuality@3",
+    "ShadingQuality@3",
+    "LandscapeQuality@3"
+  ],
+  "all": [
+    76.97,
+    66.85
+  ],
+  "four": [
+    64.94,
+    61.32
+  ]
+}

@@ -1,0 +1,178 @@
+[
+  {
+    "label": "WalkRails",
+    "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "legs": [
+      {
+        "stage": "2",
+        "start_cm": [
+          8400.0,
+          -18400.0,
+          6562.837
+        ],
+        "end_cm": [
+          8700.0,
+          -15511.887,
+          7504.55
+        ],
+        "simulation_s": 7.03466,
+        "frames": 1208
+      },
+      {
+        "stage": "4",
+        "start_cm": [
+          8700.0,
+          -15511.887,
+          7504.55
+        ],
+        "end_cm": [
+          8402.974,
+          -18385.129,
+          6568.074
+        ],
+        "simulation_s": 6.99596,
+        "frames": 1066
+      }
+    ],
+    "grounded_frames": 2274,
+    "distance_m": 61.472,
+    "return_error_cm": 15.17,
+    "all_including_captures": {
+      "frames": 2274,
+      "seconds": 14.030677,
+      "fps": 162.07,
+      "median_ms": 4.786,
+      "p95_ms": 14.875,
+      "max_ms": 197.287
+    },
+    "walking_samples": {
+      "frames": 2248,
+      "seconds": 13.395019,
+      "fps": 167.82,
+      "median_ms": 4.792,
+      "p95_ms": 14.844,
+      "max_ms": 21.885
+    },
+    "engine_evidence": [
+      "GATE_BEGIN map=L_DayRails pawn=GateWalker_0 radius=42.0 halfHeight=96.0 speed=420.0 maxStep=45.0 endY=155.00",
+      "GATE_RUNTIME_MESH name=CC_Gate_Foliage coll=NoCollision slots=1 materials=M_Leaves ",
+      "GATE_RUNTIME_MESH name=CC_Gate_Gate coll=BlockAll slots=10 materials=M_Cream M_Ashlar M_Coping M_Masonry M_Slate M_SlateLight M_Oak M_Eaves M_Metal M_Lantern ",
+      "GATE_RUNTIME_MESH name=CC_Gate_Ground coll=BlockAll slots=9 materials=M_Terrain M_Rock M_Grass M_Dirt M_Ashlar M_Coping M_Masonry M_Paving M_Limewash ",
+      "GATE_RUNTIME_MESH name=CC_Gate_Stone coll=BlockAll slots=1 materials=M_Rock ",
+      "GATE_RUNTIME_MESH name=CC_Gate_Walls coll=BlockAll slots=14 materials=M_Cream M_Ashlar M_Coping M_Masonry M_Limewash M_Slate M_SlateLight M_Terracotta M_Brick M_Oak M_Eaves M_Shutters M_Metal M_Lantern ",
+      "GATE_RAIL_CONTROL blockers=1 knownCrossing=1",
+      "GATE_FLOOR points=1165 missing=0 blocked=0 worstDeltaCm=16.383",
+      "GATE_STONE_SIDE rays=41 stoneHits=22 channel=Pawn",
+      "GATE_SPUR_STONE j=1 i=34 xyz=X=8067.748 Y=-17433.673 Z=6639.998",
+      "GATE_SPUR_STONE j=1 i=35 xyz=X=8090.580 Y=-17448.759 Z=6641.348",
+      "GATE_SPUR_STONE j=1 i=42 xyz=X=8228.858 Y=-17500.736 Z=6751.402",
+      "GATE_SPUR points=186 tracks=3 issues=0 worstDeltaCm=22.105 stoneSurfaceHits=3",
+      "GATE_PHOTO 01_GateFixed eye=X=8400.000 Y=-18400.000 Z=6627.200 rot=P=11.000000 Y=84.173660 R=0.000000 fov=84.00 actor=X=8400.000 Y=-18400.000 Z=6562.837",
+      "GATE_STAGE 0 -> 1 position=X=8400.000 Y=-18400.000 Z=6562.837 dt=7.923",
+      "GATE_PHOTO 02_PlayerStart eye=X=8400.000 Y=-18400.000 Z=6631.837 rot=P=11.000000 Y=84.173660 R=0.000000 fov=84.00 actor=X=8400.000 Y=-18400.000 Z=6562.837",
+      "GATE_STAGE 1 -> 2 position=X=8400.000 Y=-18400.000 Z=6562.837 dt=0.757",
+      "GATE_PHOTO 03_AtRock eye=X=8556.367 Y=-17618.163 Z=6951.679 rot=P=14.000000 Y=78.690068 R=0.000000 fov=84.00 actor=X=8556.367 Y=-17618.163 Z=6882.679",
+      "GATE_PHOTO 04_StoneApron eye=X=8670.163 Y=-17049.146 Z=7173.774 rot=P=14.000000 Y=79.436644 R=0.000000 fov=84.00 actor=X=8670.163 Y=-17049.146 Z=7104.774",
+      "GATE_STAGE 2 -> 3 position=X=8700.000 Y=-15511.887 Z=7504.550 dt=7.035",
+      "GATE_PHOTO 05_GateArch eye=X=8700.000 Y=-15511.887 Z=7573.550 rot=P=9.000000 Y=89.999196 R=0.000000 fov=84.00 actor=X=8700.000 Y=-15511.887 Z=7504.550",
+      "GATE_STAGE 3 -> 4 position=X=8700.000 Y=-15511.887 Z=7504.550 dt=0.731",
+      "GATE_PHOTO 06_Descent eye=X=8618.655 Y=-17305.099 Z=7073.982 rot=P=-12.000000 Y=-101.198099 R=0.000000 fov=84.00 actor=X=8618.655 Y=-17305.099 Z=7004.982",
+      "GATE_STAGE 4 -> 5 position=X=8402.974 Y=-18385.129 Z=6568.074 dt=6.996",
+      "GATE_PHOTO 07_Return eye=X=8402.974 Y=-18385.129 Z=6637.074 rot=P=9.000000 Y=54.000000 R=0.000000 fov=84.00 actor=X=8402.974 Y=-18385.129 Z=6568.074",
+      "GATE_STAGE 5 -> 6 position=X=8402.974 Y=-18385.129 Z=6568.074 dt=0.776",
+      "GATE_PHOTO 08_Distance eye=X=9060.000 Y=-20300.000 Z=8160.000 rot=P=-5.694024 Y=94.380060 R=0.000000 fov=42.00 actor=X=8402.974 Y=-18385.129 Z=6568.074",
+      "GATE_RAIL_TRACK radius=42 halfHeight=96 checks=2571 overlaps=0",
+      "GATE_RESULT status=PASS failures=0 distanceCm=6147.20 peakCenterCm=7509.649 airFrames=0 returnErrorCm=15.17 maxStepPerFrameCm=31.74 screenshots=8",
+      "GATE_TIMING movingFrames=2248 includedSeconds=13.3950 meanFPS=167.82 medianMs=4.792 p95Ms=14.844 maxMs=21.885"
+    ]
+  },
+  {
+    "label": "SpurRails",
+    "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "legs": [
+      {
+        "stage": "2",
+        "start_cm": [
+          8400.0,
+          -18400.0,
+          6562.837
+        ],
+        "end_cm": [
+          7407.363,
+          -17609.776,
+          6728.133
+        ],
+        "simulation_s": 5.01897,
+        "frames": 883
+      },
+      {
+        "stage": "4",
+        "start_cm": [
+          7407.363,
+          -17609.776,
+          6728.133
+        ],
+        "end_cm": [
+          8403.057,
+          -18384.713,
+          6568.017
+        ],
+        "simulation_s": 4.99815,
+        "frames": 887
+      }
+    ],
+    "grounded_frames": 1770,
+    "distance_m": 43.806,
+    "return_error_cm": 15.59,
+    "all_including_captures": {
+      "frames": 1770,
+      "seconds": 10.017251,
+      "fps": 176.7,
+      "median_ms": 4.633,
+      "p95_ms": 13.649,
+      "max_ms": 189.868
+    },
+    "walking_samples": {
+      "frames": 1744,
+      "seconds": 9.357977,
+      "fps": 186.37,
+      "median_ms": 4.627,
+      "p95_ms": 13.405,
+      "max_ms": 18.342
+    },
+    "engine_evidence": [
+      "GATE_BEGIN map=L_DayRails pawn=GateWalker_0 radius=42.0 halfHeight=96.0 speed=420.0 maxStep=45.0 endY=155.00",
+      "GATE_RUNTIME_MESH name=CC_Gate_Foliage coll=NoCollision slots=1 materials=M_Leaves ",
+      "GATE_RUNTIME_MESH name=CC_Gate_Gate coll=BlockAll slots=10 materials=M_Cream M_Ashlar M_Coping M_Masonry M_Slate M_SlateLight M_Oak M_Eaves M_Metal M_Lantern ",
+      "GATE_RUNTIME_MESH name=CC_Gate_Ground coll=BlockAll slots=9 materials=M_Terrain M_Rock M_Grass M_Dirt M_Ashlar M_Coping M_Masonry M_Paving M_Limewash ",
+      "GATE_RUNTIME_MESH name=CC_Gate_Stone coll=BlockAll slots=1 materials=M_Rock ",
+      "GATE_RUNTIME_MESH name=CC_Gate_Walls coll=BlockAll slots=14 materials=M_Cream M_Ashlar M_Coping M_Masonry M_Limewash M_Slate M_SlateLight M_Terracotta M_Brick M_Oak M_Eaves M_Shutters M_Metal M_Lantern ",
+      "GATE_RAIL_CONTROL blockers=1 knownCrossing=1",
+      "GATE_FLOOR points=1165 missing=0 blocked=0 worstDeltaCm=16.383",
+      "GATE_STONE_SIDE rays=41 stoneHits=22 channel=Pawn",
+      "GATE_SPUR_STONE j=1 i=34 xyz=X=8067.748 Y=-17433.673 Z=6639.998",
+      "GATE_SPUR_STONE j=1 i=35 xyz=X=8090.580 Y=-17448.759 Z=6641.348",
+      "GATE_SPUR_STONE j=1 i=42 xyz=X=8228.858 Y=-17500.736 Z=6751.402",
+      "GATE_SPUR points=186 tracks=3 issues=0 worstDeltaCm=22.105 stoneSurfaceHits=3",
+      "GATE_PHOTO 01_GateFixed eye=X=8400.000 Y=-18400.000 Z=6627.200 rot=P=11.000000 Y=84.173660 R=0.000000 fov=84.00 actor=X=8400.000 Y=-18400.000 Z=6562.837",
+      "GATE_STAGE 0 -> 1 position=X=8400.000 Y=-18400.000 Z=6562.837 dt=7.924",
+      "GATE_PHOTO 02_PlayerStart eye=X=8400.000 Y=-18400.000 Z=6631.837 rot=P=11.000000 Y=84.173660 R=0.000000 fov=84.00 actor=X=8400.000 Y=-18400.000 Z=6562.837",
+      "GATE_STAGE 1 -> 2 position=X=8400.000 Y=-18400.000 Z=6562.837 dt=0.763",
+      "GATE_PHOTO 03_SpurTurn eye=X=8438.162 Y=-17564.056 Z=6973.035 rot=P=-5.000000 Y=177.282568 R=0.000000 fov=84.00 actor=X=8438.162 Y=-17564.056 Z=6904.035",
+      "GATE_PHOTO 04_SpurWest eye=X=8119.174 Y=-17519.783 Z=6834.810 rot=P=-5.000000 Y=147.922271 R=0.000000 fov=84.00 actor=X=8119.174 Y=-17519.783 Z=6765.810",
+      "GATE_SPUR_ARRIVAL leg=2 distanceCm=9.28",
+      "GATE_STAGE 2 -> 3 position=X=7407.363 Y=-17609.776 Z=6728.133 dt=5.019",
+      "GATE_PHOTO 05_SpurEnd eye=X=7407.363 Y=-17609.776 Z=6797.133 rot=P=-5.000000 Y=-135.211132 R=0.000000 fov=84.00 actor=X=7407.363 Y=-17609.776 Z=6728.133",
+      "GATE_STAGE 3 -> 4 position=X=7407.363 Y=-17609.776 Z=6728.133 dt=0.745",
+      "GATE_PHOTO 06_SpurEast eye=X=7890.425 Y=-17401.768 Z=6779.519 rot=P=-5.000000 Y=-9.796623 R=0.000000 fov=84.00 actor=X=7890.425 Y=-17401.768 Z=6710.519",
+      "GATE_SPUR_ARRIVAL leg=4 distanceCm=15.59",
+      "GATE_STAGE 4 -> 5 position=X=8403.057 Y=-18384.713 Z=6568.017 dt=4.998",
+      "GATE_PHOTO 07_Return eye=X=8403.057 Y=-18384.713 Z=6637.017 rot=P=9.000000 Y=54.000000 R=0.000000 fov=84.00 actor=X=8403.057 Y=-18384.713 Z=6568.017",
+      "GATE_STAGE 5 -> 6 position=X=8403.057 Y=-18384.713 Z=6568.017 dt=0.807",
+      "GATE_PHOTO 08_Distance eye=X=9060.000 Y=-20300.000 Z=8160.000 rot=P=-5.694024 Y=94.380060 R=0.000000 fov=42.00 actor=X=8403.057 Y=-18384.713 Z=6568.017",
+      "GATE_RAIL_TRACK radius=42 halfHeight=96 checks=1921 overlaps=0",
+      "GATE_RESULT status=PASS failures=0 distanceCm=4380.61 peakCenterCm=6905.017 airFrames=0 returnErrorCm=15.59 maxStepPerFrameCm=39.76 screenshots=8",
+      "GATE_TIMING movingFrames=1744 includedSeconds=9.3580 meanFPS=186.36 medianMs=4.627 p95Ms=13.405 maxMs=18.342"
+    ]
+  }
+]

@@ -1,0 +1,151 @@
+{
+ "StoneGate00": [
+  [
+   0,
+   "M_DM_Glaze_Terrain",
+   "M_DN_Road_Terrain"
+  ],
+  [
+   1,
+   "M_DM_Glaze_Rock",
+   "M_DN_Daybreak"
+  ]
+ ],
+ "WaterStreams00": [
+  [
+   0,
+   "M_DM_Glaze_Rock",
+   "M_DN_Daybreak"
+  ],
+  [
+   3,
+   "M_River",
+   "M_DN_Inlet_River"
+  ],
+  [
+   4,
+   "M_DI_Foam",
+   "M_DN_Tide_Foam"
+  ],
+  [
+   5,
+   "M_DI_Spray",
+   "M_DN_Tide_Spray"
+  ]
+ ],
+ "WaterSea00": [
+  [
+   0,
+   "M_Sea",
+   "M_DN_Inlet_Sea"
+  ]
+ ],
+ "DICascade": [
+  [
+   0,
+   "M_DM_Glaze_Rock",
+   "M_DN_Daybreak"
+  ],
+  [
+   2,
+   "M_DI_Foam",
+   "M_DN_Tide_Foam"
+  ],
+  [
+   3,
+   "M_DI_Spray",
+   "M_DN_Tide_Spray"
+  ],
+  [
+   4,
+   "M_River",
+   "M_DN_Inlet_River"
+  ]
+ ],
+ "WallsFarm00": [
+  [
+   0,
+   "M_DM_Glaze_Rock",
+   "M_DN_Daybreak"
+  ]
+ ],
+ "FoliageTree00": [
+  [
+   0,
+   "M_Leaves",
+   "M_DN_SeaPine"
+  ]
+ ],
+ "FoliageTree01": [
+  [
+   0,
+   "M_Leaves",
+   "M_DN_SeaPine"
+  ]
+ ],
+ "FoliageTree02": [
+  [
+   0,
+   "M_Leaves",
+   "M_DN_SeaPine"
+  ]
+ ],
+ "FoliageWild01": [
+  [
+   0,
+   "M_Leaves",
+   "M_DN_SeaPine"
+  ]
+ ],
+ "FoliageWild02": [
+  [
+   0,
+   "M_Leaves",
+   "M_DN_SeaPine"
+  ]
+ ],
+ "GroundLand00": [
+  [
+   0,
+   "M_DN_Chalk_Terrain",
+   "M_DN_Road_Terrain"
+  ],
+  [
+   2,
+   "M_DN_Chalk_TerrainWest",
+   "M_DN_Road_TerrainWest"
+  ],
+  [
+   3,
+   "M_DN_Chalk_TerrainEast",
+   "M_DN_Road_TerrainEast"
+  ],
+  [
+   4,
+   "M_DN_Chalk_TerrainShore",
+   "M_DN_Road_TerrainShore"
+  ]
+ ],
+ "GroundLand01": [
+  [
+   1,
+   "M_DN_Chalk_TerrainWest",
+   "M_DN_Road_TerrainWest"
+  ],
+  [
+   2,
+   "M_DN_Chalk_TerrainEast",
+   "M_DN_Road_TerrainEast"
+  ],
+  [
+   3,
+   "M_DN_Chalk_TerrainNW",
+   "M_DN_Road_TerrainNW"
+  ],
+  [
+   4,
+   "M_DN_Chalk_TerrainShore",
+   "M_DN_Road_TerrainShore"
+  ]
+ ]
+}

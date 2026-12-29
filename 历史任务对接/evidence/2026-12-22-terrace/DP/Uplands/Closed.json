@@ -1,0 +1,31 @@
+{
+  "count": 17,
+  "preserved": 1002,
+  "records": [
+    {
+      "file": "FallsBase.fbx",
+      "source": 76342,
+      "kept": 72256,
+      "removed": 4086,
+      "removed_per_tree": {
+        "Planar slots": 4086
+      },
+      "source_sha256": "43cc055ea0a27eccf52e363cf9cb2ba7035b3f9decd9cb7908a5817618955034",
+      "sha256": "d01548b256081f3a5cde19461578fe48fff2f171f09dcb3da60d889af2dd7237",
+      "slots": [
+        "RockDark",
+        "Rock",
+        "RockWarm",
+        "RockLight",
+        "Crack",
+        "Moss",
+        "Grass",
+        "LeafDeep",
+        "LeafMid",
+        "LeafLight",
+        "LeafSun",
+        "Branch"
+      ]
+    }
+  ]
+}

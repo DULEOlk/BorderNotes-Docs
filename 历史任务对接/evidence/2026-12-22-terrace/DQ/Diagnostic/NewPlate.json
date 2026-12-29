@@ -1,0 +1,90 @@
+{
+  "DJ_ChapelLedge": {
+    "roi": [
+      188,
+      310,
+      688,
+      619
+    ],
+    "rays": 154500,
+    "riven": 154500,
+    "thin3cm": 174,
+    "valid": 104418,
+    "source": {
+      "dry": -0.0102,
+      "prior": -0.0021,
+      "combined": -0.0071
+    },
+    "flip": {
+      "dry": -0.0015,
+      "prior": -0.0027,
+      "combined": -0.0031
+    }
+  },
+  "DL_CliffRoots": {
+    "roi": [
+      53,
+      135,
+      548,
+      556
+    ],
+    "rays": 208395,
+    "riven": 208395,
+    "thin3cm": 73,
+    "valid": 190667,
+    "source": {
+      "dry": 0.0021,
+      "prior": 0.0007,
+      "combined": 0.0021
+    },
+    "flip": {
+      "dry": 0.0035,
+      "prior": -0.0003,
+      "combined": 0.0027
+    }
+  },
+  "08_TwinArch": {
+    "roi": [
+      31,
+      437,
+      392,
+      798
+    ],
+    "rays": 130321,
+    "riven": 130321,
+    "thin3cm": 2,
+    "valid": 99902,
+    "source": {
+      "dry": 0.0098,
+      "prior": 0.0004,
+      "combined": 0.0061
+    },
+    "flip": {
+      "dry": 0.0047,
+      "prior": 0.012,
+      "combined": 0.0119
+    }
+  },
+  "DI_PierShoe": {
+    "roi": [
+      135,
+      196,
+      478,
+      481
+    ],
+    "rays": 97755,
+    "riven": 97755,
+    "thin3cm": 0,
+    "valid": 87721,
+    "source": {
+      "dry": -0.0056,
+      "prior": 0.0006,
+      "combined": -0.0036
+    },
+    "flip": {
+      "dry": 0.0026,
+      "prior": -0.0001,
+      "combined": 0.0021
+    }
+  }
+}

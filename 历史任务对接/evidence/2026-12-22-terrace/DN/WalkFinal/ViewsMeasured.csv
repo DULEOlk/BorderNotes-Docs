@@ -1,0 +1,3 @@
+view,projection,eye_x_cm,eye_y_cm,eye_z_cm,pitch_deg,yaw_deg,roll_deg,fov_deg,ortho_width_cm,pixels_x,pixels_y,warm_frames,samples,wall_s,fps,median_ms,p95_ms,max_ms,one_percent_low_fps,p99_wall_ms,triangle_samples,gpu_positive_samples
+29_Meadow,perspective,-8700.000,-1000.000,7213.300,-4.000770,-71.774925,0.000000,84.000,0.000,1600,900,70,360,6.771573,53.163,18.661,20.789,22.316,46.029,21.502,356,360
+03_Piazza,perspective,6834.500,-11720.000,7574.000,4.719576,139.300181,0.000000,79.000,0.000,1600,900,70,360,7.683285,46.855,21.412,23.184,24.377,41.674,23.819,354,360

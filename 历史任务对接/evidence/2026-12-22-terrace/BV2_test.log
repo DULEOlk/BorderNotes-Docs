@@ -1,0 +1,48 @@
+00:01.843  blend            | Read blend: "F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BV2_Chapel.blend"
+Traceback (most recent call last):
+  File "F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BR_routes.py", line 115, in <module>
+    run()
+    ~~~^^
+BR_STATIC 5.1.2 BV2_Chapel.blend
+PATH bridge entry: max dz 0.184, failures 0
+PATH upper court: max dz 0.509, failures 7
+PATH middle turn: max dz 0.167, failures 0
+PATH lower return: max dz 0.166, failures 0
+PATH bridge return: max dz 0.166, failures 0
+PATH overlook: max dz 0.170, failures 0
+PATH lower plaza: max dz 0.014, failures 0
+LANDING bridge: 2 m square, failures 0
+LANDING bridge turn: 2 m square, failures 0
+LANDING middle turn: 2 m square, failures 0
+LANDING lower: 2 m square, failures 0
+LANDING below view: 2 m square, failures 0
+LANDING on view: 2 m square, failures 0
+LOOKOUT 9 x 0.17 m steps, failures 0
+CHECK upper court (37.478, 7.130) expected 96.140 +/-0.1, got 96.315 BV | Border stones.001, jump 0.175
+CHECK upper court (37.577, 7.139) expected 96.140 +/-0.1, got 96.655 BV | Border stones.001, jump 0.340
+CHECK upper court (37.676, 7.148) expected 96.140 +/-0.1, got 96.655 BV | Border stones.001, jump 0.000
+CHECK upper court (37.775, 7.157) expected 96.140 +/-0.1, got 96.655 BV | Border stones.001, jump 0.000
+BR_SUMMARY paths=7 offsets=(0, -0.6, 0.6, -1, 1) landings=6 rays=10506 failures=7
+  File "F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BR_routes.py", line 110, in run
+    raise RuntimeError(f"BR route audit found {errors} out-of-bounds samples")
+RuntimeError: BR route audit found 7 out-of-bounds samples
+Model BV2_Chapel.blend Route [(56.5, 23), (56.5, 15), (54.65, 12), (54.65, 8.25)] Pitch <= 0.05 m, offsets -0.5..0.5 m
+Floor sample count 1545 min/max 85.14600372314453 85.16000366210938 minimum overhead m 2.567737426757816
+Width at heights 0.2,1,1.8 m 18 cross sections 1.7999992370605469 1.8110008239746094
+Errors 0 []
+BU_CLEARANCE_PASS
+00:05.093  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:06.109  cycles           | WARNING Failed to execute query: unable to open database file (code: 14)
+                            | Statement: PRAGMA synchronous = OFF;
+                            | 
+00:06.109  cycles           | WARNING Error when configuring the database.
+                            | Unable to initialize the OptiX cache database at path C:\Users\DULEOLK\AppData\Local/NVIDIA/OptixCache/optix7cache.db. Delete or rename the file if this problem persists.
+00:11.156  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BV2_try_gardens.jpg'
+00:14.093  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BV2_try_upper.jpg'
+00:16.531  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BV2_try_lower.jpg'
+00:18.859  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BV2_try_portal.jpg'
+00:21.281  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BV2_try_front.jpg'
+00:24.031  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BV2_try_stairs.jpg'
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

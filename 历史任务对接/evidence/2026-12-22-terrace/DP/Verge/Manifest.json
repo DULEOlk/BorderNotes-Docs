@@ -1,0 +1,588 @@
+{
+  "map": "/Game/CypressDO/L_Harbour",
+  "purpose": "additive road-verge meshes",
+  "source": "DO/Audit.json snapshots.after",
+  "materials": [
+    "DNGrass",
+    "DNPetal",
+    "DNStem",
+    "DNRock"
+  ],
+  "transform": "identity",
+  "axis_forward": "-Y",
+  "axis_up": "Z",
+  "units": "m",
+  "collision": "NoCollision",
+  "vertex_colors": "Col REPLACE",
+  "wind": "UV1.x",
+  "parts": [
+    {
+      "mesh": "DPVerge01",
+      "site": "gate and camp roads",
+      "materials": [
+        "DNGrass",
+        "DNPetal",
+        "DNStem",
+        "DNRock"
+      ],
+      "lod_threshold": 0.59,
+      "switch": 0.59,
+      "cast_shadow": true,
+      "near": {
+        "name": "DPVerge01",
+        "sha256": "a8deba66cea3f6f2b2e5c4fddb451d1f3dabaf868ae6cdb605184493c552da55",
+        "triangles": 29002,
+        "vertices": 44822,
+        "bounds": [
+          [
+            9.334915161132812,
+            164.0702667236328,
+            44.77290725708008
+          ],
+          [
+            129.28445434570312,
+            224.57850646972656,
+            70.5576400756836
+          ]
+        ],
+        "by_material": {
+          "0": 23942,
+          "2": 684,
+          "1": 4184,
+          "3": 192
+        }
+      },
+      "far": {
+        "name": "DPVerge01_Far",
+        "sha256": "b7fbcdb5403b7fed7c2a57629a2b7ff778cb890420bd6ce93ec2ef4ecee4789e",
+        "triangles": 4360,
+        "vertices": 11826,
+        "bounds": [
+          [
+            9.346939086914062,
+            164.1389617919922,
+            44.78076934814453
+          ],
+          [
+            129.26214599609375,
+            224.52166748046875,
+            70.55702209472656
+          ]
+        ],
+        "by_material": {
+          "0": 3144,
+          "2": 228,
+          "1": 844,
+          "3": 144
+        }
+      },
+      "counts": {
+        "grass": 663,
+        "stem": 38,
+        "stone": 3
+      },
+      "types": {
+        "01 climb": 331,
+        "05 grain": 264,
+        "01 gate": 109
+      }
+    },
+    {
+      "mesh": "DPVerge02",
+      "site": "north woods",
+      "materials": [
+        "DNGrass",
+        "DNPetal",
+        "DNStem",
+        "DNRock"
+      ],
+      "lod_threshold": 0.51,
+      "switch": 0.51,
+      "cast_shadow": true,
+      "near": {
+        "name": "DPVerge02",
+        "sha256": "c6b6a8c6db13856d3ab41e378ce5d89fd20334ab981d0b8287cf8ad2fba190c6",
+        "triangles": 80540,
+        "vertices": 126540,
+        "bounds": [
+          [
+            -166.852294921875,
+            59.16944122314453,
+            59.20124435424805
+          ],
+          [
+            -77.42420959472656,
+            165.680419921875,
+            72.40047454833984
+          ]
+        ],
+        "by_material": {
+          "0": 69976,
+          "2": 1188,
+          "1": 8160,
+          "3": 1216
+        }
+      },
+      "far": {
+        "name": "DPVerge02_Far",
+        "sha256": "86aa3fcd49a4a3bfbc965a0e385feae887b77de838ba92649d4cea18271c58fa",
+        "triangles": 12142,
+        "vertices": 34248,
+        "bounds": [
+          [
+            -166.71286010742188,
+            59.21761703491211,
+            59.208251953125
+          ],
+          [
+            -77.46553039550781,
+            165.68142700195312,
+            72.40702056884766
+          ]
+        ],
+        "by_material": {
+          "0": 9308,
+          "2": 396,
+          "1": 1526,
+          "3": 912
+        }
+      },
+      "counts": {
+        "grass": 1882,
+        "stem": 66,
+        "stone": 19
+      },
+      "types": {
+        "03 spring": 656,
+        "08 pit": 1311
+      }
+    },
+    {
+      "mesh": "DPVerge03",
+      "site": "farm lane",
+      "materials": [
+        "DNGrass",
+        "DNPetal",
+        "DNStem",
+        "DNRock"
+      ],
+      "lod_threshold": 0.56,
+      "switch": 0.56,
+      "cast_shadow": true,
+      "near": {
+        "name": "DPVerge03",
+        "sha256": "1b30575a2b6e2986504a92fd4a8ce7cb2aec445a72f915e83648f9d04a8a5add",
+        "triangles": 43804,
+        "vertices": 69769,
+        "bounds": [
+          [
+            -113.45399475097656,
+            108.95147705078125,
+            64.00347137451172
+          ],
+          [
+            7.223516941070557,
+            169.5388641357422,
+            67.35692596435547
+          ]
+        ],
+        "by_material": {
+          "0": 38884,
+          "2": 378,
+          "1": 4222,
+          "3": 320
+        }
+      },
+      "far": {
+        "name": "DPVerge03_Far",
+        "sha256": "0e1feb8c3f926c2a0f8eecb95b3cd8a7f8e1771b8e6be910d61e50d86da7ff1e",
+        "triangles": 6894,
+        "vertices": 19131,
+        "bounds": [
+          [
+            -113.45399475097656,
+            108.99951171875,
+            64.00352478027344
+          ],
+          [
+            7.223516941070557,
+            169.48654174804688,
+            67.32339477539062
+          ]
+        ],
+        "by_material": {
+          "0": 5284,
+          "2": 282,
+          "1": 1088,
+          "3": 240
+        }
+      },
+      "counts": {
+        "grass": 1079,
+        "stem": 47,
+        "stone": 5
+      },
+      "types": {
+        "03 spring": 9,
+        "05 grain": 942,
+        "05 mill": 180
+      }
+    },
+    {
+      "mesh": "DPVerge04",
+      "site": "beacon",
+      "materials": [
+        "DNGrass",
+        "DNPetal",
+        "DNStem",
+        "DNRock"
+      ],
+      "lod_threshold": 0.53,
+      "switch": 0.53,
+      "cast_shadow": true,
+      "near": {
+        "name": "DPVerge04",
+        "sha256": "f071c655038df9f382d8b4d51e62a2790245c0c6f6187bf9ff52140150fe2039",
+        "triangles": 104024,
+        "vertices": 162760,
+        "bounds": [
+          [
+            57.96989822387695,
+            -211.95713806152344,
+            63.592002868652344
+          ],
+          [
+            162.62356567382812,
+            -145.99085998535156,
+            95.35074615478516
+          ]
+        ],
+        "by_material": {
+          "0": 88578,
+          "3": 1152,
+          "2": 1818,
+          "1": 12476
+        }
+      },
+      "far": {
+        "name": "DPVerge04_Far",
+        "sha256": "9927d0bbb2d7960210b4576e79a2c41e9887397ceabe2322f17fc7483bac88cc",
+        "triangles": 15526,
+        "vertices": 43245,
+        "bounds": [
+          [
+            58.11554718017578,
+            -211.84600830078125,
+            63.59872817993164
+          ],
+          [
+            162.4755859375,
+            -146.03024291992188,
+            95.35074615478516
+          ]
+        ],
+        "by_material": {
+          "0": 11724,
+          "3": 864,
+          "2": 606,
+          "1": 2332
+        }
+      },
+      "counts": {
+        "grass": 2447,
+        "stone": 18,
+        "stem": 101
+      },
+      "types": {
+        "07 cape": 2566
+      }
+    },
+    {
+      "mesh": "DPVerge05",
+      "site": "western cliffs",
+      "materials": [
+        "DNGrass",
+        "DNPetal",
+        "DNStem",
+        "DNRock"
+      ],
+      "lod_threshold": 0.53,
+      "switch": 0.53,
+      "cast_shadow": true,
+      "near": {
+        "name": "DPVerge05",
+        "sha256": "bdbdd244ec4fdb8c54854d48540c99d67c0a402c2ad0e976891c3626429872bc",
+        "triangles": 57196,
+        "vertices": 92346,
+        "bounds": [
+          [
+            -65.84584045410156,
+            -196.35635375976562,
+            65.69266510009766
+          ],
+          [
+            57.97050857543945,
+            -117.14179229736328,
+            82.10701751708984
+          ]
+        ],
+        "by_material": {
+          "0": 50352,
+          "2": 456,
+          "1": 5940,
+          "3": 448
+        }
+      },
+      "far": {
+        "name": "DPVerge05_Far",
+        "sha256": "82d30953149243e6d6513fd50d630057060f17efd0af37401c20a6a9edff9d1f",
+        "triangles": 9296,
+        "vertices": 25512,
+        "bounds": [
+          [
+            -65.76949310302734,
+            -196.28822326660156,
+            65.70484161376953
+          ],
+          [
+            57.97732162475586,
+            -117.30327606201172,
+            82.09317779541016
+          ]
+        ],
+        "by_material": {
+          "0": 6866,
+          "2": 432,
+          "1": 1662,
+          "3": 336
+        }
+      },
+      "counts": {
+        "grass": 1479,
+        "stem": 72,
+        "stone": 7
+      },
+      "types": {
+        "07 cape": 1558
+      }
+    },
+    {
+      "mesh": "DPVerge06",
+      "site": "north cove",
+      "materials": [
+        "DNGrass",
+        "DNPetal",
+        "DNStem",
+        "DNRock"
+      ],
+      "lod_threshold": 0.54,
+      "switch": 0.54,
+      "cast_shadow": true,
+      "near": {
+        "name": "DPVerge06",
+        "sha256": "6c8848abda02650606c38db8055d5f822230f07b20227fd61eee71cc2ae2d3c1",
+        "triangles": 38526,
+        "vertices": 63506,
+        "bounds": [
+          [
+            -121.7941665649414,
+            -136.05746459960938,
+            61.17147445678711
+          ],
+          [
+            -66.33865356445312,
+            0.29808133840560913,
+            73.02332305908203
+          ]
+        ],
+        "by_material": {
+          "0": 33802,
+          "2": 324,
+          "1": 3824,
+          "3": 576
+        }
+      },
+      "far": {
+        "name": "DPVerge06_Far",
+        "sha256": "23ba0154de0cf0ca5aa8aa9fc227499e7d9729a9f106f3399613d4ad81788fa8",
+        "triangles": 6226,
+        "vertices": 17292,
+        "bounds": [
+          [
+            -121.77052307128906,
+            -136.03778076171875,
+            61.17399978637695
+          ],
+          [
+            -66.337890625,
+            0.20876437425613403,
+            73.03518676757812
+          ]
+        ],
+        "by_material": {
+          "0": 4556,
+          "2": 252,
+          "1": 986,
+          "3": 432
+        }
+      },
+      "counts": {
+        "grass": 1087,
+        "stem": 42,
+        "stone": 9
+      },
+      "types": {
+        "07 cape": 1138
+      }
+    },
+    {
+      "mesh": "DPVerge07",
+      "site": "south shore",
+      "materials": [
+        "DNGrass",
+        "DNPetal",
+        "DNStem",
+        "DNRock"
+      ],
+      "lod_threshold": 0.6,
+      "switch": 0.6,
+      "cast_shadow": true,
+      "near": {
+        "name": "DPVerge07",
+        "sha256": "06603f33acb75a406691d1e5db87f10b606a1882c5d4fbdd83007e9cb8e35809",
+        "triangles": 56182,
+        "vertices": 90907,
+        "bounds": [
+          [
+            121.13226318359375,
+            -10.825417518615723,
+            23.00040626525879
+          ],
+          [
+            187.85240173339844,
+            175.6886444091797,
+            28.99247932434082
+          ]
+        ],
+        "by_material": {
+          "0": 50680,
+          "2": 408,
+          "1": 4774,
+          "3": 320
+        }
+      },
+      "far": {
+        "name": "DPVerge07_Far",
+        "sha256": "50a301d930d0c4a7038df8fe043a0af01bf65c0a8f3239377bdd861db6f6890f",
+        "triangles": 8666,
+        "vertices": 24216,
+        "bounds": [
+          [
+            121.17152404785156,
+            -10.801019668579102,
+            23.00040626525879
+          ],
+          [
+            187.81715393066406,
+            175.587158203125,
+            28.99247932434082
+          ]
+        ],
+        "by_material": {
+          "0": 6856,
+          "2": 324,
+          "1": 1246,
+          "3": 240
+        }
+      },
+      "counts": {
+        "grass": 1523,
+        "stem": 54,
+        "stone": 5
+      },
+      "types": {
+        "06 strand": 1582
+      }
+    },
+    {
+      "mesh": "DPVerge08",
+      "site": "river mouth",
+      "materials": [
+        "DNGrass",
+        "DNPetal",
+        "DNStem",
+        "DNRock"
+      ],
+      "lod_threshold": 0.63,
+      "switch": 0.63,
+      "cast_shadow": true,
+      "near": {
+        "name": "DPVerge08",
+        "sha256": "2caa5ac21dfe75d3a33adc32e0981523dfb58727ea1c9057ae4e35d3fb69b3f2",
+        "triangles": 105048,
+        "vertices": 168476,
+        "bounds": [
+          [
+            70.1752700805664,
+            175.95162963867188,
+            25.119821548461914
+          ],
+          [
+            180.5347900390625,
+            390.1238098144531,
+            58.999183654785156
+          ]
+        ],
+        "by_material": {
+          "0": 93230,
+          "2": 882,
+          "1": 9976,
+          "3": 960
+        }
+      },
+      "far": {
+        "name": "DPVerge08_Far",
+        "sha256": "288f5da6b8efdb9141c765e0062cc4855287c8b4fb2774cbf46f73d92f2caa92",
+        "triangles": 16658,
+        "vertices": 46245,
+        "bounds": [
+          [
+            70.21602630615234,
+            175.9498291015625,
+            25.119821548461914
+          ],
+          [
+            180.479736328125,
+            390.0826416015625,
+            58.999183654785156
+          ]
+        ],
+        "by_material": {
+          "0": 12658,
+          "2": 678,
+          "1": 2602,
+          "3": 720
+        }
+      },
+      "counts": {
+        "grass": 2656,
+        "stem": 113,
+        "stone": 15
+      },
+      "types": {
+        "01 climb": 320,
+        "04 east": 1219,
+        "06 strand": 1245
+      }
+    }
+  ],
+  "totals": {
+    "near": 514322,
+    "far": 79768
+  },
+  "sums": {
+    "grass": 12816,
+    "stem": 533,
+    "stone": 81
+  }
+}

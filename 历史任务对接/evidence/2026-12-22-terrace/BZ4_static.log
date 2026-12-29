@@ -1,0 +1,273 @@
+00:05.625  blend            | Read blend: "F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BZ4_Terrain.blend"
+STONE_MESH BZ Gate | Stone shoulders open_edges 0 volume 229.8224
+CREST 0 (90.72, 169.33, 72.12) foot (90.78, 169.4, 66.65)
+0 0 outside (91.62, 169.84, 66.74) old 92.52
+0 1 outside (92.61, 170.18, 68.92) old 91.43
+0 2 outside (92.32, 170.08, 71.42) old None
+CREST 1 (90.16, 170.76, 71.18) foot (90.22, 170.79, 67.02)
+1 0 outside (90.83, 170.61, 67.26) old 91.66
+1 1 outside (91.64, 170.56, 68.87) old 91.03
+1 2 outside (91.42, 170.55, 70.78) old None
+CREST 2 (91.65, 167.9, 71.57) foot (91.64, 167.96, 66.72)
+2 0 outside (92.49, 167.72, 66.86) old 93.66
+2 1 outside (93.44, 167.62, 68.71) old 92.77
+2 2 outside (93.17, 167.63, 70.9) old 91.67
+CREST 3 (92.34, 170.17, 69.01) foot (92.31, 170.18, 63.17)
+3 0 outside (92.89, 170.38, 63.31) old 93.53
+3 1 outside (92.82, 169.61, 65.55) old 93.15
+3 2 outside (93.84, 170.63, 68.03) old 91.29
+CREST 4 (89.36, 171.88, 69.81) foot (89.14, 171.91, 66.46)
+4 0 outside (89.66, 171.8, 66.58) old 90.49
+4 1 outside (90.1, 171.77, 68.05) old 89.46
+4 2 outside (90.45, 171.75, 69.43) old 88.47
+CREST 5 (89.44, 173.07, 68.34) foot (89.15, 173.1, 63.28)
+5 0 outside (89.58, 173.1, 63.35) old 90.51
+5 1 outside (89.62, 173.12, 65.15) old 89.15
+5 2 outside (90.61, 173.14, 67.42) old 88.13
+CREST 6 (88.5, 174.91, 67.3) foot (88.37, 174.95, 62.85)
+6 0 outside (88.79, 175.41, 62.76) old 89.09
+6 1 outside (88.84, 174.99, 64.49) old 88.48
+6 2 outside (89.66, 176.01, 66.34) old 87.6
+CREST 7 (88.08, 176.23, 67.18) foot (87.89, 176.22, 64.01)
+7 0 outside (88.17, 176.03, 64.1) old 88.47
+7 1 outside (88.54, 175.94, 65.3) old 88.02
+7 2 outside (88.93, 175.8, 66.72) old 87.49
+CREST 8 (87.88, 178.16, 66.96) foot (87.81, 178.2, 64.08)
+8 0 outside (88.13, 178.05, 64.02) old 89.41
+8 1 outside (88.51, 178.0, 65.1) old 88.81
+8 2 outside (88.74, 177.92, 66.4) old 88.08
+CREST 9 (87.86, 179.48, 66.55) foot (87.79, 179.49, 64.83)
+9 0 outside (88.06, 179.26, 64.85) old 89.16
+9 1 outside (88.41, 179.15, 65.46) old 89.03
+9 2 outside (88.6, 178.99, 66.19) old 88.37
+STONE_MESH BZ Gate | Stone splinters open_edges 0 volume 6.8019
+STONE_MESH BZ Gate | Stone lips open_edges 0 volume 75.7357
+CREST 0 (88.75, 171.62, 70.11) foot (88.61, 171.66, 68.56)
+0 0 outside (88.93, 171.75, 68.44) old 89.19
+0 1 outside (89.28, 171.82, 69.31) old 88.43
+0 2 outside (89.5, 171.92, 69.92) old None
+CREST 1 (88.27, 172.65, 69.18) foot (88.18, 172.69, 66.71)
+1 0 outside (88.42, 172.43, 66.87) old 89.13
+1 1 outside (88.75, 172.32, 67.88) old 88.57
+1 2 outside (88.92, 172.16, 68.99) old 88.09
+CREST 2 (88.34, 173.88, 68.63) foot (87.95, 173.92, 64.96)
+2 0 outside (88.24, 174.03, 64.98) old 88.6
+2 1 outside (88.61, 174.1, 66.29) old 87.98
+2 2 outside (89.14, 174.2, 67.91) old 87.27
+CREST 3 (88.07, 175.25, 68.03) foot (87.74, 175.28, 64.52)
+3 0 outside (87.95, 175.21, 64.52) old 88.43
+3 1 outside (88.26, 175.18, 65.82) old 87.93
+3 2 outside (88.64, 175.15, 67.43) old 87.31
+CREST 4 (87.97, 176.47, 67.55) foot (87.67, 176.49, 64.42)
+4 0 outside (87.97, 176.34, 64.45) old 88.29
+4 1 outside (88.34, 176.28, 65.54) old 87.87
+4 2 outside (88.78, 176.19, 66.92) old 87.35
+CREST 5 (87.7, 177.85, 67.06) foot (87.61, 177.85, 64.95)
+5 0 outside (87.96, 177.68, 64.9) old 88.75
+5 1 outside (88.33, 177.61, 65.7) old 88.28
+5 2 outside (88.57, 177.48, 66.58) old 87.75
+CREST 6 (87.39, 178.66, 66.73) foot (87.3, 178.68, 65.37)
+6 0 outside (87.57, 178.71, 65.31) old 89.08
+6 1 outside (87.9, 178.73, 65.8) old 88.83
+6 2 outside (88.08, 178.77, 66.4) old 88.06
+STONE_MESH BZ Gate | Stone footholds open_edges 0 volume 113.652
+CREST 0 (93.3, 170.72, 65.46) foot (90.67, 170.72, 65.46)
+0 0 outside (94.05, 167.24, 63.6) old 95.49
+0 1 outside (95.05, 167.48, 63.73) old 95.3
+0 2 outside (95.37, 167.87, 63.93) old 94.96
+CREST 1 (89.48, 174.52, 64.12) foot (86.98, 174.52, 64.12)
+1 0 outside (90.81, 172.06, 62.54) old 92.07
+1 1 outside (91.62, 172.23, 62.65) old 91.86
+1 2 outside (91.85, 172.5, 62.82) old 91.53
+WALL 161 xz (high to low) [(72, 89.72), (71, 90.08), (70, 92.55), (69, 94.39), (68, 94.85), (67, 95.31), (66, 95.77), (65, 96.23), (64, 96.69), (63, 97.16), (62, 97.62), (61, 98.08), (60, 98.54), (59, 102.85), (58, 103.1), (57, 103.35), (56, 103.6), (55, 103.84), (54, 104.08), (53, 104.29)]
+WALL 162 xz (high to low) [(72, 89.28), (71, 91.11), (70, 94.09), (69, 94.52), (68, 94.94), (67, 95.37), (66, 95.79), (65, 96.22), (64, 96.64), (63, 97.07), (62, 97.49), (61, 97.92), (60, 98.34), (59, 102.6), (58, 102.85), (57, 103.1), (56, 103.35), (55, 103.6), (54, 103.84), (53, 104.09)]
+WALL 163 xz (high to low) [(72, 89.5), (71, 92.25), (70, 93.77), (69, 94.26), (68, 94.71), (67, 95.13), (66, 95.56), (65, 95.98), (64, 96.41), (63, 96.83), (62, 97.26), (61, 97.68), (60, 98.42), (59, 100.04), (58, 102.6), (57, 102.85), (56, 103.1), (55, 103.35), (54, 103.6), (53, 103.84)]
+WALL 164 xz (high to low) [(72, None), (71, 92.68), (70, 93.44), (69, 93.93), (68, 94.42), (67, 94.9), (66, 95.33), (65, 95.75), (64, 96.18), (63, 96.6), (62, 97.03), (61, 97.45), (60, 98.93), (59, 100.56), (58, 102.35), (57, 102.6), (56, 102.85), (55, 103.13), (54, 103.46), (53, 103.8)]
+WALL 165 xz (high to low) [(72, None), (71, 92.61), (70, 93.1), (69, 93.6), (68, 94.09), (67, 94.58), (66, 95.08), (65, 95.52), (64, 95.94), (63, 96.37), (62, 96.79), (61, 97.83), (60, 99.45), (59, 101.07), (58, 102.15), (57, 102.49), (56, 102.84), (55, 103.18), (54, 103.52), (53, 103.87)]
+WALL 166 xz (high to low) [(72, None), (71, 92.28), (70, 92.77), (69, 93.26), (68, 93.76), (67, 94.25), (66, 94.74), (65, 95.23), (64, 95.71), (63, 96.14), (62, 96.73), (61, 98.35), (60, 99.69), (59, 100.83), (58, 101.69), (57, 102.32), (56, 102.7), (55, 103.05), (54, 103.39), (53, 103.73)]
+WALL 167 xz (high to low) [(72, None), (71, 91.88), (70, 92.38), (69, 92.88), (68, 93.38), (67, 93.88), (66, 94.38), (65, 94.88), (64, 95.38), (63, 95.88), (62, 96.88), (61, 98.02), (60, 99.17), (59, 100.31), (58, 101.1), (57, 101.74), (56, 102.37), (55, 102.91), (54, 103.25), (53, 103.6)]
+WALL 168 xz (high to low) [(72, None), (71, None), (70, 91.97), (69, 92.47), (68, 92.97), (67, 93.47), (66, 93.98), (65, 94.45), (64, 94.84), (63, 95.24), (62, 95.64), (61, 96.15), (60, 97.92), (59, 99.68), (58, 100.52), (57, 101.15), (56, 101.79), (55, 102.42), (54, 103.05), (53, 103.46)]
+WALL 169 xz (high to low) [(72, None), (71, None), (70, 91.57), (69, 92.07), (68, 92.57), (67, 92.99), (66, 93.38), (65, 93.78), (64, 94.18), (63, 94.57), (62, 94.97), (61, 95.37), (60, 95.76), (59, 96.71), (58, 98.47), (57, 99.9), (56, 100.85), (55, 101.76), (54, 102.47), (53, 103.1)]
+WALL 170 xz (high to low) [(72, None), (71, None), (70, 91.13), (69, 91.52), (68, 91.92), (67, 92.32), (66, 92.71), (65, 93.11), (64, 93.51), (63, 93.9), (62, 94.3), (61, 94.7), (60, 95.09), (59, 95.49), (58, 95.89), (57, 97.27), (56, 98.75), (55, 100.03), (54, 100.94), (53, 101.86)]
+WALL 171 xz (high to low) [(72, None), (71, None), (70, None), (69, 90.16), (68, 90.9), (67, 91.34), (66, 91.76), (65, 92.23), (64, 92.71), (63, 93.18), (62, 93.63), (61, 94.03), (60, 94.43), (59, 94.82), (58, 95.22), (57, 95.62), (56, 96.06), (55, 97.6), (54, 98.89), (53, 100.13)]
+WALL 172 xz (high to low) [(72, None), (71, None), (70, None), (69, 88.33), (68, 89.07), (67, 89.81), (66, 90.56), (65, 91.16), (64, 91.55), (63, 91.94), (62, 92.37), (61, 92.84), (60, 93.32), (59, 93.79), (58, 94.27), (57, 94.74), (56, 95.22), (55, 95.69), (54, 96.45), (53, 97.74)]
+WALL 173 xz (high to low) [(72, None), (71, None), (70, None), (69, 87.53), (68, 87.96), (67, 88.4), (66, 88.84), (65, 89.47), (64, 90.22), (63, 90.96), (62, 91.37), (61, 91.76), (60, 92.16), (59, 92.55), (58, 92.97), (57, 93.45), (56, 93.92), (55, 94.4), (54, 94.87), (53, 95.37)]
+WALL 174 xz (high to low) [(72, None), (71, None), (70, None), (69, None), (68, 87.29), (67, 87.73), (66, 88.17), (65, 88.61), (64, 89.05), (63, 89.49), (62, 89.93), (61, 90.62), (60, 91.19), (59, 91.58), (58, 91.98), (57, 92.37), (56, 92.76), (55, 93.16), (54, 93.58), (53, 94.06)]
+WALL 175 xz (high to low) [(72, None), (71, None), (70, None), (69, None), (68, 87.11), (67, 87.5), (66, 87.89), (65, 88.28), (64, 88.67), (63, 89.06), (62, 89.45), (61, 89.84), (60, 90.23), (59, 90.62), (58, 91.01), (57, 91.4), (56, 91.8), (55, 92.19), (54, 92.58), (53, 92.98)]
+WALL 176 xz (high to low) [(72, None), (71, None), (70, None), (69, None), (68, None), (67, 87.35), (66, 87.74), (65, 88.13), (64, 88.52), (63, 88.91), (62, 89.41), (61, 89.94), (60, 90.47), (59, 90.72), (58, 90.89), (57, 91.14), (56, 91.55), (55, 91.97), (54, 92.39), (53, 92.78)]
+WALL 177 xz (high to low) [(72, None), (71, None), (70, None), (69, None), (68, None), (67, 87.26), (66, 87.8), (65, 88.33), (64, 88.87), (63, 89.4), (62, 89.94), (61, 90.2), (60, 90.43), (59, 90.62), (58, 90.78), (57, 90.95), (56, 91.28), (55, 91.68), (54, 92.09), (53, 92.51)]
+WALL 178 xz (high to low) [(72, None), (71, None), (70, None), (69, None), (68, None), (67, 87.21), (66, 88.33), (65, 88.86), (64, 89.4), (63, 89.69), (62, 89.92), (61, 90.15), (60, 90.34), (59, 90.51), (58, 90.68), (57, 90.84), (56, 91.02), (55, 91.41), (54, 91.8), (53, 92.22)]
+WALL 179 xz (high to low) [(72, None), (71, None), (70, None), (69, None), (68, None), (67, None), (66, 88.63), (65, 89.17), (64, 89.4), (63, 89.63), (62, 89.86), (61, 90.06), (60, 90.23), (59, 90.4), (58, 90.57), (57, 90.73), (56, 90.9), (55, 91.15), (54, 91.54), (53, 91.93)]
+WALL 180 xz (high to low) [(72, None), (71, None), (70, None), (69, None), (68, None), (67, None), (66, 88.02), (65, 88.92), (64, 89.17), (63, 89.35), (62, 89.54), (61, 89.72), (60, 89.91), (59, 90.1), (58, 90.29), (57, 90.49), (56, 90.68), (55, 90.88), (54, 91.17), (53, 91.66)]
+WALL 181 xz (high to low) [(72, None), (71, None), (70, None), (69, None), (68, None), (67, None), (66, None), (65, 88.41), (64, 89.01), (63, 89.18), (62, 89.36), (61, 89.53), (60, 89.7), (59, 89.87), (58, 90.06), (57, 90.29), (56, 90.51), (55, 90.74), (54, 90.97), (53, 91.51)]
+BODY TOTAL 261 self_crossing 0
+BZ_GATE_QA_PASS
+BX_INTEGRITY BZ4_Terrain.blend 5.1.2 2eda7143c33eaff3a071d4560169df1617d83bbac7695ef5ca711e8e5563f943
+PROTECTED 487 meshes {'bridge': 6, 'chapel_foundations': 60, 'chapel_gardens': 312, 'chapel_rocks': 29, 'church': 7, 'gate_footings': 1, 'right_steps': 6, 'terraces': 8, 'town_rocks': 58}
+BRIDGE_VISIBLE ['BV Bridge | Cross-laid paving', 'BV Bridge | Parapet coping and cornice', 'BW | Twin stone arches and river pier', 'Chapel | Bridge and stepped lookout']
+PROTECTED_COMPARE 487 changed 0 []
+BX_DOOR_MANIFEST c406c0b33f3736563f4a3c89b5120245160a9b9d53990211c97d5719c3359a5c
+PLOT 1 Gate watch center [94.5, 146.0, 74.0] out [-0.9993900060653687, 0.0348999984562397] door [91.29949951171875, 146.11180114746094, 74.2300033569336]
+PLOT 2 Smithy center [95.5, 134.0, 74.0] out [-0.9902700185775757, 0.13917000591754913] door [91.78399658203125, 134.52220153808594, 74.2300033569336]
+PLOT 3 House center [94.5, 123.5, 74.0] out [-0.9925500154495239, -0.1218700036406517] door [90.92440032958984, 123.06099700927734, 74.2300033569336]
+PLOT 4 Stable center [77.5, 146.0, 74.0] out [0.9975600242614746, 0.06976000219583511] door [81.39299774169922, 146.27220153808594, 74.2300033569336]
+PLOT 5 House center [76.0, 135.0, 74.0] out [0.9659299850463867, 0.2588199973106384] door [79.47969818115234, 135.93240356445312, 74.2300033569336]
+PLOT 6 Storehouse center [88.0, 116.0, 74.0] out [-0.8829500079154968, -0.46946999430656433] door [84.81919860839844, 114.30870056152344, 74.2300033569336]
+PLOT 7 House center [80.0, 105.0, 74.0] out [-0.9961900115013123, 0.08715999871492386] door [76.41120147705078, 105.31400299072266, 74.2300033569336]
+PLOT 8 House center [80.0, 94.5, 74.0] out [-0.9998499751091003, -0.01744999922811985] door [76.14810180664062, 94.43280029296875, 74.2300033569336]
+PLOT 9 House center [76.0, 84.0, 74.0] out [-0.3090200126171112, 0.9510599970817566] door [74.88680267333984, 87.42620086669922, 74.2300033569336]
+PLOT 10 Tavern center [60.0, 86.0, 74.0] out [-0.10452999919652939, 0.9945200085639954] door [59.46659851074219, 91.07450103759766, 74.2300033569336]
+PLOT 11 Registry center [23.9, 95.03, 74.0] out [0.9781500101089478, 0.20791000127792358] door [29.177099227905273, 96.15170288085938, 74.2300033569336]
+PLOT 12 Grocer center [58.0, 126.0, 74.0] out [-0.05234000086784363, -0.9986299872398376] door [57.79840087890625, 122.15280151367188, 74.2300033569336]
+PLOT 13 House center [42.0, 84.0, 74.0] out [0.15643000602722168, 0.9876899719238281] door [42.64179992675781, 88.052001953125, 74.2300033569336]
+PLOT 14 House center [42.5, 123.0, 74.0] out [0.9902700185775757, 0.13917000591754913] door [46.06740188598633, 123.50140380859375, 74.2300033569336]
+PLOT 15 House center [52.0, 139.0, 74.0] out [-0.05234000086784363, -0.9986299872398376] door [51.811500549316406, 135.40240478515625, 74.2300033569336]
+PLOT 16 House center [63.0, 142.0, 74.0] out [0.15643000602722168, -0.9876899719238281] door [63.5635986328125, 138.44189453125, 74.2300033569336]
+PLOT 17 Workshop center [32.0, 122.0, 74.0] out [-0.06976000219583511, -0.9975600242614746] door [31.783599853515625, 118.90499877929688, 74.2300033569336]
+PLOT 18 House center [-6.0, 90.0, 78.5] out [0.9925500154495239, 0.1218700036406517] door [-2.4244000911712646, 90.43900299072266, 78.7300033569336]
+PLOT 19 House center [-7.0, 101.0, 78.5] out [1.0, 0.0] door [-3.3975000381469727, 101.0, 78.7300033569336]
+PLOT 20 House center [-6.5, 112.0, 78.5] out [0.9961900115013123, -0.08715999871492386] door [-2.9112000465393066, 111.68599700927734, 78.7300033569336]
+PLOT 21 House center [-3.0, 123.0, 78.5] out [0.970300018787384, -0.24191999435424805] door [0.49549999833106995, 122.12850189208984, 78.7300033569336]
+PLOT 22 House center [19.62, 78.7, 78.5] out [-0.08715999871492386, 0.9961900115013123] door [19.349599838256836, 81.79070281982422, 78.7300033569336]
+PLOT 23 Workshop center [14.95, 107.44, 75.06] out [0.9975600242614746, -0.06976000219583511] door [18.04490089416504, 107.22360229492188, 75.29000091552734]
+PLOT 24 House center [10.0, 124.0, 78.5] out [-0.9876899719238281, -0.15643000602722168] door [6.540599822998047, 123.45210266113281, 78.7300033569336]
+PLOT 25 House center [15.0, 48.0, 83.9] out [0.10452999919652939, 0.9945200085639954] door [15.324299812316895, 51.08549880981445, 84.12999725341797]
+PLOT 26 House center [34.5, 52.0, 83.9] out [-1.0, 0.0] door [31.397499084472656, 52.0, 84.12999725341797]
+BX_ALIGNMENT_MAX {'origins_m': 7.846045002950731e-06, 'basis': 1.3075768947601318e-06, 'foundation_center_m': 8.897326498240627e-06, 'base_width_m': 1.765531184244065e-05, 'base_depth_m': 9.654609591189712e-06, 'door_world_m': 4.3366590205726215e-05, 'door_manifest_m': 3.730409261153516e-05, 'door_out': 1.303258535224638e-06} tolerance 0.001
+BX_ALIGNMENT_PASS plots=26 visible_replacement_meshes=78 hidden_blockouts=26
+BX_INTEGRITY_PASS BZ4_Terrain.blend
+BX_WALK BZ4_Terrain.blend 5.1.2 sha256 2eda7143c33eaff3a071d4560169df1617d83bbac7695ef5ca711e8e5563f943
+Limits: every 0.1 m, 5 tracks +/-0.6 m (bridge/gate +/-1.8 m), max step 0.32 m, headroom >= 2.0 m. Baseline: False
+Evaluated visible geometry 891 objects 3891889 triangles
+PATH road-00-Main points 2480 max_step 0.081 min_head_capped4 4.0 issues {}
+PATH road-01-Lane points 2600 max_step 0.032 min_head_capped4 4.0 issues {}
+PATH road-02-Lane points 2540 max_step 0.081 min_head_capped4 4.0 issues {}
+PATH road-03-Lower points 1265 max_step 0.152 min_head_capped4 4.0 issues {}
+PATH road-04-Lower points 1065 max_step 0.023 min_head_capped4 4.0 issues {}
+PATH road-05-Chapel approach points 970 max_step 0.161 min_head_capped4 4.0 issues {}
+PATH road-06-Alley points 1120 max_step 0.069 min_head_capped4 4.0 issues {}
+PATH road-07-Lower points 1975 max_step 0.093 min_head_capped4 4.0 issues {}
+PATH road-08-Alley points 1155 max_step 0.061 min_head_capped4 4.0 issues {}
+PATH road-09-Alley points 670 max_step 0.0 min_head_capped4 4.0 issues {}
+PATH road-10-Upper points 1030 max_step 0.012 min_head_capped4 4.0 issues {}
+PATH road-11-Upper points 410 max_step 0.037 min_head_capped4 4.0 issues {}
+PATH road-12-Back points 3160 max_step 0.045 min_head_capped4 4.0 issues {}
+PATH road-13-Back points 1695 max_step 0.065 min_head_capped4 4.0 issues {}
+PATH road-14-Back points 645 max_step 0.092 min_head_capped4 4.0 issues {}
+PATH road-15-Cliff points 555 max_step 0.195 min_head_capped4 4.0 issues {}
+PATH road-16-Cliff points 1020 max_step 0.014 min_head_capped4 4.0 issues {}
+PATH road-17-Road points 655 max_step 0.141 min_head_capped4 4.0 issues {}
+PATH road-18-LeftPromenade points 1245 max_step 0.056 min_head_capped4 4.0 issues {}
+PATH road-19-RightOverlook points 600 max_step 0.052 min_head_capped4 4.0 issues {}
+PATH full_entry points 3855 max_step 0.141 min_head_capped4 4.0 issues {}
+PATH rise points 1875 max_step 0.187 min_head_capped4 4.0 issues {}
+PATH single ascent points 3030 max_step 0.167 min_head_capped4 4.0 issues {}
+PATH Gate_to_tree points 2740 max_step 0.081 min_head_capped4 4.0 issues {}
+PATH board points 1585 max_step 0.029 min_head_capped4 4.0 issues {}
+PATH Tavern points 820 max_step 0.049 min_head_capped4 4.0 issues {}
+PATH rear lane points 1620 max_step 0.076 min_head_capped4 4.0 issues {}
+PATH upper to chapel points 6675 max_step 0.195 min_head_capped4 4.0 issues {}
+PATH rear door points 610 max_step 0.092 min_head_capped4 4.0 issues {}
+PATH tavern loop points 3520 max_step 0.049 min_head_capped4 4.0 issues {}
+PATH cross lane points 2675 max_step 0.187 min_head_capped4 4.0 issues {}
+PATH notice points 280 max_step 0.005 min_head_capped4 4.0 issues {}
+PATH left corner points 800 max_step 0.013 min_head_capped4 4.0 issues {}
+PATH right corner points 825 max_step 0.069 min_head_capped4 4.0 issues {}
+PATH to junction points 2845 max_step 0.187 min_head_capped4 4.0 issues {}
+PATH street overlook points 605 max_step 0.069 min_head_capped4 4.0 issues {}
+PATH workshop entrance points 830 max_step 0.156 min_head_capped4 2.778 issues {}
+PATH right to left points 2595 max_step 0.167 min_head_capped4 4.0 issues {}
+PATH upper link points 1225 max_step 0.016 min_head_capped4 4.0 issues {}
+PATH right foot points 485 max_step 0.034 min_head_capped4 4.0 issues {}
+PATH door by turn points 250 max_step 0.0 min_head_capped4 4.0 issues {}
+PATH shop to stair points 1225 max_step 0.167 min_head_capped4 4.0 issues {}
+PATH upstairs rear walk points 570 max_step 0.0 min_head_capped4 4.0 issues {}
+PATH between doors points 1465 max_step 0.156 min_head_capped4 2.778 issues {}
+PATH outer approach points 1375 max_step 0.151 min_head_capped4 4.0 issues {}
+PATH gate-width points 405 max_step 0.051 min_head_capped4 4.0 issues {}
+PATH tree-circuit points 1920 max_step 0.0 min_head_capped4 4.0 issues {}
+PATH plaza-link points 765 max_step 0.028 min_head_capped4 4.0 issues {}
+PATH tree-to-board points 250 max_step 0.028 min_head_capped4 4.0 issues {}
+PATH bridge-link points 1365 max_step 0.037 min_head_capped4 4.0 issues {}
+PATH bridge-width points 875 max_step 0.028 min_head_capped4 4.0 issues {}
+PATH church-approach points 1330 max_step 0.143 min_head_capped4 4.0 issues {}
+PATH registry-centre points 1130 max_step 0.062 min_head_capped4 3.69 issues {}
+BX_MAIN_PATHS 53 points 79275 issues 0
+BX_DOOR_MANIFEST c406c0b33f3736563f4a3c89b5120245160a9b9d53990211c97d5719c3359a5c
+DOOR door-01 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+LINK link-01 points 240 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-02 points 150 max_step 0.143 min_head_capped4 2.832 issues {}
+LINK link-02 points 120 max_step 0.0 min_head_capped4 2.832 issues {}
+DOOR door-03 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+LINK link-03 points 1240 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-04 points 150 max_step 0.143 min_head_capped4 2.832 issues {}
+LINK link-04 points 370 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-05 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+LINK link-05 points 625 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-06 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+LINK link-06 points 890 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-07 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+LINK link-07 points 560 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-08 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+LINK link-08 points 565 max_step 0.013 min_head_capped4 4.0 issues {}
+DOOR door-09 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+LINK link-09 points 1000 max_step 0.013 min_head_capped4 4.0 issues {}
+DOOR door-10 points 150 max_step 0.111 min_head_capped4 2.929 issues {}
+LINK link-10 points 120 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-11 points 150 max_step 0.062 min_head_capped4 3.691 issues {}
+LINK link-11 points 295 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-12 points 150 max_step 0.143 min_head_capped4 2.962 issues {}
+LINK link-12 points 530 max_step 0.081 min_head_capped4 4.0 issues {}
+DOOR door-13 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+LINK link-13 points 415 max_step 0.076 min_head_capped4 4.0 issues {}
+DOOR door-14 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+LINK link-14 points 235 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-15 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+LINK link-15 points 75 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-16 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+LINK link-16 points 270 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-17 points 150 max_step 0.093 min_head_capped4 2.782 issues {}
+LINK link-17 points 105 max_step 0.0 min_head_capped4 2.832 issues {}
+DOOR door-18 points 150 max_step 0.133 min_head_capped4 4.0 issues {}
+LINK link-18 points 205 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-19 points 150 max_step 0.109 min_head_capped4 4.0 issues {}
+LINK link-19 points 450 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-20 points 150 max_step 0.133 min_head_capped4 4.0 issues {}
+LINK link-20 points 550 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-21 points 150 max_step 0.122 min_head_capped4 4.0 issues {}
+LINK link-21 points 290 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-22 points 150 max_step 0.033 min_head_capped4 4.0 issues {}
+LINK link-22 points 45 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-23 points 150 max_step 0.09 min_head_capped4 2.779 issues {}
+LINK link-23 points 95 max_step 0.0 min_head_capped4 2.779 issues {}
+DOOR door-24 points 150 max_step 0.122 min_head_capped4 4.0 issues {}
+LINK link-24 points 110 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-25 points 150 max_step 0.104 min_head_capped4 4.0 issues {}
+LINK link-25 points 90 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-26 points 150 max_step 0.104 min_head_capped4 4.0 issues {}
+LINK link-26 points 270 max_step 0.0 min_head_capped4 4.0 issues {}
+BX_DOOR_FRONTS 26 points 3900 issues 0 {}
+BX_DOOR_LINKS 26 points 9760 issues 0 {}
+BX_WALK_SUMMARY 53 paths, 26 doors, 26 links, 92935 points, 0 issues {}
+BX_WALK_PASS BZ4_Terrain.blend
+GROUND 70 physically grounded 70 protected meshes 13 intersections []
+Unattached 0 []
+BZ_CRAG_QA_PASS
+BZ_INPUT BZ4_Terrain.blend 2eda7143c33eaff3a071d4560169df1617d83bbac7695ef5ca711e8e5563f943
+Chips BZ | Gate | Scattered flint 1140
+Chips BZ | Meadow | Scattered flint 2141
+NEW VISIBLE MESHES 24
+BZ_TRACK gate points 755 max vertical increment 0.05679 hits 6cm-2m above original land 0 []
+BZ_TRACK meadow points 2205 max vertical increment 0.02065 hits 6cm-2m above original land 0 []
+BZ_TRACKS_PASS 2960
+RAMP_SAMPLES 17800 SOIL ABOVE STONE 0 min gap 0.10432
+00:57.078  blend            | Read blend: "F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BX5_Town.blend"
+ORIGINAL SCENE BX5_Town.blend f7b52588fa8f040c6248bb7f568560b836fa957e062009a5e95f90aee8477a1e
+BX5 MESHES 1280 raw geometry changed 0 [] visibility changed ['BX Hills | Meadow flowering drifts']
+EVALUATED COAST DELTA [(147890, [91.0, 170.0, 72.0], [91.0, 170.0, 70.31999969482422]), (148859, [92.0, 166.0, 71.98841094970703], [92.0, 166.0, 71.55999755859375])]
+RAMP_SAMPLES 17800 SOIL ABOVE STONE 739 min gap -0.541
+BZ_GATE_RAMP_PASS 739 to 0
+BZ_SOURCE_MESHES_PASS
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

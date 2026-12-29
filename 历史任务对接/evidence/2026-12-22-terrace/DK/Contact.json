@@ -1,0 +1,34 @@
+{
+  "Near": {
+    "verts": 36439,
+    "tris": 70314,
+    "archLines": 24,
+    "occluded": [],
+    "bearingRange": [
+      5.810081481933594,
+      8.13543701171875
+    ],
+    "bearingProbes": 315,
+    "boundary": 2639,
+    "underlapMin": 2.25201416015625,
+    "exposed": 0,
+    "multiEdges": 0,
+    "cutVertexRays": 2322
+  },
+  "Far": {
+    "verts": 7649,
+    "tris": 13567,
+    "archLines": 24,
+    "occluded": [],
+    "bearingRange": [
+      5.8736572265625,
+      8.11669921875
+    ],
+    "bearingProbes": 315,
+    "boundary": 1807,
+    "underlapMin": 2.0862388610839844,
+    "exposed": 0,
+    "multiEdges": 0,
+    "cutVertexRays": 2322
+  }
+}

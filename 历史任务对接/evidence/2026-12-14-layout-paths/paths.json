@@ -1,0 +1,23 @@
+{
+  "cape": {
+    "length_m": 416.7,
+    "min_height_m": 34.0,
+    "max_grade_pct": 24.1,
+    "cross_pct": 4.9
+  },
+  "coast": {
+    "length_m": 313.2,
+    "min_height_m": 22.0,
+    "max_grade_pct": 22.1,
+    "cross_pct": 5.7
+  },
+  "past_hut": {
+    "length_m": 174.3,
+    "min_height_m": 22.0,
+    "max_grade_pct": 13.5,
+    "cross_pct": 3.4
+  },
+  "previous": {
+    "length_m": 139.2
+  }
+}

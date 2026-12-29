@@ -1,0 +1,31 @@
+00:01.734  blend            | Read blend: "F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BX5_Town.blend"
+00:04.109  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+INPUT F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BX5_Town.blend CYCLES GPU 17
+backstreet (5, 106, 77) 78 (1, 0.18, 0.81) 1.65 None
+00:06.140  cycles           | WARNING Failed to execute query: unable to open database file (code: 14)
+                            | Statement: PRAGMA synchronous = OFF;
+                            | 
+00:06.140  cycles           | WARNING Error when configuring the database.
+                            | Unable to initialize the OptiX cache database at path C:\Users\DULEOLK\AppData\Local/NVIDIA/OptixCache/optix7cache.db. Delete or rename the file if this problem persists.
+00:16.469  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BX5_backstreet.jpg'
+stone (47, 106, 76.4) 147 (1, 0.51, 1.04) 1.38 None
+00:38.297  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BX5_stone.jpg'
+town (42, 76, 80) 213 (1, 0.47, 0.77) 1.5 None
+00:56.312  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BX5_town.jpg'
+bridge (26, 36, 77.5) 31 (1, 0.24, 0.315) 1.52 None
+01:04.640  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BX5_bridge.jpg'
+gate (86, 151, 73) 52 (0.46, 1, 0.48) 1.5 None
+01:13.437  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BX5_gate.jpg'
+plaza (51, 101.4, 78) 63 (1, 0.47, 0.678) 1.49 None
+01:22.265  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BX5_plaza.jpg'
+lane (7, 102, 81) 26 (4.1, 120.4, 80.43) 1.6 22
+01:30.609  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BX5_lane.jpg'
+spring (31, 54, 85) 55 (1, 0.42, 0.623) 1.52 None
+01:39.484  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BX5_spring.jpg'
+cafe (49.8, 89.5, 77.2) 24 (66.2, 99, 75.83) 1.57 25
+01:47.734  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BX5_cafe.jpg'
+hall (26, 97, 78.4) 24 (47, 92, 76.16) 1.63 21
+01:55.797  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BX5_hall.jpg'
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

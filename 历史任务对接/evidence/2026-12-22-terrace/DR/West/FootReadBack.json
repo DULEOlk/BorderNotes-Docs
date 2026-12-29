@@ -1,0 +1,28 @@
+{
+ "DRFoot": {
+  "rootCount": 747,
+  "maxRootDistance_m": 2.288818359375e-05,
+  "meanRootDistance_m": 4.514147912362422e-06,
+  "slots": [
+   "DNGrass",
+   "DNPetal",
+   "DNStem",
+   "DNRock"
+  ],
+  "triangles": 51012,
+  "rockVolume": 2964.9434014133926
+ },
+ "DRFoot_Far": {
+  "rootCount": 747,
+  "maxRootDistance_m": 2.288818359375e-05,
+  "meanRootDistance_m": 4.514147912362422e-06,
+  "slots": [
+   "DNGrass",
+   "DNPetal",
+   "DNStem",
+   "DNRock"
+  ],
+  "triangles": 8322,
+  "rockVolume": 2964.9434014133926
+ }
+}

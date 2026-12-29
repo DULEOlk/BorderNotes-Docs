@@ -1,0 +1,180 @@
+00:01.765  blend            | Read blend: "F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BX5_Town.blend"
+BX_INTEGRITY BX5_Town.blend 5.1.2 f7b52588fa8f040c6248bb7f568560b836fa957e062009a5e95f90aee8477a1e
+PROTECTED 487 meshes {'bridge': 6, 'chapel_foundations': 60, 'chapel_gardens': 312, 'chapel_rocks': 29, 'church': 7, 'gate_footings': 1, 'right_steps': 6, 'terraces': 8, 'town_rocks': 58}
+BRIDGE_VISIBLE ['BV Bridge | Cross-laid paving', 'BV Bridge | Parapet coping and cornice', 'BW | Twin stone arches and river pier', 'Chapel | Bridge and stepped lookout']
+PROTECTED_COMPARE 487 changed 0 []
+BX_DOOR_MANIFEST c406c0b33f3736563f4a3c89b5120245160a9b9d53990211c97d5719c3359a5c
+PLOT 1 Gate watch center [94.5, 146.0, 74.0] out [-0.9993900060653687, 0.0348999984562397] door [91.29949951171875, 146.11180114746094, 74.2300033569336]
+PLOT 2 Smithy center [95.5, 134.0, 74.0] out [-0.9902700185775757, 0.13917000591754913] door [91.78399658203125, 134.52220153808594, 74.2300033569336]
+PLOT 3 House center [94.5, 123.5, 74.0] out [-0.9925500154495239, -0.1218700036406517] door [90.92440032958984, 123.06099700927734, 74.2300033569336]
+PLOT 4 Stable center [77.5, 146.0, 74.0] out [0.9975600242614746, 0.06976000219583511] door [81.39299774169922, 146.27220153808594, 74.2300033569336]
+PLOT 5 House center [76.0, 135.0, 74.0] out [0.9659299850463867, 0.2588199973106384] door [79.47969818115234, 135.93240356445312, 74.2300033569336]
+PLOT 6 Storehouse center [88.0, 116.0, 74.0] out [-0.8829500079154968, -0.46946999430656433] door [84.81919860839844, 114.30870056152344, 74.2300033569336]
+PLOT 7 House center [80.0, 105.0, 74.0] out [-0.9961900115013123, 0.08715999871492386] door [76.41120147705078, 105.31400299072266, 74.2300033569336]
+PLOT 8 House center [80.0, 94.5, 74.0] out [-0.9998499751091003, -0.01744999922811985] door [76.14810180664062, 94.43280029296875, 74.2300033569336]
+PLOT 9 House center [76.0, 84.0, 74.0] out [-0.3090200126171112, 0.9510599970817566] door [74.88680267333984, 87.42620086669922, 74.2300033569336]
+PLOT 10 Tavern center [60.0, 86.0, 74.0] out [-0.10452999919652939, 0.9945200085639954] door [59.46659851074219, 91.07450103759766, 74.2300033569336]
+PLOT 11 Registry center [23.9, 95.03, 74.0] out [0.9781500101089478, 0.20791000127792358] door [29.177099227905273, 96.15170288085938, 74.2300033569336]
+PLOT 12 Grocer center [58.0, 126.0, 74.0] out [-0.05234000086784363, -0.9986299872398376] door [57.79840087890625, 122.15280151367188, 74.2300033569336]
+PLOT 13 House center [42.0, 84.0, 74.0] out [0.15643000602722168, 0.9876899719238281] door [42.64179992675781, 88.052001953125, 74.2300033569336]
+PLOT 14 House center [42.5, 123.0, 74.0] out [0.9902700185775757, 0.13917000591754913] door [46.06740188598633, 123.50140380859375, 74.2300033569336]
+PLOT 15 House center [52.0, 139.0, 74.0] out [-0.05234000086784363, -0.9986299872398376] door [51.811500549316406, 135.40240478515625, 74.2300033569336]
+PLOT 16 House center [63.0, 142.0, 74.0] out [0.15643000602722168, -0.9876899719238281] door [63.5635986328125, 138.44189453125, 74.2300033569336]
+PLOT 17 Workshop center [32.0, 122.0, 74.0] out [-0.06976000219583511, -0.9975600242614746] door [31.783599853515625, 118.90499877929688, 74.2300033569336]
+PLOT 18 House center [-6.0, 90.0, 78.5] out [0.9925500154495239, 0.1218700036406517] door [-2.4244000911712646, 90.43900299072266, 78.7300033569336]
+PLOT 19 House center [-7.0, 101.0, 78.5] out [1.0, 0.0] door [-3.3975000381469727, 101.0, 78.7300033569336]
+PLOT 20 House center [-6.5, 112.0, 78.5] out [0.9961900115013123, -0.08715999871492386] door [-2.9112000465393066, 111.68599700927734, 78.7300033569336]
+PLOT 21 House center [-3.0, 123.0, 78.5] out [0.970300018787384, -0.24191999435424805] door [0.49549999833106995, 122.12850189208984, 78.7300033569336]
+PLOT 22 House center [19.62, 78.7, 78.5] out [-0.08715999871492386, 0.9961900115013123] door [19.349599838256836, 81.79070281982422, 78.7300033569336]
+PLOT 23 Workshop center [14.95, 107.44, 75.06] out [0.9975600242614746, -0.06976000219583511] door [18.04490089416504, 107.22360229492188, 75.29000091552734]
+PLOT 24 House center [10.0, 124.0, 78.5] out [-0.9876899719238281, -0.15643000602722168] door [6.540599822998047, 123.45210266113281, 78.7300033569336]
+PLOT 25 House center [15.0, 48.0, 83.9] out [0.10452999919652939, 0.9945200085639954] door [15.324299812316895, 51.08549880981445, 84.12999725341797]
+PLOT 26 House center [34.5, 52.0, 83.9] out [-1.0, 0.0] door [31.397499084472656, 52.0, 84.12999725341797]
+BX_ALIGNMENT_MAX {'origins_m': 7.846045002950731e-06, 'basis': 1.3075768947601318e-06, 'foundation_center_m': 8.897326498240627e-06, 'base_width_m': 1.765531184244065e-05, 'base_depth_m': 9.654609591189712e-06, 'door_world_m': 4.3366590205726215e-05, 'door_manifest_m': 3.730409261153516e-05, 'door_out': 1.303258535224638e-06} tolerance 0.001
+BX_ALIGNMENT_PASS plots=26 visible_replacement_meshes=78 hidden_blockouts=26
+BX_INTEGRITY_PASS BX5_Town.blend
+BX_WALK BX5_Town.blend 5.1.2 sha256 f7b52588fa8f040c6248bb7f568560b836fa957e062009a5e95f90aee8477a1e
+Limits: every 0.1 m, 5 tracks +/-0.6 m (bridge/gate +/-1.8 m), max step 0.32 m, headroom >= 2.0 m. Baseline: False
+Evaluated visible geometry 884 objects 3653581 triangles
+PATH road-00-Main points 2480 max_step 0.081 min_head_capped4 4.0 issues {}
+PATH road-01-Lane points 2600 max_step 0.032 min_head_capped4 4.0 issues {}
+PATH road-02-Lane points 2540 max_step 0.081 min_head_capped4 4.0 issues {}
+PATH road-03-Lower points 1265 max_step 0.152 min_head_capped4 4.0 issues {}
+PATH road-04-Lower points 1065 max_step 0.023 min_head_capped4 4.0 issues {}
+PATH road-05-Chapel approach points 970 max_step 0.161 min_head_capped4 4.0 issues {}
+PATH road-06-Alley points 1120 max_step 0.069 min_head_capped4 4.0 issues {}
+PATH road-07-Lower points 1975 max_step 0.093 min_head_capped4 4.0 issues {}
+PATH road-08-Alley points 1155 max_step 0.061 min_head_capped4 4.0 issues {}
+PATH road-09-Alley points 670 max_step 0.0 min_head_capped4 4.0 issues {}
+PATH road-10-Upper points 1030 max_step 0.012 min_head_capped4 4.0 issues {}
+PATH road-11-Upper points 410 max_step 0.037 min_head_capped4 4.0 issues {}
+PATH road-12-Back points 3160 max_step 0.045 min_head_capped4 4.0 issues {}
+PATH road-13-Back points 1695 max_step 0.065 min_head_capped4 4.0 issues {}
+PATH road-14-Back points 645 max_step 0.092 min_head_capped4 4.0 issues {}
+PATH road-15-Cliff points 555 max_step 0.195 min_head_capped4 4.0 issues {}
+PATH road-16-Cliff points 1020 max_step 0.014 min_head_capped4 4.0 issues {}
+PATH road-17-Road points 655 max_step 0.141 min_head_capped4 4.0 issues {}
+PATH road-18-LeftPromenade points 1245 max_step 0.056 min_head_capped4 4.0 issues {}
+PATH road-19-RightOverlook points 600 max_step 0.052 min_head_capped4 4.0 issues {}
+PATH full_entry points 3855 max_step 0.141 min_head_capped4 4.0 issues {}
+PATH rise points 1875 max_step 0.187 min_head_capped4 4.0 issues {}
+PATH single ascent points 3030 max_step 0.167 min_head_capped4 4.0 issues {}
+PATH Gate_to_tree points 2740 max_step 0.081 min_head_capped4 4.0 issues {}
+PATH board points 1585 max_step 0.029 min_head_capped4 4.0 issues {}
+PATH Tavern points 820 max_step 0.049 min_head_capped4 4.0 issues {}
+PATH rear lane points 1620 max_step 0.076 min_head_capped4 4.0 issues {}
+PATH upper to chapel points 6675 max_step 0.195 min_head_capped4 4.0 issues {}
+PATH rear door points 610 max_step 0.092 min_head_capped4 4.0 issues {}
+PATH tavern loop points 3520 max_step 0.049 min_head_capped4 4.0 issues {}
+PATH cross lane points 2675 max_step 0.187 min_head_capped4 4.0 issues {}
+PATH notice points 280 max_step 0.005 min_head_capped4 4.0 issues {}
+PATH left corner points 800 max_step 0.013 min_head_capped4 4.0 issues {}
+PATH right corner points 825 max_step 0.069 min_head_capped4 4.0 issues {}
+PATH to junction points 2845 max_step 0.187 min_head_capped4 4.0 issues {}
+PATH street overlook points 605 max_step 0.069 min_head_capped4 4.0 issues {}
+PATH workshop entrance points 830 max_step 0.156 min_head_capped4 2.778 issues {}
+PATH right to left points 2595 max_step 0.167 min_head_capped4 4.0 issues {}
+PATH upper link points 1225 max_step 0.016 min_head_capped4 4.0 issues {}
+PATH right foot points 485 max_step 0.034 min_head_capped4 4.0 issues {}
+PATH door by turn points 250 max_step 0.0 min_head_capped4 4.0 issues {}
+PATH shop to stair points 1225 max_step 0.167 min_head_capped4 4.0 issues {}
+PATH upstairs rear walk points 570 max_step 0.0 min_head_capped4 4.0 issues {}
+PATH between doors points 1465 max_step 0.156 min_head_capped4 2.778 issues {}
+PATH outer approach points 1375 max_step 0.151 min_head_capped4 4.0 issues {}
+PATH gate-width points 405 max_step 0.051 min_head_capped4 4.0 issues {}
+PATH tree-circuit points 1920 max_step 0.0 min_head_capped4 4.0 issues {}
+PATH plaza-link points 765 max_step 0.028 min_head_capped4 4.0 issues {}
+PATH tree-to-board points 250 max_step 0.028 min_head_capped4 4.0 issues {}
+PATH bridge-link points 1365 max_step 0.037 min_head_capped4 4.0 issues {}
+PATH bridge-width points 875 max_step 0.028 min_head_capped4 4.0 issues {}
+PATH church-approach points 1330 max_step 0.143 min_head_capped4 4.0 issues {}
+PATH registry-centre points 1130 max_step 0.062 min_head_capped4 3.69 issues {}
+BX_MAIN_PATHS 53 points 79275 issues 0
+BX_DOOR_MANIFEST c406c0b33f3736563f4a3c89b5120245160a9b9d53990211c97d5719c3359a5c
+DOOR door-01 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+LINK link-01 points 240 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-02 points 150 max_step 0.143 min_head_capped4 2.832 issues {}
+LINK link-02 points 120 max_step 0.0 min_head_capped4 2.832 issues {}
+DOOR door-03 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+LINK link-03 points 1240 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-04 points 150 max_step 0.143 min_head_capped4 2.832 issues {}
+LINK link-04 points 370 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-05 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+LINK link-05 points 625 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-06 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+LINK link-06 points 890 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-07 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+LINK link-07 points 560 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-08 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+LINK link-08 points 565 max_step 0.013 min_head_capped4 4.0 issues {}
+DOOR door-09 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+LINK link-09 points 1000 max_step 0.013 min_head_capped4 4.0 issues {}
+DOOR door-10 points 150 max_step 0.111 min_head_capped4 2.929 issues {}
+LINK link-10 points 120 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-11 points 150 max_step 0.062 min_head_capped4 3.691 issues {}
+LINK link-11 points 295 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-12 points 150 max_step 0.143 min_head_capped4 2.962 issues {}
+LINK link-12 points 530 max_step 0.081 min_head_capped4 4.0 issues {}
+DOOR door-13 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+LINK link-13 points 415 max_step 0.076 min_head_capped4 4.0 issues {}
+DOOR door-14 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+LINK link-14 points 235 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-15 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+LINK link-15 points 75 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-16 points 150 max_step 0.143 min_head_capped4 4.0 issues {}
+LINK link-16 points 270 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-17 points 150 max_step 0.093 min_head_capped4 2.782 issues {}
+LINK link-17 points 105 max_step 0.0 min_head_capped4 2.832 issues {}
+DOOR door-18 points 150 max_step 0.133 min_head_capped4 4.0 issues {}
+LINK link-18 points 205 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-19 points 150 max_step 0.109 min_head_capped4 4.0 issues {}
+LINK link-19 points 450 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-20 points 150 max_step 0.133 min_head_capped4 4.0 issues {}
+LINK link-20 points 550 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-21 points 150 max_step 0.122 min_head_capped4 4.0 issues {}
+LINK link-21 points 290 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-22 points 150 max_step 0.033 min_head_capped4 4.0 issues {}
+LINK link-22 points 45 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-23 points 150 max_step 0.09 min_head_capped4 2.779 issues {}
+LINK link-23 points 95 max_step 0.0 min_head_capped4 2.779 issues {}
+DOOR door-24 points 150 max_step 0.122 min_head_capped4 4.0 issues {}
+LINK link-24 points 110 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-25 points 150 max_step 0.104 min_head_capped4 4.0 issues {}
+LINK link-25 points 90 max_step 0.0 min_head_capped4 4.0 issues {}
+DOOR door-26 points 150 max_step 0.104 min_head_capped4 4.0 issues {}
+LINK link-26 points 270 max_step 0.0 min_head_capped4 4.0 issues {}
+BX_DOOR_FRONTS 26 points 3900 issues 0 {}
+BX_DOOR_LINKS 26 points 9760 issues 0 {}
+BX_WALK_SUMMARY 53 paths, 26 doors, 26 links, 92935 points, 0 issues {}
+BX_WALK_PASS BX5_Town.blend
+BX PROPS BX5_Town.blend
+BX_CLEAR 115 props 2888 support samples 0 foot exceptions 0 overlaps
+BX_CLEAR_PASS
+BX_HOUSE_QA base mesh pairs 325 intersecting pairs 0 doorway probes 5200 issues 0
+BX_HOUSE_QA_PASS
+PAIR 1 BX Houses | 01 Gate watch | Lime and stone B | Gate threshold [(4.0, -3.1, 0.41), (4.0, 3.1, 0.41), (4.0, 3.1, 7.4), (4.0, -3.1, 7.4)] [(8.28, 0.26, 2.41), (-2.07, -7.1, 2.41), (-1.41, -8.03, 2.41), (8.94, -0.66, 2.41)]
+PAIR 1 BX Houses | 01 Gate watch | Lime and stone BW | Seaward and inland returns [(4.0, -3.1, 0.41), (4.0, 3.1, 0.41), (4.0, 3.1, 7.4), (4.0, -3.1, 7.4)] [(5.5, -3.12, 2.13), (2.04, -5.58, 2.13), (1.38, -4.65, 2.13), (4.84, -2.19, 2.13)]
+PAIR 3 BX Houses | 03 House | Lime and stone B | Gate threshold [(4.11, -3.48, 0.54), (-4.11, -3.48, 0.54), (-4.11, -3.66, 0.54), (4.11, -3.66, 0.54)] [(-3.17, -3.57, -3.0), (4.28, -8.51, -3.0), (4.28, -8.51, 2.2), (-3.17, -3.57, 2.2)]
+PAIR 3 BX Houses | 03 House | Lime and stone BW | Seaward and inland returns [(4.11, -3.48, 0.54), (-4.11, -3.48, 0.54), (-4.11, -3.66, 0.54), (4.11, -3.66, 0.54)] [(-3.17, -3.55, -22.0), (0.57, -6.04, -22.0), (0.57, -6.04, 2.22), (-3.17, -3.55, 2.22)]
+PAIR 3 BX Houses | 03 House | Lime and stone BW Terraces | 02 | Tavern and seafront [(4.11, -3.48, 0.54), (-4.11, -3.48, 0.54), (-4.11, -3.66, 0.54), (4.11, -3.66, 0.54)] [(-2.86, -3.85, 0.08), (-2.38, -3.05, 0.08), (-2.38, -3.05, 1.28), (-2.86, -3.85, 1.28)]
+PAIR 3 BX Houses | 03 House | Lime and stone B | Yard and cliff edges [(-4.1, -3.6, 0.41), (4.09, -3.59, 0.41), (4.1, 3.59, 0.41), (-4.09, 3.59, 0.41)] [(-3.05, -3.41, -4.0), (-2.76, -2.92, -4.0), (-2.76, -2.92, 0.82), (-3.05, -3.41, 0.82)]
+PAIR 4 BX Houses | 04 Stable | Lime and stone B | Yard and cliff edges [(-4.98, 3.91, 0.43), (-4.98, -3.91, 0.43), (-5.16, -3.91, 0.43), (-5.16, 3.91, 0.43)] [(-4.36, -7.17, -0.19), (-5.79, 0.95, -0.19), (-5.79, 0.95, 0.8), (-4.36, -7.17, 0.8)]
+PAIR 9 BX Houses | 09 House | Lime and stone BW Terraces | 02 | Tavern and seafront [(4.66, 3.61, 0.54), (4.66, -3.61, 0.54), (4.66, -3.61, 0.43), (4.66, 3.61, 0.43)] [(13.41, 6.35, -0.05), (3.58, -4.27, -0.05), (3.58, -4.27, 0.99), (13.41, 6.35, 0.99)]
+PAIR 9 BX Houses | 09 House | Lime and stone B | Yard and cliff edges [(4.66, 3.61, 0.54), (4.66, -3.61, 0.54), (4.66, -3.61, 0.43), (4.66, 3.61, 0.43)] [(13.34, 6.3, -4.0), (3.62, -4.2, -4.0), (3.62, -4.2, 0.82), (13.34, 6.3, 0.82)]
+PAIR 11 BX Houses | 11 Registry | Lime and stone J | Workshop steps [(-7.07, 0.01, 0.42), (-7.07, 1.24, 0.42), (-7.15, 1.24, 0.42), (-7.15, 0.01, 0.42)] [(-7.03, 1.19, -0.8), (-18.2, 3.56, -0.8), (-18.2, 3.56, 1.03), (-7.03, 1.19, 1.03)]
+PAIR 17 BX Houses | 17 Workshop | Lime and stone BN | 06 | Lower court retaining return [(4.11, -3.16, 0.54), (-4.11, -3.16, 0.54), (-4.11, -3.16, 0.43), (4.11, -3.16, 0.43)] [(4.07, -1.06, 0.24), (3.97, -4.46, 0.24), (3.97, -4.46, 0.92), (4.07, -1.06, 0.92)]
+PAIR 17 BX Houses | 17 Workshop | Lime and stone J | Street corners [(4.11, -3.16, 0.54), (-4.11, -3.16, 0.54), (-4.11, -3.16, 0.43), (4.11, -3.16, 0.43)] [(4.13, -1.15, 0.22), (4.03, -4.5, 0.22), (4.03, -4.5, 0.91), (4.13, -1.15, 0.91)]
+PAIR 19 BX Houses | 19 House | Lime and stone B | Yard and cliff edges [(-5.11, 3.48, 0.54), (5.11, 3.48, 0.54), (5.11, 3.66, 0.54), (-5.11, 3.66, 0.54)] [(4.84, 5.0, -0.19), (4.84, -2.0, -0.19), (4.84, -2.0, 0.8), (4.84, 5.0, 0.8)]
+PAIR 20 BX Houses | 20 House | Lime and stone B | Yard and cliff edges [(-4.75, 3.5, 0.41), (4.75, 3.5, 0.41), (4.75, -3.5, 0.41), (-4.75, -3.5, 0.41)] [(4.52, 3.91, -0.19), (5.13, -3.06, -0.19), (5.13, -3.06, 0.8), (4.52, 3.91, 0.8)]
+PAIR 21 BX Houses | 21 House | Lime and stone B | Yard and cliff edges [(-4.0, 3.5, 0.41), (4.0, 3.5, 0.41), (4.0, -3.5, 0.41), (-4.0, -3.5, 0.41)] [(3.24, 2.87, -0.19), (4.94, -3.92, -0.19), (4.94, -3.92, 0.8), (3.24, 2.87, 0.8)]
+PAIR 23 BX Houses | 23 Workshop | Lime and stone BW Terraces | 01 | Steps of the town [(-4.98, 3.11, 0.43), (-4.98, -3.11, 0.43), (-5.16, -3.11, 0.43), (-5.16, 3.11, 0.43)] [(-4.4, -4.57, -6.26), (-6.32, -0.48, -6.26), (-6.32, -0.48, 3.54), (-4.4, -4.57, 3.54)]
+PAIR 23 BX Houses | 23 Workshop | Lime and stone J | Upper street retaining walls [(-4.98, 3.11, 0.43), (-4.98, -3.11, 0.43), (-5.16, -3.11, 0.43), (-5.16, 3.11, 0.43)] [(-4.39, -4.59, -0.8), (-6.25, -0.27, -0.8), (-6.25, -0.27, 2.53), (-4.39, -4.59, 2.53)]
+PAIR 26 BX Houses | 26 House | Lime and stone BW Terraces | 05 | Bridge approaches [(-4.0, -3.0, 0.41), (4.0, -3.0, 0.41), (4.0, -3.0, 6.0), (-4.0, -3.0, 6.0)] [(-3.52, -2.82, 1.12), (-4.19, -3.29, 1.12), (-3.32, -4.54, 1.12), (-2.64, -4.07, 1.12)]
+PAIR 26 BX Houses | 26 House | Lime and stone B | Yard and cliff edges [(-4.0, -3.0, 0.41), (4.0, -3.0, 0.41), (4.0, -3.0, 6.0), (-4.0, -3.0, 6.0)] [(-1.73, -5.32, 0.96), (-5.73, 0.68, 0.96), (-6.27, 0.32, 0.96), (-2.27, -5.68, 0.96)]
+COUNT Counter({(3, ' Lime and stone', 'BW | Seaward and inland returns'): 209, (1, ' Lime and stone', 'BW | Seaward and inland returns'): 175, (3, ' Lime and stone', 'BW Terraces | 02 | Tavern and seafront'): 101, (17, ' Lime and stone', 'BN | 06 | Lower court retaining return'): 83, (23, ' Lime and stone', 'J | Upper street retaining walls'): 78, (26, ' Lime and stone', 'BW Terraces | 05 | Bridge approaches'): 69, (26, ' Lime and stone', 'B | Yard and cliff edges'): 65, (17, ' Lime and stone', 'J | Street corners'): 61, (9, ' Lime and stone', 'BW Terraces | 02 | Tavern and seafront'): 58, (1, ' Lime and stone', 'B | Gate threshold'): 50, (9, ' Lime and stone', 'B | Yard and cliff edges'): 42, (20, ' Lime and stone', 'B | Yard and cliff edges'): 42, (19, ' Lime and stone', 'B | Yard and cliff edges'): 34, (3, ' Lime and stone', 'B | Gate threshold'): 33, (11, ' Lime and stone', 'J | Workshop steps'): 30, (3, ' Lime and stone', 'B | Yard and cliff edges'): 29, (4, ' Lime and stone', 'B | Yard and cliff edges'): 27, (21, ' Lime and stone', 'B | Yard and cliff edges'): 25, (23, ' Lime and stone', 'BW Terraces | 01 | Steps of the town'): 14})
+PORCH_BASE_ISSUES 0 []
+BX_HOUSE_TERRACE overhang or woodwork intersections 0 porch foot probes 234 unsupported 0
+BX_HOUSE_TERRACE_PASS
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

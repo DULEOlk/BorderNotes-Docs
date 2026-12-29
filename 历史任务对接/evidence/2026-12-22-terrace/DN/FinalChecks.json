@@ -1,0 +1,91 @@
+{
+ "preDI": {
+  "verified": 3275,
+  "different": []
+ },
+ "DI": {
+  "verified": 310,
+  "different": []
+ },
+ "DJ": {
+  "verified": 37,
+  "different": []
+ },
+ "DK": {
+  "verified": 27,
+  "different": []
+ },
+ "DL": {
+  "verified": 15,
+  "different": []
+ },
+ "DM": {
+  "verified": 31,
+  "different": []
+ },
+ "DN": {
+  "added": 58,
+  "bytes": 136316616,
+  "sha256": "588dfcd7537e5e03f2b1fe0f9459f25e3b63072155bcda44b6145b646ddbb379",
+  "files": {
+   "Content/AsterDN/L_Air.umap": "f293befee64ec0c28a473059d34953b65c2311100ef8da96fdf8c2bf38b6681d",
+   "Content/AsterDN/L_Cape.umap": "ded61c369fa27e8f91ef65cd39b47007bdcb419dd9fb935d931db7e3bf6432f8",
+   "Content/AsterDN/L_Day.umap": "25cca11c7c35573b6a15a985020a417d03c03fd4b899ddb557b6106b756c93bb",
+   "Content/AsterDN/L_Garden.umap": "d82275329da184bf1f98c4d614135269246fed217b5135d14c9ceef9f0866a30",
+   "Content/AsterDN/L_Stamp.umap": "188e08dec0813cbfbb78a33ea98698310933e10b9318a1657365b2cdbd65d81f",
+   "Content/AsterDN/Materials/M_DN_Atmosphere.uasset": "badcabf79e435c150f7d2c54499443c3b2eeb9e3b56916cf8041f5e54f9b39ea",
+   "Content/AsterDN/Materials/M_DN_AtmosphereHigh.uasset": "0c42d8085c04cf8654cdc4781aa65b574ec2c708dea1c911a25b80138a0b6d82",
+   "Content/AsterDN/Materials/M_DN_Bark.uasset": "0b2b8f019f2739ad930a92141af606ee19d9f3ac4535c6549bb145c5b28bbd3f",
+   "Content/AsterDN/Materials/M_DN_Chalk_Terrain.uasset": "d2cbbdec88b32c3b19601dfe4ae8561e8248fd0700da45baf4839346cddfd968",
+   "Content/AsterDN/Materials/M_DN_Chalk_TerrainEast.uasset": "2b4554ee6cb0f6ba4b902f95c02807d0d096d28933d1cad5b0783c81383d38da",
+   "Content/AsterDN/Materials/M_DN_Chalk_TerrainNW.uasset": "e0a35546b36421f06f947f73f9e0638873423c9e4b13469056bc3dc4dd82889f",
+   "Content/AsterDN/Materials/M_DN_Chalk_TerrainShore.uasset": "1d23efa6979d13375ca85d19222282c24e8c0bd7ab75b8c4f719ad78068c8ab4",
+   "Content/AsterDN/Materials/M_DN_Chalk_TerrainWest.uasset": "225a8c3d88dd543cfb6d3d6ed74de8f8a4a71efda78535f95db93d93c2a7dabb",
+   "Content/AsterDN/Materials/M_DN_Crown.uasset": "2ee4efa7a287ff2ac51e544431f254420bd82500a04eb749dde37f450157f367",
+   "Content/AsterDN/Materials/M_DN_Daybreak.uasset": "4161b3cef1e2f93464d0172417e5ec192e62d33481d5fada73c8deb6c8074626",
+   "Content/AsterDN/Materials/M_DN_DNGrass.uasset": "73bebef2d71c6d74a4be4dff028f834f94addfb8199a2def91177285415e7f26",
+   "Content/AsterDN/Materials/M_DN_DNPetal.uasset": "81e8b62fdf075c80b13d171b8a6fedd71f88bd3ef5b2b8166be66a2afe5d0572",
+   "Content/AsterDN/Materials/M_DN_DNStem.uasset": "c13987f433827e0f4792ce437adf44300312915b903adbd74a8fcfc7a7425b80",
+   "Content/AsterDN/Materials/M_DN_Inlet_River.uasset": "f3a058d6ef22b1abbba6774b3eeda4f03b3db16b79f529ac12aad0fd0ff64938",
+   "Content/AsterDN/Materials/M_DN_Inlet_Sea.uasset": "85bf096559a1d4fccf4c1168b8cd7e510d5bbdb5c880a1493b0cfcececbe6ce4",
+   "Content/AsterDN/Materials/M_DN_SeaPine.uasset": "a1240368f4b9688e2155005c5bb82a7bb53822f78a7286c807e2dd47613c9ae3",
+   "Content/AsterDN/Materials/M_DN_Tide_Foam.uasset": "44ecc1d8f1affd5026be04655633f3b1105eb3f36e3d302c384e80ec5b495996",
+   "Content/AsterDN/Materials/M_DN_Tide_Spray.uasset": "b3cb407e5025f6a3ea3c49c0c549c7f66497078c12408c122223016bcd75967e",
+   "Content/AsterDN/Meadow/DNMeadow.uasset": "ab68654eb979bb57c944ec85d9be6f57495a7baa775e85c91a2349c2813c1e46",
+   "Content/AsterDN/Meadow/Trim/FoliageMeadow00.uasset": "534f4878d4fab570118a5f3943071c786b4095e3a784c98fd64fc2b15698c149",
+   "Content/AsterDN/Meadow/Trim/FoliageMeadow01.uasset": "9338d6d8af49e5e6303d1802e27bd9540e3423564339e7e0b73681a04376ec34",
+   "Content/AsterDN/Meadow/Trim/FoliageRoad02.uasset": "22195d5d232dd1c3aee800d1d93a6a22565c87a3fdb925503b7ac49a1cb5f0b2",
+   "Content/AsterDN/Meadow/Trim/FoliageRoad04.uasset": "5ce49a82a32969cde92879a280e69a91158de00486854d62233a98bf2b9fe3b1",
+   "Content/AsterDN/Meadow/Trim/FoliageWild00.uasset": "b9cea1f25f89654a826c97dad4f1a6f4adb12fc44995f435321da03c643a7347",
+   "Content/AsterDN/Paint/M_DN_Gouache_Ashlar.uasset": "c9ceae06d8a2fdb2cc16f7732bd812b0b39a943bdd869c5e3d0c70f263520e2c",
+   "Content/AsterDN/Paint/M_DN_Gouache_Brick.uasset": "a7980b0d329ff30ec6bf6bf270fdcd815709d6f5f0422990666b02cb9f1cf20f",
+   "Content/AsterDN/Paint/M_DN_Gouache_Coping.uasset": "3b1ca060de47c508561dc35e4cd60d5d753bee5263f38409a77dc2b15a3e02af",
+   "Content/AsterDN/Paint/M_DN_Gouache_Cream.uasset": "19b489710d221911a01b4bc503e3e59a21527854f5d120709ab9a5d4154b1226",
+   "Content/AsterDN/Paint/M_DN_Gouache_Eaves.uasset": "158b67845c65addbb7b13ae45ae7b758419faf47325afe2de648506fd848fe73",
+   "Content/AsterDN/Paint/M_DN_Gouache_Limewash.uasset": "1593ab019efd54039282a0823699e5c7aa23be606ee0281a8d6c67eb76f2856f",
+   "Content/AsterDN/Paint/M_DN_Gouache_M_DJ_Casement.uasset": "4bee622eea77ba99a56bd3de8e6701d2725512b58e60278aa697c7f65bcb652a",
+   "Content/AsterDN/Paint/M_DN_Gouache_M_DJ_Heartwood.uasset": "25266d3d14de8371b5c8841febae33e92ac2e426aea8af2388fc8800128ba215",
+   "Content/AsterDN/Paint/M_DN_Gouache_M_DJ_OldStone.uasset": "72539a72a63f6c72c559a9c2adcd339393582ebd4f88ba9f8f0d09ca8a12cc8d",
+   "Content/AsterDN/Paint/M_DN_Gouache_M_DJ_Wash.uasset": "a0ba6faed8104c24c1a849ad02f13e28da2a07a0995b2db0d5ad5949ee609752",
+   "Content/AsterDN/Paint/M_DN_Gouache_Masonry.uasset": "49f845ee5f6e9184003e75deb269f36ea1c345bcf0d87111c704756a51598c65",
+   "Content/AsterDN/Paint/M_DN_Gouache_Oak.uasset": "263084749b9fd60148fd4cb893968226e7d308b9395ff01b7bce6778ae152510",
+   "Content/AsterDN/Paint/M_DN_Gouache_Shutters.uasset": "a90651aa11baaa117961e7a0e651433d1e55d59565ed3ad6830b61664709fc44",
+   "Content/AsterDN/Paint/M_DN_Gouache_Slate.uasset": "6a343f5d848bbaf4be40c25b6871304ac1a270aa700c6080ad1aca03249606c8",
+   "Content/AsterDN/Paint/M_DN_Gouache_SlateLight.uasset": "18d87352adecb72dd40672c7c38cb16efe187f65e59669dae4643b8b84519c22",
+   "Content/AsterDN/Paint/M_DN_Gouache_Stair.uasset": "dcfc7721ce39c9d71be9881bb7b6114a96d893a6ae261faacd6fdf5285f2f49a",
+   "Content/AsterDN/Paint/M_DN_Gouache_Terracotta.uasset": "653a723dc61a26545164f4f7f0300dddbc394f4ff453b310a4ed631d202f94e2",
+   "Content/AsterDN/Paint/M_DN_Road_Terrain.uasset": "9861619423cecec9c49dc31e80e1ae5f7e63dbf796c7f3ffd890716b801c0910",
+   "Content/AsterDN/Paint/M_DN_Road_TerrainEast.uasset": "5e0d9a4153b1d03f74c084d54ca15dfcd70a19bcc5a111884347daacc343d788",
+   "Content/AsterDN/Paint/M_DN_Road_TerrainNW.uasset": "24ed4b6501fb2b98d9c43d2ca85917b2087aa89b9f193b5b802326fabfdfd851",
+   "Content/AsterDN/Paint/M_DN_Road_TerrainShore.uasset": "0931f6952c4e96ca123a39357486a16ce1b62f073cc0e9e8e51e4be95e675afe",
+   "Content/AsterDN/Paint/M_DN_Road_TerrainWest.uasset": "c509b4ba30af110a8d921c6964533483d872921489c1487c80c9287d4159b0ed",
+   "Content/AsterDN/Sky/MI_Mistral.uasset": "8d218504dd23072e74caa4c2d3337ec7d8e24a8447c6696c7620a2bacb73c251",
+   "Content/AsterDN/Sky/MI_Summer.uasset": "e6e6891a68b0531916a3de63c04dc3abc9d625e1daa920054cd9069dbaaa35a7",
+   "Content/AsterDN/Sky/Mistral.uasset": "7e260bd15baf46de37cc5226e0769a2a930268e18d4f79cd486accda4e2fb459",
+   "Content/AsterDN/Sky/Summer.uasset": "4180960812c2e4153fabc2bd106c6aef9a0b765771e4574c42b9e31a4746fc73",
+   "Content/AsterDN/Trees/DNGale.uasset": "036a7642e03cb5ff9c52abd728965478b4c66738dd2d7a2bc79e892e0cc7e443",
+   "Content/AsterDN/Trees/DNLinden.uasset": "fe89be786573408bb3f0a41883d9996dbbfc738e29401f01fb19ff54f9df6f65",
+   "Content/AsterDN/Trees/Trim/FoliageWild00.uasset": "706a73269dec1641a981e4f4ff53678def655e3c87cfa398b7868b1cd56675c7"
+  }
+ }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "length_m": 141.9,
+    "min_height_m": 38.63,
+    "max_grade_pct": 16.6,
+    "cross_pct": 10.3
+  },
+  {
+    "length_m": 342.9,
+    "min_height_m": 38.92,
+    "max_grade_pct": 17.4,
+    "cross_pct": 5.2
+  },
+  {
+    "length_m": 366.3,
+    "min_height_m": 38.85,
+    "max_grade_pct": 21.1,
+    "cross_pct": 10.3
+  },
+  {
+    "length_m": 313.2,
+    "min_height_m": 22.0,
+    "max_grade_pct": 22.1,
+    "cross_pct": 7.3
+  },
+  {
+    "length_m": 201.0,
+    "min_height_m": 64.0,
+    "max_grade_pct": 26.6,
+    "cross_pct": 4.3
+  },
+  {
+    "length_m": 229.5,
+    "min_height_m": 65.01,
+    "max_grade_pct": 20.1,
+    "cross_pct": 3.2
+  },
+  {
+    "length_m": 431.9,
+    "min_height_m": 63.06,
+    "max_grade_pct": 19.5,
+    "cross_pct": 5.4
+  }
+]

@@ -1,0 +1,23 @@
+{
+ "sha256": "830aa5aa600ec9ed3fd45c68c350b1c75be914d1438d408b5c62e111bb79f6b3",
+ "vegetation_crossings": {
+  "FoliageTree00.fbx": 0,
+  "FoliageTree01.fbx": 0,
+  "FoliageTree02.fbx": 0,
+  "FoliageRoad00.fbx": 0,
+  "FoliageRoad01.fbx": 0,
+  "FoliageRoad02.fbx": 0,
+  "FoliageRoad03.fbx": 0,
+  "FoliageRoad04.fbx": 0,
+  "FoliageWild00.fbx": 0,
+  "FoliageWild01.fbx": 0,
+  "FoliageWild02.fbx": 0,
+  "FoliageMeadow00.fbx": 0,
+  "FoliageMeadow01.fbx": 0,
+  "DICanopy.fbx": 0
+ },
+ "authored_lane_and_route_samples": 27420,
+ "conservative_xy_clearance_m": 4.46933537886926,
+ "lowest_deformed_face_z_m": 5.444886207580566,
+ "crosses_reserved_headland": false
+}

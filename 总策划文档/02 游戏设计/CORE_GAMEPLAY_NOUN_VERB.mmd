@@ -1,0 +1,46 @@
+flowchart TB
+    MAP(("小镇场景<br/>与物件"))
+    NPC(("镇民 NPC"))
+    QUEST(("委托"))
+    PLAYER(("玩家<br/>记录员"))
+    INFO(("见闻与线索"))
+    DISPATCH(("执行委托的 NPC"))
+    INFERENCE(("推论"))
+    DESK(("整理桌上的<br/>事件经过"))
+    DIARY(("手记与档案"))
+    REST(("休息"))
+    NEXT(("次日的小镇<br/>与人物变化"))
+
+    PLAYER -->|走访、观察、调查| MAP
+    PLAYER -->|交谈、询问| NPC
+    NPC -->|讲述、回应| PLAYER
+    NPC -->|自主行动、改变| MAP
+
+    MAP -->|提供现场发现| INFO
+    NPC -->|提供证言和消息| INFO
+    PLAYER -->|触发、收集| INFO
+
+    NPC -->|提出| QUEST
+    PLAYER -->|阅读、接取| QUEST
+    PLAYER -->|调查、亲自处理| QUEST
+    PLAYER -->|派遣、交付、告知| DISPATCH
+    DISPATCH -->|执行| QUEST
+    DISPATCH -->|带回报告| INFO
+    QUEST -->|影响| NEXT
+
+    PLAYER -->|组合、对照| INFO
+    INFO -->|支持形成| INFERENCE
+    INFO -->|提供材料| DESK
+    INFERENCE -->|帮助理解| DESK
+    PLAYER -->|排列、关联| DESK
+
+    DESK -->|提供叙述依据| DIARY
+    PLAYER -->|评价、保留疑问、撰写| DIARY
+    PLAYER -->|提交、封存| DIARY
+    DIARY -->|提交后衔接夜间庆祝| REST
+    PLAYER -->|主动休息| REST
+    REST -->|推进到| NEXT
+
+    PLAYER -->|回访、追问| NEXT
+    NEXT -->|带来新见闻| INFO
+    DIARY -->|供玩家回看、重新理解| PLAYER

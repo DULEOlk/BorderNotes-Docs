@@ -1,0 +1,334 @@
+{
+  "DOSecure.fbx": {
+    "components": 23,
+    "pieces": {
+      "45300": {
+        "oldSelf": 932,
+        "newSelf": 1962,
+        "openBefore": 162,
+        "openAfter": 975,
+        "maxBoundaryErrorM": 1.1434794167119861e-05
+      },
+      "104926": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "104829": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "104780": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "104975": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "105022": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "104878": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "104732": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "5740": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "5680": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "51239": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "52439": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "53639": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "81909": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "9706": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "10119": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "32937": {
+        "oldSelf": 8,
+        "newSelf": 42,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "10642": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "10007": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "32829": {
+        "oldSelf": 0,
+        "newSelf": 7,
+        "openBefore": 4,
+        "openAfter": 4,
+        "maxBoundaryErrorM": 0.0
+      },
+      "11871": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "10528": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "32775": {
+        "oldSelf": 4,
+        "newSelf": 81,
+        "openBefore": 4,
+        "openAfter": 8,
+        "maxBoundaryErrorM": 0.0
+      }
+    }
+  },
+  "DOSecure_Far.fbx": {
+    "components": 23,
+    "pieces": {
+      "45300": {
+        "oldSelf": 932,
+        "newSelf": 1544,
+        "openBefore": 162,
+        "openAfter": 646,
+        "maxBoundaryErrorM": 1.0760747496518517e-05
+      },
+      "104926": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "104829": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "104780": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "104975": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "105022": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "104878": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "104732": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "5740": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "5680": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "51239": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "52439": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "53639": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "81909": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "9706": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "10119": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "32937": {
+        "oldSelf": 8,
+        "newSelf": 27,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "10642": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "10007": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "32829": {
+        "oldSelf": 0,
+        "newSelf": 7,
+        "openBefore": 4,
+        "openAfter": 4,
+        "maxBoundaryErrorM": 0.0
+      },
+      "11871": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "10528": {
+        "oldSelf": 0,
+        "newSelf": 0,
+        "openBefore": 0,
+        "openAfter": 0,
+        "maxBoundaryErrorM": 0.0
+      },
+      "32775": {
+        "oldSelf": 4,
+        "newSelf": 65,
+        "openBefore": 4,
+        "openAfter": 8,
+        "maxBoundaryErrorM": 0.0
+      }
+    }
+  }
+}

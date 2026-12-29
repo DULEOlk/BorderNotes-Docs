@@ -1,0 +1,26 @@
+{
+  "DNMeadow": {
+    "unlit_fraction_zneg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "clear_line_m": 1.8021086547523737,
+    "wind_span": [
+      0.0,
+      0.8399999737739563
+    ]
+  },
+  "DNMeadow_Far": {
+    "unlit_fraction_zneg": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "clear_line_m": 1.8020439259707928,
+    "wind_span": [
+      0.0,
+      0.8399999737739563
+    ]
+  }
+}

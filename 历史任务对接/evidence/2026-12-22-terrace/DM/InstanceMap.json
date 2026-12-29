@@ -1,0 +1,797 @@
+{
+ "Cream": {
+  "path": "/Game/SolsticeDM/Surfaces/MI_Dust_Cream",
+  "parent": "/Game/Gate/Exterior/Materials/M_DI_Cream.M_DI_Cream",
+  "settings": {
+   "Relief": 0.4,
+   "RoughnessScale": 1.08,
+   "SpecularLevel": 0.08
+  },
+  "slots": [
+   [
+    "OfficeEntrance00",
+    0
+   ],
+   [
+    "GroundTown00",
+    0
+   ],
+   [
+    "GroundAbbey00",
+    0
+   ],
+   [
+    "RailsPerimeter00",
+    0
+   ],
+   [
+    "PropsTown00",
+    2
+   ],
+   [
+    "WallsTown00",
+    0
+   ],
+   [
+    "WallsHouses00",
+    0
+   ],
+   [
+    "WallsChurch00",
+    2
+   ],
+   [
+    "WallsFarm00",
+    1
+   ],
+   [
+    "WaterStreams00",
+    1
+   ],
+   [
+    "DecoCourts00",
+    1
+   ],
+   [
+    "DecoRoof00",
+    0
+   ],
+   [
+    "DecoRoof01",
+    0
+   ]
+  ]
+ },
+ "Coping": {
+  "path": "/Game/SolsticeDM/Surfaces/MI_Dust_Coping",
+  "parent": "/Game/Gate/Exterior/Materials/M_DI_Coping.M_DI_Coping",
+  "settings": {
+   "Relief": 0.4,
+   "RoughnessScale": 1.08,
+   "SpecularLevel": 0.08
+  },
+  "slots": [
+   [
+    "OfficeEntrance00",
+    1
+   ],
+   [
+    "GateEntry00",
+    1
+   ],
+   [
+    "BridgeChapel00",
+    2
+   ],
+   [
+    "BridgeEntry00",
+    2
+   ],
+   [
+    "RailsPerimeter00",
+    1
+   ],
+   [
+    "PropsTown00",
+    4
+   ],
+   [
+    "WallsHouses00",
+    1
+   ],
+   [
+    "WallsChurch00",
+    3
+   ],
+   [
+    "WallsFarm00",
+    2
+   ],
+   [
+    "WaterStreams00",
+    2
+   ],
+   [
+    "DecoRoof00",
+    1
+   ],
+   [
+    "DecoRoof01",
+    1
+   ],
+   [
+    "DecoHouses00",
+    0
+   ],
+   [
+    "DecoHouses01",
+    0
+   ],
+   [
+    "DecoHouses02",
+    0
+   ],
+   [
+    "DIAbutment",
+    3
+   ],
+   [
+    "DJJoinery",
+    1
+   ],
+   [
+    "DJSeat",
+    1
+   ]
+  ]
+ },
+ "Limewash": {
+  "path": "/Game/SolsticeDM/Surfaces/MI_Dust_Limewash",
+  "parent": "/Game/Gate/Exterior/Materials/M_DI_Limewash.M_DI_Limewash",
+  "settings": {
+   "Relief": 0.4,
+   "RoughnessScale": 1.08,
+   "SpecularLevel": 0.08
+  },
+  "slots": [
+   [
+    "OfficeEntrance00",
+    2
+   ],
+   [
+    "GroundAbbey00",
+    5
+   ],
+   [
+    "RailsPerimeter00",
+    2
+   ],
+   [
+    "WallsTown00",
+    5
+   ],
+   [
+    "WallsChurch00",
+    5
+   ],
+   [
+    "WallsFarm00",
+    3
+   ],
+   [
+    "DecoRoof00",
+    2
+   ],
+   [
+    "DecoRoof01",
+    2
+   ]
+  ]
+ },
+ "Oak": {
+  "path": "/Game/SolsticeDM/Surfaces/MI_Dust_Oak",
+  "parent": "/Game/Gate/Exterior/Materials/M_DI_Oak.M_DI_Oak",
+  "settings": {
+   "Relief": 0.53,
+   "RoughnessScale": 1.02,
+   "SpecularLevel": 0.155
+  },
+  "slots": [
+   [
+    "OfficeEntrance00",
+    3
+   ],
+   [
+    "GateEntry00",
+    5
+   ],
+   [
+    "BridgeEntry00",
+    4
+   ],
+   [
+    "RailsPerimeter00",
+    5
+   ],
+   [
+    "PropsTown00",
+    9
+   ],
+   [
+    "WallsTown00",
+    6
+   ],
+   [
+    "WallsChurch00",
+    10
+   ],
+   [
+    "WallsFarm00",
+    8
+   ],
+   [
+    "DecoCourts00",
+    4
+   ]
+  ]
+ },
+ "Eaves": {
+  "path": "/Game/SolsticeDM/Surfaces/MI_Dust_Eaves",
+  "parent": "/Game/Gate/Exterior/Materials/M_DI_Eaves.M_DI_Eaves",
+  "settings": {
+   "Relief": 0.53,
+   "RoughnessScale": 1.02,
+   "SpecularLevel": 0.155
+  },
+  "slots": [
+   [
+    "OfficeEntrance00",
+    4
+   ],
+   [
+    "PropsTown00",
+    10
+   ],
+   [
+    "WallsChurch00",
+    11
+   ],
+   [
+    "DecoCourts00",
+    5
+   ],
+   [
+    "DecoHouses00",
+    4
+   ],
+   [
+    "DecoHouses01",
+    4
+   ],
+   [
+    "DecoHouses02",
+    4
+   ],
+   [
+    "DJJoinery",
+    6
+   ]
+  ]
+ },
+ "Shutters": {
+  "path": "/Game/SolsticeDM/Surfaces/MI_Dust_Shutters",
+  "parent": "/Game/Gate/Exterior/Materials/M_DI_Shutters.M_DI_Shutters",
+  "settings": {
+   "Relief": 0.53,
+   "RoughnessScale": 1.02,
+   "SpecularLevel": 0.155
+  },
+  "slots": [
+   [
+    "OfficeEntrance00",
+    5
+   ],
+   [
+    "WallsFarm00",
+    9
+   ],
+   [
+    "DecoHouses00",
+    5
+   ],
+   [
+    "DecoHouses01",
+    5
+   ],
+   [
+    "DecoHouses02",
+    5
+   ]
+  ]
+ },
+ "Ashlar": {
+  "path": "/Game/SolsticeDM/Surfaces/MI_Dust_Ashlar",
+  "parent": "/Game/Gate/Exterior/Materials/M_DI_Ashlar.M_DI_Ashlar",
+  "settings": {
+   "Relief": 0.4,
+   "RoughnessScale": 1.08,
+   "SpecularLevel": 0.08
+  },
+  "slots": [
+   [
+    "GateEntry00",
+    0
+   ],
+   [
+    "GroundTown00",
+    1
+   ],
+   [
+    "BridgeChapel00",
+    1
+   ],
+   [
+    "GroundAbbey00",
+    1
+   ],
+   [
+    "BridgeEntry00",
+    1
+   ],
+   [
+    "PropsTown00",
+    3
+   ],
+   [
+    "WallsTown00",
+    1
+   ],
+   [
+    "WallsAbbey00",
+    0
+   ],
+   [
+    "WallsAbbey01",
+    0
+   ],
+   [
+    "DecoCourts00",
+    2
+   ],
+   [
+    "DIAbutment",
+    1
+   ],
+   [
+    "DJJoinery",
+    0
+   ],
+   [
+    "DJSeat",
+    0
+   ]
+  ]
+ },
+ "Masonry": {
+  "path": "/Game/SolsticeDM/Surfaces/MI_Dust_Masonry",
+  "parent": "/Game/Gate/Exterior/Materials/M_DI_Masonry.M_DI_Masonry",
+  "settings": {
+   "Relief": 0.4,
+   "RoughnessScale": 1.08,
+   "SpecularLevel": 0.08
+  },
+  "slots": [
+   [
+    "GateEntry00",
+    2
+   ],
+   [
+    "BridgeChapel00",
+    3
+   ],
+   [
+    "GroundAbbey00",
+    3
+   ],
+   [
+    "WallsTown00",
+    3
+   ],
+   [
+    "WallsChurch00",
+    4
+   ],
+   [
+    "WallsAbbey00",
+    2
+   ],
+   [
+    "WallsAbbey01",
+    2
+   ],
+   [
+    "DIAbutment",
+    2
+   ]
+  ]
+ },
+ "Slate": {
+  "path": "/Game/SolsticeDM/Surfaces/MI_Dust_Slate",
+  "parent": "/Game/Gate/Exterior/Materials/M_DI_Slate.M_DI_Slate",
+  "settings": {
+   "Relief": 0.43,
+   "RoughnessScale": 1.08,
+   "SpecularLevel": 0.14
+  },
+  "slots": [
+   [
+    "GateEntry00",
+    3
+   ],
+   [
+    "RailsPerimeter00",
+    3
+   ],
+   [
+    "PropsTown00",
+    5
+   ],
+   [
+    "WallsChurch00",
+    6
+   ],
+   [
+    "WallsFarm00",
+    4
+   ],
+   [
+    "DecoRoof00",
+    3
+   ],
+   [
+    "DecoRoof01",
+    3
+   ]
+  ]
+ },
+ "SlateLight": {
+  "path": "/Game/SolsticeDM/Surfaces/MI_Dust_SlateLight",
+  "parent": "/Game/Gate/Exterior/Materials/M_DI_SlateLight.M_DI_SlateLight",
+  "settings": {
+   "Relief": 0.43,
+   "RoughnessScale": 1.08,
+   "SpecularLevel": 0.14
+  },
+  "slots": [
+   [
+    "GateEntry00",
+    4
+   ],
+   [
+    "PropsTown00",
+    6
+   ],
+   [
+    "WallsChurch00",
+    7
+   ],
+   [
+    "WallsFarm00",
+    5
+   ],
+   [
+    "DecoRoof00",
+    4
+   ],
+   [
+    "DecoRoof01",
+    4
+   ]
+  ]
+ },
+ "Stair": {
+  "path": "/Game/SolsticeDM/Surfaces/MI_Dust_Stair",
+  "parent": "/Game/Gate/Exterior/Materials/M_DI_Stair.M_DI_Stair",
+  "settings": {
+   "Relief": 0.56,
+   "RoughnessScale": 1.065,
+   "SpecularLevel": 0.092
+  },
+  "slots": [
+   [
+    "GroundTown00",
+    2
+   ],
+   [
+    "GroundAbbey00",
+    2
+   ],
+   [
+    "WallsTown00",
+    2
+   ],
+   [
+    "DecoCourts00",
+    3
+   ]
+  ]
+ },
+ "Finish_Bridge": {
+  "path": "/Game/SolsticeDM/Surfaces/MI_Dust_Finish_Bridge",
+  "parent": "/Game/Gate/Exterior/Materials/M_DI_Finish_Bridge.M_DI_Finish_Bridge",
+  "settings": {
+   "Relief": 0.56,
+   "RoughnessScale": 1.065,
+   "SpecularLevel": 0.092
+  },
+  "slots": [
+   [
+    "BridgeChapel00",
+    0
+   ],
+   [
+    "BridgeChapel00",
+    4
+   ]
+  ]
+ },
+ "ChurchPaving": {
+  "path": "/Game/SolsticeDM/Surfaces/MI_Dust_ChurchPaving",
+  "parent": "/Game/Gate/Exterior/Materials/M_DI_ChurchPaving.M_DI_ChurchPaving",
+  "settings": {
+   "Relief": 0.56,
+   "RoughnessScale": 1.065,
+   "SpecularLevel": 0.092
+  },
+  "slots": [
+   [
+    "GroundAbbey00",
+    4
+   ],
+   [
+    "WallsAbbey00",
+    3
+   ],
+   [
+    "WallsAbbey01",
+    3
+   ]
+  ]
+ },
+ "Glaze_Rock": {
+  "path": "/Game/SolsticeDM/Materials/M_DM_Glaze_Rock.M_DM_Glaze_Rock",
+  "parent": "/Game/Gate/Exterior/Materials/M_DI_Finish_Rock.M_DI_Finish_Rock",
+  "slots": [
+   [
+    "BridgeEntry00",
+    0
+   ],
+   [
+    "GroundLand00",
+    1
+   ],
+   [
+    "GroundLand01",
+    0
+   ],
+   [
+    "StoneGate00",
+    1
+   ],
+   [
+    "WallsFarm00",
+    0
+   ],
+   [
+    "StoneCliffs00",
+    0
+   ],
+   [
+    "WaterStreams00",
+    0
+   ],
+   [
+    "DIAbutment",
+    0
+   ],
+   [
+    "DICascade",
+    0
+   ]
+  ]
+ },
+ "Court": {
+  "path": "/Game/SolsticeDM/Surfaces/MI_Dust_Court",
+  "parent": "/Game/Gate/Exterior/Materials/M_DI_Court.M_DI_Court",
+  "settings": {
+   "Relief": 0.56,
+   "RoughnessScale": 1.065,
+   "SpecularLevel": 0.092
+  },
+  "slots": [
+   [
+    "BridgeEntry00",
+    3
+   ],
+   [
+    "WallsTown00",
+    4
+   ]
+  ]
+ },
+ "Terracotta": {
+  "path": "/Game/SolsticeDM/Surfaces/MI_Dust_Terracotta",
+  "parent": "/Game/Gate/Exterior/Materials/M_DI_Terracotta.M_DI_Terracotta",
+  "settings": {
+   "Relief": 0.43,
+   "RoughnessScale": 1.08,
+   "SpecularLevel": 0.14
+  },
+  "slots": [
+   [
+    "RailsPerimeter00",
+    4
+   ],
+   [
+    "PropsTown00",
+    7
+   ],
+   [
+    "WallsChurch00",
+    8
+   ],
+   [
+    "WallsFarm00",
+    6
+   ],
+   [
+    "DecoRoof00",
+    5
+   ],
+   [
+    "DecoRoof01",
+    5
+   ],
+   [
+    "DecoHouses00",
+    1
+   ],
+   [
+    "DecoHouses01",
+    1
+   ],
+   [
+    "DecoHouses02",
+    1
+   ]
+  ]
+ },
+ "Glaze_Terrain": {
+  "path": "/Game/SolsticeDM/Materials/M_DM_Glaze_Terrain.M_DM_Glaze_Terrain",
+  "parent": "/Game/Gate/Exterior/Materials/M_DI_Finish_Terrain.M_DI_Finish_Terrain",
+  "slots": [
+   [
+    "GroundLand00",
+    0
+   ],
+   [
+    "StoneGate00",
+    0
+   ]
+  ]
+ },
+ "Glaze_TerrainWest": {
+  "path": "/Game/SolsticeDM/Materials/M_DM_Glaze_TerrainWest.M_DM_Glaze_TerrainWest",
+  "parent": "/Game/Gate/Exterior/Materials/M_DI_Finish_TerrainWest.M_DI_Finish_TerrainWest",
+  "slots": [
+   [
+    "GroundLand00",
+    2
+   ],
+   [
+    "GroundLand01",
+    1
+   ]
+  ]
+ },
+ "Glaze_TerrainEast": {
+  "path": "/Game/SolsticeDM/Materials/M_DM_Glaze_TerrainEast.M_DM_Glaze_TerrainEast",
+  "parent": "/Game/Gate/Exterior/Materials/M_DI_Finish_TerrainEast.M_DI_Finish_TerrainEast",
+  "slots": [
+   [
+    "GroundLand00",
+    3
+   ],
+   [
+    "GroundLand01",
+    2
+   ]
+  ]
+ },
+ "Glaze_TerrainShore": {
+  "path": "/Game/SolsticeDM/Materials/M_DM_Glaze_TerrainShore.M_DM_Glaze_TerrainShore",
+  "parent": "/Game/Gate/Exterior/Materials/M_DI_Finish_TerrainShore.M_DI_Finish_TerrainShore",
+  "slots": [
+   [
+    "GroundLand00",
+    4
+   ],
+   [
+    "GroundLand01",
+    4
+   ]
+  ]
+ },
+ "Glaze_TerrainNW": {
+  "path": "/Game/SolsticeDM/Materials/M_DM_Glaze_TerrainNW.M_DM_Glaze_TerrainNW",
+  "parent": "/Game/Gate/Exterior/Materials/M_DI_Finish_TerrainNW.M_DI_Finish_TerrainNW",
+  "slots": [
+   [
+    "GroundLand01",
+    3
+   ]
+  ]
+ },
+ "Brick": {
+  "path": "/Game/SolsticeDM/Surfaces/MI_Dust_Brick",
+  "parent": "/Game/Gate/Exterior/Materials/M_DI_Brick.M_DI_Brick",
+  "settings": {
+   "Relief": 0.43,
+   "RoughnessScale": 1.08,
+   "SpecularLevel": 0.14
+  },
+  "slots": [
+   [
+    "PropsTown00",
+    8
+   ],
+   [
+    "WallsChurch00",
+    9
+   ],
+   [
+    "WallsFarm00",
+    7
+   ],
+   [
+    "DecoRoof00",
+    6
+   ],
+   [
+    "DecoRoof01",
+    6
+   ],
+   [
+    "DecoHouses00",
+    2
+   ],
+   [
+    "DecoHouses01",
+    2
+   ],
+   [
+    "DecoHouses02",
+    2
+   ]
+  ]
+ },
+ "ChurchStone": {
+  "path": "/Game/SolsticeDM/Surfaces/MI_Dust_ChurchStone",
+  "parent": "/Game/Gate/Exterior/Materials/M_DI_ChurchStone.M_DI_ChurchStone",
+  "settings": {
+   "Relief": 0.4,
+   "RoughnessScale": 1.08,
+   "SpecularLevel": 0.08
+  },
+  "slots": [
+   [
+    "WallsAbbey00",
+    1
+   ],
+   [
+    "WallsAbbey01",
+    1
+   ]
+  ]
+ }
+}

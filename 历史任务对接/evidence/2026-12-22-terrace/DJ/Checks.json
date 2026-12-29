@@ -1,0 +1,54 @@
+{
+ "preDI": {
+  "verified": 3275,
+  "different": []
+ },
+ "DI": {
+  "verified": 310,
+  "different": []
+ },
+ "DJ": {
+  "added": 37,
+  "bytes": 99688322,
+  "sha256": "c2c57c3f48d4ba930179a8d7bfa4af13333b604fbce99c3b18c5340cfd455fef",
+  "files": {
+   "Content/TownStudyDJ/Cliff/DJCliff.uasset": "e4bf0d0cd04fbdf33a74968e23b9e11e240b3f28ebeb4f6f41f75bb4c9105a91",
+   "Content/TownStudyDJ/Cliff/DJSeat.uasset": "a28f00b8a25c5d74bb88a24a23c0e25b458e372975bd2d604c7878e9f0e626ce",
+   "Content/TownStudyDJ/Joinery/DJJoinery.uasset": "ae9c91920d0230cdaafc8061db1d8693cbc1e8e89c3d796232345985c956260d",
+   "Content/TownStudyDJ/L_TownStudy.umap": "cee1d808ac5e499a64f36157f72e3b0c0122d464ae834697e45874850d30d7d6",
+   "Content/TownStudyDJ/Materials/M_DJ_Brass.uasset": "8ce6a7408aba8cea87e8086e64f10bbf33493fe013769703d9082a61afa66fb1",
+   "Content/TownStudyDJ/Materials/M_DJ_Bronze.uasset": "e68fe9ff41be064928a70a25f26053622414d3a20f122f288e495f6e488bf68d",
+   "Content/TownStudyDJ/Materials/M_DJ_Casement.uasset": "541684375f006cd21cda9fb85e3384741b657cac8c3de0ce12e9a322536cb2bb",
+   "Content/TownStudyDJ/Materials/M_DJ_Copper.uasset": "5360fb95e1d6ab8ab2a2e8c72d8948f26723df2653c882b0f70112855e3c4f1c",
+   "Content/TownStudyDJ/Materials/M_DJ_Crack.uasset": "1f26d1cf720d49926528a6f87cf1c1379944ff6908537c22bdc400f72a8b8c00",
+   "Content/TownStudyDJ/Materials/M_DJ_FineSpray.uasset": "65612d3613a196e00d0c287235515c3d741b6963e9103f478001599f300244c0",
+   "Content/TownStudyDJ/Materials/M_DJ_Fissure.uasset": "cb8ec935e1ec05350e4fa43e01ce40fba72b8b83a304d0afda7cdb2572d63153",
+   "Content/TownStudyDJ/Materials/M_DJ_Heartwood.uasset": "e39e35067d409f2e267141448e23261610ca380b932cf5b1c9f2fbacca030aa3",
+   "Content/TownStudyDJ/Materials/M_DJ_Iron.uasset": "005a5566853541028b8a9eaf16fbbcb3e3505b255a1be8ca1a43f0a52cd54608",
+   "Content/TownStudyDJ/Materials/M_DJ_LindenBark.uasset": "fc7472f3f36973f35240aab6e435287b08ef97c1509dd3c40acb9c8047fb466a",
+   "Content/TownStudyDJ/Materials/M_DJ_Moss.uasset": "48e93741b5b74f39260ae57ba402b6f8b21be648d86bf69825febe3661b7cd87",
+   "Content/TownStudyDJ/Materials/M_DJ_OldStone.uasset": "9995b41ecea284b7ccd6cfc08b5ff659e72e364accca03bdcd2226119be91719",
+   "Content/TownStudyDJ/Materials/M_DJ_RockDark.uasset": "3129c8d34002806d221ba1f411143711afbf066eed1b3babb1bc7bcf653bf797",
+   "Content/TownStudyDJ/Materials/M_DJ_RockLight.uasset": "7733d43c6ded30ef90046dd6ab9db72bdd1e77b31cb68fa3d40ec256be97ffee",
+   "Content/TownStudyDJ/Materials/M_DJ_RockWarm.uasset": "b0f557075a9a2903e7838fdb54f0eb12dbdd2da3ff0fbdbee460ccd720b2d6aa",
+   "Content/TownStudyDJ/Materials/M_DJ_Spray.uasset": "05ee0eb493bf26e4b488bd6abff5e8529dd763877d8e0a5a0d36b4d4f49000d0",
+   "Content/TownStudyDJ/Materials/M_DJ_Trim.uasset": "a64fd8a411f46419cd1021568be99c8c80366fe9b1f4bc1b14dc059073fc0d6d",
+   "Content/TownStudyDJ/Materials/M_DJ_Wash.uasset": "36676d82fced4c3f9f3c9bbe5048462f9a7bfb7c25116a463201b9df3be8ba31",
+   "Content/TownStudyDJ/Setts/DJSetts.uasset": "5abd8ba992d3f6c79fe60805fa7b332e1c9896e6e38d600e10558b7520d10941",
+   "Content/TownStudyDJ/Strip/DecoGrove00.uasset": "352fe20ef199cd3c300d22332a5d0e912a00ebafabf92dda45deafdbac529090",
+   "Content/TownStudyDJ/Strip/DICanopy.uasset": "57c616925b10e6ac9e9855505e9aef07949213d022cf236c1f77ccadfabffa9e",
+   "Content/TownStudyDJ/Strip/FoliageGardens00.uasset": "36273c1676ec86b58aa0708d4c34f7bcae4429d0cd74f893727b58aa4be8ff92",
+   "Content/TownStudyDJ/Strip/FoliageGardens01.uasset": "48e3207dc068a44eb9e4c5fa8b2bd9371f3a29549cb5b4017c00a9539c336325",
+   "Content/TownStudyDJ/Texture/DJ_Fans.uasset": "747152e777a6249ab91d28acce5eec63895f1789e6b3cc597e804c1790df85f9",
+   "Content/TownStudyDJ/Texture/DJ_Lane_BC.uasset": "05c7f7485b696c75e46f51ef790807e94c7f364e7d4c8bda0f6cf0af579df824",
+   "Content/TownStudyDJ/Texture/DJ_Lane_N.uasset": "2ef41751b34dd8d1bf22742021dee883445dddc53817bb40cda42ead1158b5db",
+   "Content/TownStudyDJ/Texture/DJ_Lane_R.uasset": "6d7d88a6008699a804e9011db5cd4c03b32d3bd46f9c0881ed48a98bfd0c84ae",
+   "Content/TownStudyDJ/Texture/DJ_Square_BC.uasset": "a7b68c00154c4fff8e32d43fed33b16e545a22da35cd23043be29864993fc13d",
+   "Content/TownStudyDJ/Texture/DJ_Square_N.uasset": "9d8f8608731dda6cf3cfec782b93092b41358dcb9a1310abb4624635afa52296",
+   "Content/TownStudyDJ/Texture/DJ_Square_R.uasset": "19158de3aa0540650c51745b360038fececc1a9af56943ca9b47c1b48bf78697",
+   "Content/TownStudyDJ/Trees/DJBox.uasset": "3b3598d52940876c02030585452a6cfe0ad1e57acd213e050ef7eaf2f41d5dc2",
+   "Content/TownStudyDJ/Trees/DJCypress.uasset": "173034185d39801027810abd7307ed6080f7158aa556b6cd1ae56860d63ee5a5",
+   "Content/TownStudyDJ/Trees/DJLinden.uasset": "6ce5a9398021be7a9802667c447ffb2f7e03a0a80262bfbe9e4ac9bc18e274a2"
+  }
+ }
+}

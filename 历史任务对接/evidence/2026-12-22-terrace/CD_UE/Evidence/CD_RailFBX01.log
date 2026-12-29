@@ -1,0 +1,9 @@
+CD_RAIL_REFERENCE F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\CD_Export\Gate\CC_Rails.fbx e92b0dad7d70f0bd0387fd4d9adf59d581d90c6ffce430aafddcbb09f4599633
+FBX version: 7400
+CD_RAIL_ORIGINAL_CROSSING 0.00023651123046875
+CD_RAIL_MEASURE CD_Walk01 frames 3316 axial_points 63707 closest_m 1.8527 overlaps 0 where <Vector (84.0000, 184.0000, 65.6284)>
+CD_RAIL_MEASURE CD_Spur01 frames 1722 axial_points 33896 closest_m 1.46713 overlaps 0 where <Vector (77.3198, 174.3853, 67.1468)>
+CD_RAIL_GEOMETRY_PASS 01
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

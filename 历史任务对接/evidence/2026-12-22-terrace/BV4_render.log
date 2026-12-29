@@ -1,0 +1,29 @@
+00:01.891  blend            | Read blend: "F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BV4_Chapel.blend"
+00:03.188  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+BV4_RENDER F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BV4_Chapel.blend CYCLES GPU ['NVIDIA GeForce RTX 4050 Laptop GPU'] 32
+VIEW gardens (329.0102844238281, 205.1803436279297, 300.7351379394531) (1.0297446250915527, 1.360671717520745e-07, 2.181661367416382) ORTHO 83.96 2268 1695
+00:04.219  cycles           | WARNING Failed to execute query: unable to open database file (code: 14)
+                            | Statement: PRAGMA synchronous = OFF;
+                            | 
+00:04.219  cycles           | WARNING Error when configuring the database.
+                            | Unable to initialize the OptiX cache database at path C:\Users\DULEOLK\AppData\Local/NVIDIA/OptixCache/optix7cache.db. Delete or rename the file if this problem persists.
+00:26.078  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BV4_gardens.jpg'
+VIEW empty (329.0102844238281, 205.1803436279297, 300.7351379394531) (1.0297446250915527, 1.360671717520745e-07, 2.181661367416382) ORTHO 83.96 2268 1695
+00:44.985  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BV4_empty.jpg'
+VIEW joint (381.85833740234375, 179.63059997558594, 247.33200073242188) (1.1638249158859253, -4.149519394758272e-09, 2.026412010192871) ORTHO 36 1800 1268
+00:57.203  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BV4_joint.jpg'
+VIEW terrace (76.58000183105469, 4.699999809265137, 91.66999816894531) (1.7695070505142212, 4.992199009734577e-08, 1.4294135570526123) PERSP 23 1800 1146
+01:06.266  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BV4_terrace.jpg'
+VIEW upper (329.64056396484375, 189.1571502685547, 295.8299560546875) (1.0726193189620972, 6.940711472225303e-08, 2.1257920265197754) ORTHO 54 1800 1343
+01:18.672  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BV4_upper.jpg'
+VIEW lower (336.3263854980469, 219.824462890625, 297.12445068359375) (1.0244591236114502, -2.894787343166172e-08, 2.2244322299957275) ORTHO 53 1800 1184
+01:30.219  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BV4_lower.jpg'
+VIEW portal (58.52000045776367, 25.799999237060547, 87.27999877929688) (1.598960041999817, -6.445942091204415e-08, 2.826523542404175) PERSP 24 1800 1154
+01:42.391  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BV4_portal.jpg'
+VIEW front (50.0, 7.0, 97.9000015258789) (1.8603605031967163, 6.523379880718494e-08, 1.9974240064620972) PERSP 20 1800 1216
+01:53.266  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BV4_front.jpg'
+VIEW reverse (-155.5146942138672, 263.1673278808594, 329.95416259765625) (0.9311828017234802, 2.91660970930252e-08, -2.474684476852417) ORTHO 97 1800 1184
+02:04.282  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BV4_reverse.jpg'
+VIEW plan (47.00400161743164, 10.399999618530273, 489.99981689453125) (0.000964299135375768, 3.5764159633799864e-07, 3.131588935852051) ORTHO 91 1800 1200
+02:15.203  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BV4_plan.jpg'
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)

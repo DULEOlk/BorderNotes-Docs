@@ -1,0 +1,60 @@
+{
+ "preDI": {
+  "verified": 3275,
+  "different": []
+ },
+ "DI": {
+  "verified": 310,
+  "different": []
+ },
+ "DJ": {
+  "verified": 37,
+  "different": []
+ },
+ "DK": {
+  "verified": 27,
+  "different": []
+ },
+ "DL": {
+  "verified": 15,
+  "different": []
+ },
+ "DM": {
+  "added": 31,
+  "bytes": 2565205,
+  "sha256": "c141c466216a0042a83e10e98d52a774bebb845f7776c866389ad9b1c392d3ae",
+  "files": {
+   "Content/SolsticeDM/L_Matte.umap": "6837be53a413b4f5add8cfd176b136b82a88ee78b57c1aba120c0498c506c854",
+   "Content/SolsticeDM/L_Probe.umap": "09dd642993e0ea4449360e1bbfbdf18792fd4b5cc3b58e5743ce0059fbd5c648",
+   "Content/SolsticeDM/L_SeaGlass.umap": "d468a12e29fc7bfe4f2855bf7460390166396c5af4aeb0eafedbf474cd13f258",
+   "Content/SolsticeDM/Materials/M_DM_Glaze_Leaves.uasset": "14e825fd42c2aa89528fca878bca7a9c7dcef022d7328277eb3e2dbfebb81a33",
+   "Content/SolsticeDM/Materials/M_DM_Glaze_Rock.uasset": "23105b56ffff2c37d29045f41cb72a247234914c586a115f4f603d34e51ca931",
+   "Content/SolsticeDM/Materials/M_DM_Glaze_Terrain.uasset": "d89aa292437af14dc7caf82d268250de9040033a990fda96c413e10afe0a895e",
+   "Content/SolsticeDM/Materials/M_DM_Glaze_TerrainEast.uasset": "1e827abf4aada4375330ad36ffb78bb996c90e4b6a4125b1032dff72820be87f",
+   "Content/SolsticeDM/Materials/M_DM_Glaze_TerrainNW.uasset": "8fb1a74ce2ff12d4913f5196201c42d86926e05f70477425093ba0981e67fbb9",
+   "Content/SolsticeDM/Materials/M_DM_Glaze_TerrainShore.uasset": "63736f678d3062d5789f96266a18d42ae565dbb9fd3fff7c73697af9aba907bb",
+   "Content/SolsticeDM/Materials/M_DM_Glaze_TerrainWest.uasset": "a108a619b9dc97060bb3140e31e2677cb6ee8f3deedecb8df8e749d56e09ed6b",
+   "Content/SolsticeDM/Sky/MI_SaltWind.uasset": "567ca083e952b46df6900ede2d295e3a3953d965e583ae3c3732eff1488cf18d",
+   "Content/SolsticeDM/Sky/MI_SeaGlass.uasset": "06f0476e89914c09b54a50f278ea99d36727e4d32de43c8d57febcc677fe97c6",
+   "Content/SolsticeDM/Sky/SaltWind.uasset": "8ee971b609b6fe6cd08231df9208a255db2eb8efc625f123982842b5b42240df",
+   "Content/SolsticeDM/Sky/SeaGlass.uasset": "774b6997c6548fcae7e112f308a8c256eb757bd36cf2ee888a53a7f6873ed6a3",
+   "Content/SolsticeDM/Surfaces/MI_Dust_Ashlar.uasset": "73b5da45b1cea03633eea86643cc20a27588caaff9fbbd0cc5ab9f240950c047",
+   "Content/SolsticeDM/Surfaces/MI_Dust_Brick.uasset": "92e79800cf8df4eb542423a9a6ca2cd641f67497972b85d0dbb2f0c118a3a5ea",
+   "Content/SolsticeDM/Surfaces/MI_Dust_ChurchPaving.uasset": "41d9c67c7f429a9c3a473511bdc4dfe7ba07fe1cfa3966dd6cded32b114ca549",
+   "Content/SolsticeDM/Surfaces/MI_Dust_ChurchStone.uasset": "8aaadd67027414eb87a9760e48d3c5c4a1edab19270ebd364e335162458007db",
+   "Content/SolsticeDM/Surfaces/MI_Dust_Coping.uasset": "dbb0bae833338aa628ab67da3d46f6ff2c1d7c6895563ed8445847c0a11bb124",
+   "Content/SolsticeDM/Surfaces/MI_Dust_Court.uasset": "54335d13affa64591b2667270bd43e19e0e8e4af20d2e53327f0a6f1a998e647",
+   "Content/SolsticeDM/Surfaces/MI_Dust_Cream.uasset": "6cc86767385a513e8e648366911a5a6d326c1f69f4972ccafb4f4d45f8b67877",
+   "Content/SolsticeDM/Surfaces/MI_Dust_Eaves.uasset": "14f35d7514c1acc727a4902899ed7a4214692d10a5e5ea43425d67dd05e10a90",
+   "Content/SolsticeDM/Surfaces/MI_Dust_Finish_Bridge.uasset": "df6f6305c33fb6140c6bdabd735f4bcff0ce87601c7bbba14bff678e521c66aa",
+   "Content/SolsticeDM/Surfaces/MI_Dust_Limewash.uasset": "ac1443a0a28fa0c7e4affe8d3642c3febb1a6e49ea73d5ee2da8e48fa26d5787",
+   "Content/SolsticeDM/Surfaces/MI_Dust_Masonry.uasset": "5227545b5edc15dd23dd3c5eec03125a6b1c5c7de84d2efe37f129d95cd3c468",
+   "Content/SolsticeDM/Surfaces/MI_Dust_Oak.uasset": "00f623a6205cb1b95735d45a08d4bbcd0e5b09f8111b0e1a732087338272ae25",
+   "Content/SolsticeDM/Surfaces/MI_Dust_Shutters.uasset": "57515ebcb2115ad90a79cf7dbab00329eae800c8ab136ca9df52499667b4d647",
+   "Content/SolsticeDM/Surfaces/MI_Dust_Slate.uasset": "792da106f78b142b554ec037c876b8f59a4f4d2724d4fbf8e33754e0731d3f6c",
+   "Content/SolsticeDM/Surfaces/MI_Dust_SlateLight.uasset": "a0fc9a6c6ec1344ccf1cba70ec8af6529feea2944dc312c6f18ea06867778d37",
+   "Content/SolsticeDM/Surfaces/MI_Dust_Stair.uasset": "3724bb4afc72791d50eb16e747feb145194da086b3a7d3b0c4b23ba3cd9b08bc",
+   "Content/SolsticeDM/Surfaces/MI_Dust_Terracotta.uasset": "7bf51502f1d2a178cb0cc2da5142dc6f30cab23ea71ff8c8d34e5ebd9083b8f4"
+  }
+ }
+}

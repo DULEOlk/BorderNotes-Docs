@@ -1,0 +1,52 @@
+{
+  "length_m": 536.94,
+  "heights": [
+    {
+      "offset": -1.5,
+      "low": 61.220695934603114,
+      "high": 94.9923419559745,
+      "grade_pct": 26.278650441977952,
+      "peak_xy": [
+        138.5762607252082,
+        194.9810285985144
+      ],
+      "max_delta_m": 0.3428723594240779
+    },
+    {
+      "offset": 0,
+      "low": 61.222815405969,
+      "high": 95.0,
+      "grade_pct": 23.246011046776683,
+      "peak_xy": [
+        111.90769714018752,
+        159.17925244584612
+      ],
+      "max_delta_m": 0.3391543201666991
+    },
+    {
+      "offset": 1.5,
+      "low": 61.22158460089529,
+      "high": 95.0,
+      "grade_pct": 29.31636003233762,
+      "peak_xy": [
+        149.5262497574585,
+        170.53108184134203
+      ],
+      "max_delta_m": 0.33525869846029366
+    }
+  ],
+  "protected": {
+    "town": 0.0,
+    "chapel": 0.0,
+    "farm": 0.0,
+    "hunter": 0.0
+  },
+  "sha": {
+    "terrain.npz": "c4d8ffa551540deeea28c462cbe7236bcae5f5e3560518d2843783fc05087a97",
+    "layout.json": "5acca3665db4b710a18652a25d9a12f0e3ef3eea57e700bfcbb8879f3b4ea74d",
+    "build.py": "8e4f3bf872ad28345586285227ef80d2258dd2ce23fe2d8fe08aeab92485242d",
+    "scene.py": "ef33055a08f4e50b2cdd09391e4e9e6326d6b81ef04193064cbb688ff5d5056d",
+    "../2026-12-15-layout-square/terrain.npz": "91bd701e65aca1b6ff3e2eb0a42bd621cce6f1710feaa8d18abb5b0fd2ab3621",
+    "../2026-12-15-layout-square/HarbourSquare.blend": "fe83cf5efb6a6ede602d2b905aa317738092a2e5c086373913e768606ed4d3fb"
+  }
+}

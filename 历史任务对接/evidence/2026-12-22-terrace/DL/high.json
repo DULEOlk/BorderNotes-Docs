@@ -1,0 +1,51 @@
+{
+ "id": "CoastalBreeze",
+ "map": "L_HighSun",
+ "sky_gain": 3.12,
+ "yaw": 43,
+ "sun": [
+  -44,
+  150,
+  4.55,
+  255,
+  241,
+  222
+ ],
+ "fill": [
+  -28.0,
+  -56.0,
+  0.59,
+  207,
+  227,
+  255
+ ],
+ "bounce": [
+  32.0,
+  153.0,
+  0.345,
+  251,
+  226,
+  199
+ ],
+ "source_angle": 5.9,
+ "contact_cm": 12.0,
+ "contact_strength": 0.62,
+ "sky_intensity": 0.87,
+ "horizon": [
+  0.105,
+  0.103,
+  0.086
+ ],
+ "fog_density": 0.0047,
+ "fog_start_cm": 5100,
+ "fog_falloff": 0.205,
+ "fog_color": [
+  0.394,
+  0.566,
+  0.7
+ ],
+ "ao": 0.6,
+ "ao_radius_cm": 64,
+ "exposure_EV": 0.17,
+ "real_time_capture": false
+}

@@ -1,0 +1,48 @@
+{
+ "preDI": {
+  "verified": 3275,
+  "different": []
+ },
+ "DI": {
+  "verified": 310,
+  "different": []
+ },
+ "DJ": {
+  "verified": 37,
+  "different": []
+ },
+ "DK": {
+  "added": 27,
+  "bytes": 209111358,
+  "sha256": "2325e61c457dcd750a7ab987822ff14d3be4aaeaeca6c73426fe1f209dd34ddc",
+  "files": {
+   "Content/CliffStudyDK/Green/FoliageGardens01.uasset": "940d29ad6c778cb7d715bc4a24df72760d59dd65030b094a6bf6b145e3151af1",
+   "Content/CliffStudyDK/Green/FoliageTree00.uasset": "b53be13beb0da12f0091fb81e8f770f62a50f61a4cb2e72a22cd0656066fe066",
+   "Content/CliffStudyDK/Green/FoliageWild00.uasset": "1648bb01e876bb48af0003a74b91e2e90648b59addf1231c97ca572636c30ba6",
+   "Content/CliffStudyDK/L_Inlet.umap": "15938699a9160e812344979f9f7df7a19399bdf30d72b366601cc3e259fa811f",
+   "Content/CliffStudyDK/L_RockCut.umap": "36f48aa25067de72fd376d2e9764d904ac033e515d1058dc88751d42c8375221",
+   "Content/CliffStudyDK/Mass/DKFold.uasset": "d14fcaea823bd939bf47707d83e5df402e5961712765c737aa782d7a9018ffed",
+   "Content/CliffStudyDK/Mass/DKHeadland.uasset": "5781c30eb5c5fd154d0913bbd9836efab35740ffb118145a4bec5258998db485",
+   "Content/CliffStudyDK/Mass/DKSound.uasset": "5c9a4273b3cc6463f9edc105eb15318966613aeb5c93478ac7ea9a4afa5580c3",
+   "Content/CliffStudyDK/Mass/DKStrata.uasset": "e35f0baecd0abdc60a03687bfb7eefce9981e9b8d4f35120340e05576c74b20d",
+   "Content/CliffStudyDK/Materials/M_DK_BeddedGranite.uasset": "8befdb1f5569e8c70e9b52fe3ce4e56c2ea917f48728977d196f7ee5027d36df",
+   "Content/CliffStudyDK/Materials/M_DK_Blade.uasset": "5e32e3db6b9dd9e0202491b89d1f1344b96237cc75763b15f46caf1df7c70ba2",
+   "Content/CliffStudyDK/Materials/M_DK_BladeDark.uasset": "4a5848757a90e97cbc6f1b1ed37896e2e7f5e662e21dfc178664ec397150cbff",
+   "Content/CliffStudyDK/Materials/M_DK_BladeTip.uasset": "7fcb9b44b43f232da47ff3023ad8c8bca6205fe36d9f16c1786d6c9eb0fa785f",
+   "Content/CliffStudyDK/Materials/M_DK_Gold.uasset": "910b1be604c1285edbfe33e9c427067d0c4ed5cea09b5e79c94f4cb8f2787137",
+   "Content/CliffStudyDK/Materials/M_DK_Petal.uasset": "c50f625269f6a156cdd5319450b769c4ab63cf5b26ce403fe3e159438c9d1ad3",
+   "Content/CliffStudyDK/Materials/M_DK_Shale.uasset": "cdee1cb901261d20fc5f34532b2110e0797c854494f80a623ac6832c10680325",
+   "Content/CliffStudyDK/Materials/M_DK_ShelvedGneiss.uasset": "188e2b75bc60b3a1850af3faece3ef818495669d424e38e9a14950da5305c422",
+   "Content/CliffStudyDK/Plants/DKHeath.uasset": "2f9cd9ba3b15f436af6fa0b4b7af7d9545dd536a1349e70cd0d0159e0f8a996e",
+   "Content/CliffStudyDK/Plants/DKHeather.uasset": "8c19297afe7d50307cf7133a7470ad0c32ae5cee2feee0f3d111577b82bbb6ac",
+   "Content/CliffStudyDK/Plants/DKPlants.uasset": "c36e4e9a114a5d61264a8fa9d30c953021afdedc10b1edd4b4674db75b8197c9",
+   "Content/CliffStudyDK/Plants/DKSedge.uasset": "bccb5524de76e028db05e4ad6007c3f97538f97894668196e14a8188a029e0c7",
+   "Content/CliffStudyDK/Surface/DJSeat.uasset": "30e96779ea0de55cfaf37ef22c151f149a27c483e971a6ca28b7a1da391434e6",
+   "Content/CliffStudyDK/Surface/GroundLand00.uasset": "62fd8fd925a72b3a1d53fc0dd75f43ffc6f5eb4b99d5e9fd07e45bfb1e033fd5",
+   "Content/CliffStudyDK/Surface/GroundLand01.uasset": "0397d8f84857e74a9deff6689be7cc433a07d0ad6ec9115caf0d82a5312ebe46",
+   "Content/CliffStudyDK/Surface/StoneCliffs00.uasset": "168ea9bdde392139fa99a4ea40a21103621d00415f263663190a1aa990e615e5",
+   "Content/CliffStudyDK/Toe/StoneCliffs00.uasset": "3942c798f3a87ac39a345a02342bf5d355ae889c577132d15afef6ef7a2bf9d4",
+   "Content/CliffStudyDK/TrimGreen/FoliageGardens01.uasset": "e7d0534bd99c8b85c163dbc1356e5c4af958e6e9d1d0a964d84adfe257dd8326"
+  }
+ }
+}

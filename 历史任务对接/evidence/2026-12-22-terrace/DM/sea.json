@@ -1,0 +1,54 @@
+{
+  "name": "SeaGlass",
+  "sun": [
+    -58,
+    150,
+    3.58,
+    255,
+    231,
+    192
+  ],
+  "fill": [
+    -23,
+    -56,
+    1.15,
+    206,
+    223,
+    255
+  ],
+  "bounce": [
+    32,
+    153,
+    0.56,
+    244,
+    215,
+    202
+  ],
+  "sky_gain": 2.6,
+  "sky_intensity": 0.9,
+  "skylight_rgb": [
+    231,
+    225,
+    255
+  ],
+  "ground": [
+    0.142,
+    0.128,
+    0.165
+  ],
+  "shadow_amount": 0.735,
+  "angle": 8.2,
+  "sun_specs": 0.16,
+  "contact": 7,
+  "contact_strength": 0.42,
+  "fog_color": [
+    0.54,
+    0.67,
+    0.865
+  ],
+  "density": 0.0136,
+  "falloff": 0.114,
+  "start": 2600,
+  "fog_max": 0.61,
+  "exposure": 0.17
+}

@@ -1,0 +1,440 @@
+{
+ "project": "F:\\Epic Games\\Unreal Projects\\Dispatch\\Dispatch.uproject",
+ "levels": {
+  "/Game/CliffStudyDK/L_Inlet": {
+   "total": 81,
+   "lighting": {
+    "exposure": 0.17000000178813934,
+    "sun": 4.119999885559082,
+    "pitch": -41.00000000000001,
+    "yaw": 98.00000000000001,
+    "auto_exposure_method": "<AutoExposureMethod.AEM_MANUAL: 2>",
+    "dynamic_global_illumination_method": "<DynamicGlobalIlluminationMethod.SCREEN_SPACE: 2>",
+    "reflection_method": "<ReflectionMethod.SCREEN_SPACE: 2>",
+    "ambient_occlusion_intensity": "0.6000000238418579",
+    "ambient_occlusion_radius": "64.0"
+   },
+   "faces": 9465605
+  },
+  "/Game/FacetStudyDL/L_Headland": {
+   "total": 81,
+   "lighting": {
+    "exposure": 0.17000000178813934,
+    "sun": 4.119999885559082,
+    "pitch": -41.00000000000001,
+    "yaw": 98.00000000000001,
+    "auto_exposure_method": "<AutoExposureMethod.AEM_MANUAL: 2>",
+    "dynamic_global_illumination_method": "<DynamicGlobalIlluminationMethod.SCREEN_SPACE: 2>",
+    "reflection_method": "<ReflectionMethod.SCREEN_SPACE: 2>",
+    "ambient_occlusion_intensity": "0.6000000238418579",
+    "ambient_occlusion_radius": "64.0"
+   },
+   "faces": 9465605
+  },
+  "/Game/FacetStudyDL/L_ClearDay": {
+   "total": 82,
+   "lighting": {
+    "exposure": 0.17000000178813934,
+    "sun": 4.550000190734863,
+    "pitch": -44.0,
+    "yaw": 107.00000000000003,
+    "auto_exposure_method": "<AutoExposureMethod.AEM_MANUAL: 2>",
+    "dynamic_global_illumination_method": "<DynamicGlobalIlluminationMethod.SCREEN_SPACE: 2>",
+    "reflection_method": "<ReflectionMethod.SCREEN_SPACE: 2>",
+    "ambient_occlusion_intensity": "0.6000000238418579",
+    "ambient_occlusion_radius": "64.0",
+    "domeYaw": 0.0,
+    "realTime": true,
+    "skyMaterial": "/Game/FacetStudyDL/Sky/MI_MaritimeNoon.MI_MaritimeNoon",
+    "sunAngle": 5.900000095367432,
+    "contact": 12.0,
+    "worldUnits": true
+   },
+   "faces": 9481125
+  },
+  "/Game/FacetStudyDL/L_HighSun": {
+   "total": 82,
+   "lighting": {
+    "exposure": 0.17000000178813934,
+    "sun": 4.550000190734863,
+    "pitch": -58.00000000000001,
+    "yaw": 149.99999999999997,
+    "auto_exposure_method": "<AutoExposureMethod.AEM_MANUAL: 2>",
+    "dynamic_global_illumination_method": "<DynamicGlobalIlluminationMethod.SCREEN_SPACE: 2>",
+    "reflection_method": "<ReflectionMethod.SCREEN_SPACE: 2>",
+    "ambient_occlusion_intensity": "0.6000000238418579",
+    "ambient_occlusion_radius": "64.0",
+    "domeYaw": 43.00000000000002,
+    "realTime": false,
+    "skyMaterial": "/Game/FacetStudyDL/Sky/MI_MaritimeNoon.MI_MaritimeNoon",
+    "sunAngle": 5.900000095367432,
+    "contact": 12.0,
+    "worldUnits": true
+   },
+   "faces": 9481125
+  },
+  "/Game/FacetStudyDL/L_Coast": {
+   "total": 82,
+   "lighting": {
+    "exposure": 0.17000000178813934,
+    "sun": 4.550000190734863,
+    "pitch": -44.0,
+    "yaw": 107.00000000000003,
+    "auto_exposure_method": "<AutoExposureMethod.AEM_MANUAL: 2>",
+    "dynamic_global_illumination_method": "<DynamicGlobalIlluminationMethod.SCREEN_SPACE: 2>",
+    "reflection_method": "<ReflectionMethod.SCREEN_SPACE: 2>",
+    "ambient_occlusion_intensity": "0.6000000238418579",
+    "ambient_occlusion_radius": "64.0",
+    "skyMaterial": "/Game/FacetStudyDL/Sky/MI_MaritimeNoon.MI_MaritimeNoon",
+    "sunAngle": 5.900000095367432,
+    "contact": 12.0,
+    "worldUnits": true
+   },
+   "faces": 9481125
+  }
+ },
+ "bedrock": {
+  "DKHeadland": {
+   "old": {
+    "path": "/Game/CliffStudyDK/Mass/DKSound.DKSound",
+    "count": 70314,
+    "materials": [
+     "/Game/CliffStudyDK/Materials/M_DK_ShelvedGneiss.M_DK_ShelvedGneiss"
+    ],
+    "collision": "BlockAll",
+    "placement": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "new": {
+    "path": "/Game/FacetStudyDL/Mass/DLCleft.DLCleft",
+    "count": 70314,
+    "materials": [
+     "/Game/CliffStudyDK/Materials/M_DK_ShelvedGneiss.M_DK_ShelvedGneiss",
+     "/Game/FacetStudyDL/Materials/M_DL_Riven.M_DL_Riven"
+    ],
+    "collision": "BlockAll",
+    "placement": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "DKPlants": {
+   "old": {
+    "path": "/Game/CliffStudyDK/Plants/DKHeath.DKHeath",
+    "count": 44488,
+    "materials": [
+     "/Game/CliffStudyDK/Materials/M_DK_Blade.M_DK_Blade",
+     "/Game/CliffStudyDK/Materials/M_DK_BladeDark.M_DK_BladeDark",
+     "/Game/CliffStudyDK/Materials/M_DK_BladeTip.M_DK_BladeTip",
+     "/Game/TownStudyDJ/Materials/M_DJ_FineSpray.M_DJ_FineSpray",
+     "/Game/CliffStudyDK/Materials/M_DK_Gold.M_DK_Gold",
+     "/Game/CliffStudyDK/Materials/M_DK_Petal.M_DK_Petal",
+     "/Game/TownStudyDJ/Materials/M_DJ_LindenBark.M_DJ_LindenBark"
+    ],
+    "collision": "NoCollision",
+    "placement": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "new": {
+    "path": "/Game/FacetStudyDL/Plants/DLHeath.DLHeath",
+    "count": 44488,
+    "materials": [
+     "/Game/CliffStudyDK/Materials/M_DK_Blade.M_DK_Blade",
+     "/Game/CliffStudyDK/Materials/M_DK_BladeDark.M_DK_BladeDark",
+     "/Game/CliffStudyDK/Materials/M_DK_BladeTip.M_DK_BladeTip",
+     "/Game/TownStudyDJ/Materials/M_DJ_FineSpray.M_DJ_FineSpray",
+     "/Game/CliffStudyDK/Materials/M_DK_Gold.M_DK_Gold",
+     "/Game/CliffStudyDK/Materials/M_DK_Petal.M_DK_Petal",
+     "/Game/TownStudyDJ/Materials/M_DJ_LindenBark.M_DJ_LindenBark"
+    ],
+    "collision": "NoCollision",
+    "placement": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  }
+ },
+ "daylight": {
+  "Clear | Maritime sky": {
+   "old": null,
+   "new": {
+    "path": "/Game/FacetStudyDL/Sky/DLSkyDome.DLSkyDome",
+    "count": 15520,
+    "materials": [
+     "/Game/FacetStudyDL/Sky/MI_MaritimeNoon.MI_MaritimeNoon"
+    ],
+    "collision": "NoCollision",
+    "placement": [
+     4200.0,
+     -7800.0,
+     7600.0,
+     0.0,
+     0.0,
+     0.0,
+     80.0,
+     80.0,
+     80.0
+    ]
+   }
+  }
+ },
+ "audits": {
+  "/Game/FacetStudyDL/L_ClearDay": {
+   "lods": [
+    70314,
+    13567
+   ],
+   "transition": [
+    1.0,
+    0.4699999988079071
+   ],
+   "total": 5807,
+   "floors": 2781,
+   "bedrock_overlap": [],
+   "clearance": [],
+   "no_floor": [],
+   "arch_blocked": [],
+   "arch_rays": 24,
+   "pierRays": 357,
+   "pierOnBedrock": 357
+  },
+  "/Game/FacetStudyDL/L_HighSun": {
+   "lods": [
+    70314,
+    13567
+   ],
+   "transition": [
+    1.0,
+    0.4699999988079071
+   ],
+   "total": 5807,
+   "floors": 2781,
+   "bedrock_overlap": [],
+   "clearance": [],
+   "no_floor": [],
+   "arch_blocked": [],
+   "arch_rays": 24,
+   "pierRays": 357,
+   "pierOnBedrock": 357
+  },
+  "/Game/FacetStudyDL/L_Coast": {
+   "lods": [
+    70314,
+    13567
+   ],
+   "transition": [
+    1.0,
+    0.4699999988079071
+   ],
+   "total": 5807,
+   "floors": 2781,
+   "bedrock_overlap": [],
+   "clearance": [],
+   "no_floor": [],
+   "arch_blocked": [],
+   "arch_rays": 24,
+   "pierRays": 357,
+   "pierOnBedrock": 357
+  }
+ },
+ "optimized": {
+  "Clear | Maritime sky": {
+   "old": null,
+   "new": {
+    "path": "/Game/FacetStudyDL/Sky/DLSkyDome.DLSkyDome",
+    "count": 15520,
+    "materials": [
+     "/Game/FacetStudyDL/Sky/MI_MaritimeNoon.MI_MaritimeNoon"
+    ],
+    "collision": "NoCollision",
+    "placement": [
+     4200.0,
+     -7800.0,
+     7600.0,
+     0.0,
+     43.0,
+     0.0,
+     80.0,
+     80.0,
+     80.0
+    ]
+   }
+  }
+ },
+ "outside": {
+  "GroundLand00": {
+   "old": {
+    "path": "/Game/CliffStudyDK/Surface/GroundLand00.GroundLand00",
+    "count": 356095,
+    "materials": [
+     "/Game/Gate/Exterior/Materials/M_DI_Finish_Terrain.M_DI_Finish_Terrain",
+     "/Game/Gate/Exterior/Materials/M_DI_Finish_Rock.M_DI_Finish_Rock",
+     "/Game/Gate/Exterior/Materials/M_DI_Finish_TerrainWest.M_DI_Finish_TerrainWest",
+     "/Game/Gate/Exterior/Materials/M_DI_Finish_TerrainEast.M_DI_Finish_TerrainEast",
+     "/Game/Gate/Exterior/Materials/M_DI_Finish_TerrainShore.M_DI_Finish_TerrainShore"
+    ],
+    "collision": "BlockAll",
+    "placement": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "new": {
+    "path": "/Game/FacetStudyDL/CoastalLand/GroundLand00.GroundLand00",
+    "count": 356095,
+    "materials": [
+     "/Game/Gate/Exterior/Materials/M_DI_Finish_Terrain.M_DI_Finish_Terrain",
+     "/Game/Gate/Exterior/Materials/M_DI_Finish_Rock.M_DI_Finish_Rock",
+     "/Game/Gate/Exterior/Materials/M_DI_Finish_TerrainWest.M_DI_Finish_TerrainWest",
+     "/Game/Gate/Exterior/Materials/M_DI_Finish_TerrainEast.M_DI_Finish_TerrainEast",
+     "/Game/Gate/Exterior/Materials/M_DI_Finish_TerrainShore.M_DI_Finish_TerrainShore"
+    ],
+    "collision": "BlockAll",
+    "placement": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "GroundLand01": {
+   "old": {
+    "path": "/Game/CliffStudyDK/Surface/GroundLand01.GroundLand01",
+    "count": 210530,
+    "materials": [
+     "/Game/Gate/Exterior/Materials/M_DI_Finish_Rock.M_DI_Finish_Rock",
+     "/Game/Gate/Exterior/Materials/M_DI_Finish_TerrainWest.M_DI_Finish_TerrainWest",
+     "/Game/Gate/Exterior/Materials/M_DI_Finish_TerrainEast.M_DI_Finish_TerrainEast",
+     "/Game/Gate/Exterior/Materials/M_DI_Finish_TerrainNW.M_DI_Finish_TerrainNW",
+     "/Game/Gate/Exterior/Materials/M_DI_Finish_TerrainShore.M_DI_Finish_TerrainShore"
+    ],
+    "collision": "BlockAll",
+    "placement": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "new": {
+    "path": "/Game/FacetStudyDL/CoastalLand/GroundLand01.GroundLand01",
+    "count": 210530,
+    "materials": [
+     "/Game/Gate/Exterior/Materials/M_DI_Finish_Rock.M_DI_Finish_Rock",
+     "/Game/Gate/Exterior/Materials/M_DI_Finish_TerrainWest.M_DI_Finish_TerrainWest",
+     "/Game/Gate/Exterior/Materials/M_DI_Finish_TerrainEast.M_DI_Finish_TerrainEast",
+     "/Game/Gate/Exterior/Materials/M_DI_Finish_TerrainNW.M_DI_Finish_TerrainNW",
+     "/Game/Gate/Exterior/Materials/M_DI_Finish_TerrainShore.M_DI_Finish_TerrainShore"
+    ],
+    "collision": "BlockAll",
+    "placement": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "StoneCliffs00": {
+   "old": {
+    "path": "/Game/CliffStudyDK/Toe/StoneCliffs00.StoneCliffs00",
+    "count": 195890,
+    "materials": [
+     "/Game/Gate/Exterior/Materials/M_DI_Finish_Rock.M_DI_Finish_Rock",
+     "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Grass.M_Grass"
+    ],
+    "collision": "BlockAll",
+    "placement": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "new": {
+    "path": "/Game/FacetStudyDL/Regions/StoneCliffs00.StoneCliffs00",
+    "count": 195890,
+    "materials": [
+     "/Game/Gate/Exterior/Materials/M_DI_Finish_Rock.M_DI_Finish_Rock",
+     "/Game/Gate/SliceAssets/Look_7369dd4c3d51/Materials/M_Grass.M_Grass",
+     "/Game/FacetStudyDL/Materials/M_DL_Riven.M_DL_Riven"
+    ],
+    "collision": "BlockAll",
+    "placement": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  }
+ },
+ "reused": "L_Coast from QACheck.log after SHA-256 comparison of 14 DL files"
+}

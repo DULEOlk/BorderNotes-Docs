@@ -1,0 +1,90 @@
+00:02.063  blend            | Read blend: "F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BZ4_Terrain.blend"
+MODULE CA_routes.py dae362907be81fb604a2f31f9e97771c73b35c843b23473f87189295c4230487
+MODULE CA_scrub.py f65f914168ffb344a240880e4c33b208df294f6019e65d3ef91cfcd2f4390ab8
+MODULE CA_skin.py c6525fe00685616d499d546f92c7f648f21637531f6a45f9f0a076185cd90a2c
+CA_SKIN CA | Meadow roads and low country 129
+CA_SKIN CA | High granite and heath 100
+CA_SURFACE_PASS 172866 exterior vertices 3481 yard protected 355921 packed bytes
+MODULE CA_water.py 5943ee8bc6860a4b12a9e60793fb695e04cb149ac5a56a183ef9929e79185d14
+CA Water | Wet ledges and shingle 12542 vertices 10195 faces
+CA Water | Sedges, iris and reedmace 33707 vertices 9538 faces
+CA Water | Glints, eddies and whitewater 56816 vertices 14204 faces
+CA Water | Mill head and tailwater 7396 vertices 2224 faces
+CA_WATER 4 meshes, bank sites 108 stream contours 997 chutes 303 {'bank rocks': 603, 'triangles': 68659, 'sedges': 497, 'reeds': 138, 'ripple strips': 14664}
+MODULE CA_water_qa.py 66ab4e5bf49c2c5ef58114df8e0e8b0385ce53d259dcf5d5f5f143af2db596cc
+CA_WATER_QA 68659 tris 603 rocks, unseated [] water contacts 0 protected overlaps [] glint vertices 56816 off surface 0
+CA_WATER_PASS
+MODULE CA_ridge.py 4cae8a99aaead9db5bb585848216a6fd9e37318ca2023841b97f2717579cf70f
+CA Ridge | North fracture planes 1033 vertices 1752 faces
+CA Ridge | Saddle and scree 2937 vertices 5060 faces
+CA Ridge | Moss and heather 111462 vertices 34296 faces
+CA_RIDGE_PASS 49682 triangles 96 grounded rocks 459 turf patches 48 shrubs no intersections with 8 protected objects
+MODULE CA_farm.py 7201c7ec53cbc10bc3bceba388c72683d784b148f98312a8e454391ed88f5aa2
+CA Farm |  Barley heads 62547 polygons
+CA Farm |  Channel sedges 13976 polygons
+CA Farm |  Field headlands 13888 polygons
+CA Farm |  Woodland fringe and orchard 17372 polygons
+CA Farm |  Ferns and bracken 37746 polygons
+CA Farm |  Old orchard and woodland branch tips 39092 polygons
+CA Farm |  Mill bank grass 8912 polygons
+CA_FARM_ROOTS 16987 worst dz 0.0 m, bad 0 TRIANGLES 194499 stats {'ears': 10323, 'tufts': 5903, 'flowers': 549, 'shrubs': 165, 'oak': 19, 'fir': 28, 'crown contacts': 3130}
+CA_FARM_CLEAR all roots outside road edge +0.27 m
+CA_FARM_PASS
+MODULE CA_crown.py b283105dd966f1cd2f80cdd3536c62d1cbabb3c9391af9d814e7661a174d18f7
+CA_CROWN_ANCHORS 05   Grove massing 3626 max surface distance m 0.0
+CA Crown |  Estuary and south cape 105998 polygons
+CA_CROWN_ANCHORS 08   Windward copses 857 max surface distance m 0.0
+CA Crown |  West bay 10978 polygons
+CA_CROWN {('broadleaf', 1): 202, ('broadleaf', 0): 108, ('broadleaf', 2): 575, ('pine', 2): 140, ('pine', 1): 111, ('pine', 0): 54} triangles 120894 02 minimum margin 5.838 m
+CA_CROWN_PASS
+MODULE CA_coast.py a0c6ba0de2bfe19f3df36031dc2d526e46a8529efabd70a7421641da2e0516e6
+CA_COAST_CANDIDATES West inlet 9601 area 74217 bounds [-165.66667   -245.66667      3.3854287] [193.78325  -66.333336  92.98074 ]
+CA_COAST_CANDIDATES Chapel 2028 area 13503 bounds [-26.666666  -67.666664    1.3675781] [127.666664  37.666668  72.99166 ]
+CA_COAST_CANDIDATES Town cliff 925 area 4620 bounds [76.333336 38.550007 23.227356] [146.66667 140.66667  59.99767]
+CA_COAST_CANDIDATES South shore 1475 area 5499 bounds [157.66667    34.333332    2.0061324] [227.66667 247.66667  23.98812]
+CA_COAST_FAMILIES West inlet 135
+CA_COAST_FAMILIES Chapel 39
+CA_COAST_FAMILIES Town cliff 23
+CA_COAST_FAMILIES South shore 37
+CA_COAST_RELIEF 7045 triangles 4955 vertices
+CA_COAST_BATCH Bedrock and seam fragments 47865 faces
+CA_COAST_CROWN_SITES 679
+CA_COAST_BATCH Sunlit shelf scrub 15886 faces
+CA_COAST_COUNTERS {'West inlet': 364, 'level0': 234, 'level1': 388, 'level2': 27, 'Chapel': 108, 'Town cliff': 61, 'South shore': 116, 'faces': 63751, 'pockets': 187, 'grass': 186} anchored rocks 649 plant contact 373 max dz 0.0
+CA_COAST_ROUTECHECK 39890 points, intrusions 0 []
+CA_COAST_PASS
+MODULE CA_timber.py c0d4f2a4f0d8b82b600fcd1004d1d4188f5c40e11a0976c0bdb7459e85aee7da
+CA_TIMBER 03   Switchback fences and waypoints 4840 vertices
+CA_TIMBER 12  Deck surface 1025 vertices
+CA_TIMBER_PASS
+MODULE CA_way.py 2b61434d9376e4d5dcd7ecd8f25ec5368bbfb72ed6eb76d2fccc38eb536b58de
+LANE 01 climb points 9962
+01 climb 121592 triangles
+LANE 04 east points 7140
+04 east 85654 triangles
+LANE 06 strand points 16973
+06 strand 201694 triangles
+LANE 07 cape points 30815
+07 cape 367982 triangles
+LANE 03 spring points 4589
+03 spring 54457 triangles
+LANE 08 pit points 3473
+08 pit 41259 triangles
+LANE 05 grain points 9565
+05 grain 119512 triangles
+LANE 05 mill points 1063
+05 mill 14338 triangles
+Pasture and banks 63383 triangles
+Leeward copses 95706 triangles
+Daisies and fescue 206880 triangles
+CA_WAY {'outcrops': 1134, 'pebbles': 14339, 'tufts': 108537, 'wildflowers': 8990, 'low shrubs': 574} roots 127388 max error 3.0517578125e-05 triangles 1372457
+CA_WAY_PASS
+MODULE CA_bluff.py 9a7d2e32526c813af505e8410243c18b6ca1540e1e669643bda533db60f63fac
+CA_BLUFF_PASS 124 stone seats 7388 faces
+ADDED 30 meshes 1881158 triangles
+00:20.735  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\DULEOLK\.thumbnails\large\blender_14688_f63d836d5ec953799b5fc4a2de2b9d4e.png.png"
+信息: 已另存为 "CA2_Atlas.blend"
+CA_BUILD_PASS CA2_Atlas.blend e21bae49c3b452bfbaf4ba030613f8be5da5e8df7e0e148bfab51d83fbd2ba50
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

@@ -1,0 +1,37 @@
+{
+  "output": "Bankside.fbx",
+  "sources": [
+    {
+      "file": "FoliageWild00.fbx",
+      "source": 316176,
+      "kept": 315960,
+      "removed": 216,
+      "removed_per_tree": {
+        "West shore pines": 216
+      },
+      "source_sha256": "775fc812f98e3a7d4536cae224434b835da06e23345ed060894598abaed61e5b",
+      "sha256": "d52d55805bdd4005fd10eb87c4ad41b25f11270ece561197739afeab216e3a57",
+      "slots": [
+        "Leaves"
+      ]
+    }
+  ],
+  "pines": [
+    {
+      "first": 29674,
+      "n": 108,
+      "x": -113.99912643432617,
+      "y": 204.0099639892578,
+      "root": 79.9427719116211,
+      "top": 84.51176452636719
+    },
+    {
+      "first": 30370,
+      "n": 108,
+      "x": -116.998779296875,
+      "y": 205.01392364501953,
+      "root": 79.54977416992188,
+      "top": 85.77681732177734
+    }
+  ]
+}

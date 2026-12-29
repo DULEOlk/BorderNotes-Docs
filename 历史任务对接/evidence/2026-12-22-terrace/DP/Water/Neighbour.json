@@ -1,0 +1,32 @@
+{
+  "file": "DPWaterBank.fbx",
+  "source": 144394,
+  "kept": 142110,
+  "removed": 2284,
+  "removed_per_tree": {
+    "edge_interference": 1656,
+    "loose_remnant": 628
+  },
+  "source_sha256": "ba7525891bc3dbdce6a754c19b6427b2509773f221e0ed2854253fdb2a15cc9e",
+  "sha256": "257652f357686bc3065d3b01a07b2bd299736351fafbeecb008d63732e9b0511",
+  "slots": [
+    "RockDark",
+    "Rock",
+    "RockWarm",
+    "RockLight",
+    "Crack",
+    "Moss",
+    "Grass",
+    "LeafDeep",
+    "LeafMid",
+    "LeafLight",
+    "LeafSun",
+    "Branch"
+  ],
+  "output": "DPWaterNeighbour.fbx",
+  "bridgeOverlap": 0,
+  "farmOverlap": 0,
+  "connected": 9486,
+  "total_original_units": 9645,
+  "old_route_lower_bound_m": 4.17448
+}

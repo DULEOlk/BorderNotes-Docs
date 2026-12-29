@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-28",
+  "scope": "图册、使用的参考图、归档来源及所查工程。路径相对本清单，UE 资产路径相对项目根。",
+  "sources": {
+    "CampOblique.png": "codex-clipboard-117d110b-ac32-4289-b350-2bec16585e95.png",
+    "CampPlanReference.png": "codex-clipboard-507e3e72-e8f0-40a9-9e0b-f76a7454f572.png",
+    "CampStreet.png": "codex-clipboard-50907436-65cd-4123-8711-a069267e2b08.png",
+    "TowerCrop.png": "codex-clipboard-46dd70e8-d8b8-45ba-a7f1-998e2c846e78.png"
+  },
+  "sha256": {
+    "CampOblique.png": "ebfb8bfd918e23707f93b0f54bd8a43b47877668b4caee66bc78fc0b25c806ff",
+    "CampPlanReference.png": "a465d502e28212f28d7e27141ac913829f6fc0060c4def5d03bbddee44148848",
+    "CampStreet.png": "c1ab712dba06f17063e09966dea9e9b993d77cf94aa00808a37a08e4f0a1dfde",
+    "TowerCrop.png": "ce43e2ea4903bfdb451c3e5cc13d3259c4e4371a89749d9d14ede1cfa33ab038",
+    "../2026-12-11-archive-desk/ArchiveDeskArtAfterOrganization.png": "8de6f1932318a60c3f481457a29f109d63023b9c96d6e2ba23c9f880482d66ea",
+    "Atlas.html": "5635fa1d0d6abf94f338ae45cc67b4c83ad5ef4ca6fc29d5014de2e17f2134f3",
+    "Camp.html": "22f65694685a54284dc1f87bb0188725683d53147dbe55009c1d9f2e2db2f5b7",
+    "../2026-12-22-terrace/DO/Final/03_Piazza.png": "d5a9186c00c0a2780fac499ff6a0b9e0d4d8a35f315188c8e83bd0b9b49b8702",
+    "../2026-12-22-terrace/DO/Final/Flower.png": "a005eb54153199b616f61bc518d6ba3d934f01bb6fe5593b198c8d00449d3614",
+    "../2026-12-22-terrace/DO/Final/Linden.png": "1cebde004f880109261a59b5c1a61308dd8a21c0e342c31e3c7f69b956d015a7",
+    "../2026-12-22-terrace/DP/Final/02_EntryLane.png": "af7bde6395654d67b1bc41b94a19461df2f7bc49251db9d585019cea77adceba",
+    "../2026-12-22-terrace/DP/Final/03_Piazza.png": "d8966bd7ca92fd9df6e835ee1c7cfcee94fe9addb5e454d767659fde1ffaf137",
+    "../2026-12-22-terrace/DP/Final/03_ShoreRoad.png": "1288a45e0d83154aeea3da50f4508216284ef2fb218269f6cd14ffbdf9e5f949",
+    "../2026-12-22-terrace/DP/Final/06_Stairs.png": "1f4f86542404ee0f59baf3e7d72f92bd8379f87b0e58d3e8fde453df1f0c0809",
+    "../2026-12-22-terrace/DP/Final/29_Meadow.png": "5c88b27354815af8cf533e94d8920f30996e1ec1e0c0fdbe54efe406c50d4c5e",
+    "../2026-12-22-terrace/DP/Final/DO_Pool.png": "84a210a2677438c85513b8ff9a5cc6953968967f264f3ba325e58f952a7b1752",
+    "../2026-12-22-terrace/DP/Final/FarmBack.png": "f58a065ff165278f3dd48cc01e3adfce5f8f98b61cc96b16445a8d79838254e2",
+    "../2026-12-22-terrace/DQ/Delivered/08_TwinArch.png": "d75afe7c5d918530892e801007adf2ec503f1a80f7e6e0d7ef67a296ebf83f08",
+    "../2026-12-22-terrace/DQ/Delivered/09_Church.png": "be92d39eea4afa2e5ce070735f27acc11ab9217ea3222f232b5c5d53dd19793b",
+    "../2026-12-22-terrace/DQ/Delivered/13_Townscape.png": "fa22e0c50a116c6806cb0861d9804f70d3acb2dca798d7e20d276ba8cc6dcfb8",
+    "../2026-12-22-terrace/DQ/Delivered/DI_BridgeReverse.png": "61dad4072d44cbcbf988f792e47e5c720e23f08939081509f7340ceabd155158",
+    "../2026-12-22-terrace/DR/BendClose/Approach.png": "03c4907f8a20e30aaf3e5d83fce8e12c741ed64f77dac3329d8341ec3dad303e",
+    "../2026-12-22-terrace/DR/BendClose/Green.png": "4f907d5483d128732d7c3531963ad8681c5b3d5acac42c5c1f4a7e202fa7320f",
+    "../2026-12-22-terrace/DR/BendClose/High.png": "00a3cb1b65528edd80337c3c162871317740ec576157ad1d352d790e81f3b420",
+    "../2026-12-22-terrace/DR/BendClose/Watch.png": "297046f20bdf2e78ca98c13809aedd022ed69237f34ad8bd7d3d19029b6aae6d",
+    "../2026-12-22-terrace/DR/BendTour/FromGate.png": "8e9d20d6494fe141435e60707b33a97b50263ca0d3d655bd565759594e282873",
+    "../2026-12-22-terrace/DR/Final/01_Gate.png": "7aa05d7e686adc163fe7e4d4b2077edb469efaa41dcf28c8af121f0178cde07d",
+    "../2026-12-22-terrace/DR/Final/03_ShoreRoad.png": "6aeaca27e671d47188a1f588c393f46aebc0b702c81e76e98bbf087d3113bb9a",
+    "../2026-12-22-terrace/DR/Final/12_World.png": "b8b3f94e0952542266c4781a55028ebdc647a45df19b9772988088e9e3f80476",
+    "../2026-12-22-terrace/DR/Final/29_Meadow.png": "56bab7fce7c6b5ddd5921a4530317f7344aa98109d9c841e770780b141259ff0",
+    "../2026-12-22-terrace/DR/Final/DO_Pool.png": "1d1bbebfc342c88484ed65817ba6b74fe516d5950d22453ecd0a4f302c04a109",
+    "../2026-12-22-terrace/DR/Final/DP_Mouth.png": "732726c4751b3b6f52a680c2d4411bc2821b0d0e0b9cdaadaab28d46101aad40",
+    "../2026-12-22-terrace/DR/Final/DR_Bank.png": "f79e78927b14df15886f94fd7ac8d6d740170f7ac9c215af255432779262f8b5",
+    "../2026-12-22-terrace/DR/Final/DR_BridgeSea.png": "6a35951e0ad5f2c64d159078c6a2caba6a1d01dbc7c4a251f2a19c962b7dd5d7",
+    "../2026-12-22-terrace/DR/Final/DR_Hut.png": "819e85692f1a7cdc703b4b7bd04758ae2e6a2db6fd0c822be655c9fc7bd88d37",
+    "../2026-12-22-terrace/DR/Final/FarmBack.png": "147beeaa987c141c6ae49f2fcdd34c972cc8b47cebc0b7624ca6d112e4603483",
+    "../2026-12-22-terrace/DR/Final/MillWheel.png": "f7160918afda4c0738f5d6fcbe924793bfed64c446ae0c37f299492dbe248fe0",
+    "../2026-12-22-terrace/DR/Final/NorthForest.png": "83f4f8ec67359b464f1f004dfc434bcf890e3af08741e34bd32dffd32424b647",
+    "../2026-12-22-terrace/DR/Final/WestShore.png": "3305942552a9eebf44cee0b5b87ad9b9758db03bf0d24c69fe11d86606b80aa2",
+    "Early.png": "7d92bec64a0f569c3b1c948ae70182944db35877b0666dc48eafe863c8b2db0e",
+    "Later.png": "9d7f1c72216f74a8c9c9ed063ef274f8529530d438559abf0a91e9e47fb46040",
+    "../2026-12-22-terrace/BN_target.png": "c9aaae1edf0e3d91080fedf6ec8bdf4b302bb07d6c30850ad55a0b768efbf7ef",
+    "../2026-12-22-terrace/BV_reference.png": "c94aaa4251f093865ae38c5b642f254d9071db1f753e83fed6c9560fe422ecbb",
+    "../2026-12-22-terrace/BW_reference.png": "ebc8d516ee2bb5eac88c0e9d4a6c80596a2220c641ff892b53156db02d4af45d",
+    "../2026-12-22-terrace/BY_gate_target.png": "36e635b3e1766334cae43f51ebfcc18d69c9da4feb8a7cd82a11a6b4c4bb3e13",
+    "../2026-12-22-terrace/BY_meadow_target.png": "654840b746562741e7347287d44198c382fd7155597f81bde00b6b736c440336",
+    "../2026-12-22-terrace/DR/Proof.json": "c173405e20918c9a277a3498bf171cc62522de04d89b81772d369bde21d87057",
+    "../2026-12-22-terrace/DR/Audit.json": "97dbee6e78ef0573f999b1b3fa570a7301699171cf87a611c73452b878171e99"
+  },
+  "ue": {
+    "Content/AsterDN/L_Air.umap": "f293befee64ec0c28a473059d34953b65c2311100ef8da96fdf8c2bf38b6681d",
+    "Content/AsterDN/L_Cape.umap": "ded61c369fa27e8f91ef65cd39b47007bdcb419dd9fb935d931db7e3bf6432f8",
+    "Content/AsterDN/L_Day.umap": "25cca11c7c35573b6a15a985020a417d03c03fd4b899ddb557b6106b756c93bb",
+    "Content/AsterDN/L_Garden.umap": "d82275329da184bf1f98c4d614135269246fed217b5135d14c9ceef9f0866a30",
+    "Content/AsterDN/L_Stamp.umap": "188e08dec0813cbfbb78a33ea98698310933e10b9318a1657365b2cdbd65d81f",
+    "Content/CypressDO/L_Harbour.umap": "cdcbe623e585bb8b14b8b98c84a4c0a6b5d0f2f1d5cdf5707fc05dd2e9d7b1ce",
+    "Content/CypressDO/L_SouthPass.umap": "9081c9835a373fc917a32a867d9cbfd53b37f8aa3ce996528611279400cc7aac",
+    "Content/MarinaDP/L_Bay.umap": "887379efe4a273ca2eda3ac617426538cc77aac31d57c36e941265a99bdd98f3",
+    "Content/SlateDQ/L_FaultTest.umap": "98fc625910749d9a49605dc40663d7cb3f79367b50cb911ac6923ed1e0a0b30a",
+    "Content/SlateDQ/L_Highlands.umap": "619b959069559aaf01dc9223dd72afbbc281a7f32928de7ee424723e30889fab",
+    "Content/InletDR/Data/Contour.uasset": "9fdca4edf9d0bef25b5d79598ddb8d4ccaeaf77e42c1fcc0f832b68a4c06d71b",
+    "Content/InletDR/L_Reach.umap": "e01a1ef22b4b9eb7dd4543596c6457a458a269c0fd4a7c4ea6606eb27b149514",
+    "Content/InletDR/Materials/M_DR_Channel.uasset": "5b95e3e8538f4b4facff4c6b520484dbe7803c6150e7e25a950fff626775fb08",
+    "Content/InletDR/Materials/M_DR_Gneiss.uasset": "ac8df668e1b74de3d93ba7d30589c9fa09bcddadd8c935e28c4b0407bab8d5c9",
+    "Content/InletDR/Materials/M_DR_Ledge.uasset": "d2156f897ccf687c3293beeade5796ddef3ff814803a19f5b885a509b0b554a9",
+    "Content/InletDR/Materials/M_DR_LowShrub.uasset": "347bca5e445ed4878de41959ae0f50c31a5311c7848e01e9901dfb22dd572b45",
+    "Content/InletDR/Materials/M_DR_Moss.uasset": "e7eb59e5cca1f80a31860cc9304555a165b3eb837837b7486710f0d85a7a8810",
+    "Content/InletDR/Materials/M_DR_PourCrest.uasset": "42f096cd9b588dd4031bf59d5b8309583dc1407851e54c36e4b4edc9879f2990",
+    "Content/InletDR/Materials/M_DR_PourPlume.uasset": "43b1752b5cdc11e531eced3314784b3882f1332e9351e2051f9c187c85d2a93e",
+    "Content/InletDR/Materials/M_DR_Soil_TerrainEast.uasset": "f4cda4f82efeaff92d99e12f4618bfc6c328f08206835a534a00e538e5e5785f",
+    "Content/InletDR/Materials/M_DR_Soil_TerrainWest.uasset": "d00acebc708570671631766cf6b14db7f465748ccfcd6d4bb6f2329517b7a7ac",
+    "Content/InletDR/Materials/M_DR_WashFoam.uasset": "b06cada0f5f06c1c3b7e756ab574dbbd1142b8f408543a3c8db3b4e16c181e3b",
+    "Content/InletDR/Materials/M_DR_WashSpray.uasset": "1a2e2b4915968d5ecfa8b6506913c4cd617aeb1850f8b3b395f2f23cf9532ca9",
+    "Content/InletDR/Mouth/DRMouth.uasset": "cbf4cd8bcff07f7b17099364897cf9f5d79023dfb1647c61f284f7305f91ce29",
+    "Content/InletDR/North/DRNorth.uasset": "f6b4833432bf7916591b816f80ba9e30eabfee1723c68cc8bd098db757d44ee6",
+    "Content/InletDR/West/DRFoot.uasset": "3c3ea6ee9d5fc16dc26714e7b8261ca80efd53332475769858350f0fa10e8857",
+    "Content/InletDR/West/DRSpur.uasset": "d8ec16fb0f98f53973540da4ce2e90db4905088757a2d1b56b9c662e95c0cdaf"
+  },
+  "view_pairs": [
+    [
+      "DO/Final/03_Piazza",
+      "DP/Final/03_Piazza"
+    ],
+    [
+      "DP/Final/29_Meadow",
+      "DR/Final/29_Meadow"
+    ],
+    [
+      "DP/Final/DO_Pool",
+      "DR/Final/DO_Pool"
+    ],
+    [
+      "DP/Final/03_ShoreRoad",
+      "DR/Final/03_ShoreRoad"
+    ],
+    [
+      "DR/Final/FarmBack",
+      "DP/Final/FarmBack"
+    ]
+  ]
+}

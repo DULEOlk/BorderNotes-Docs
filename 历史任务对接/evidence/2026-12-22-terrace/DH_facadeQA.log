@@ -1,0 +1,18 @@
+00:01.937  blend            | Read blend: "F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\DF1_Town.blend"
+DH_HOUSE_BATCH Roof ridge and eaves 19854 13645 32272
+DH_HOUSE_BATCH Front windows and shutters 13500 9586 21328
+DH_HOUSE_BATCH Street returns 9960 7044 15792
+DH_HOUSE_BATCH Doors and lanterns 7192 5194 11188
+DH_HOUSE_BATCH Merchant porticoes 2948 1954 4936
+DH_HOUSE_OK {'caps': 331, 'corbels': 533, 'curtains': 56, 'windows': 190, 'lanterns': 27, 'plots': 26, 'porches': 6, 'oculi': 18}
+DH_QA_ORIGINAL 1438
+DH_QA DH House | Roof ridge and eaves nonManifold 0 volume 22.594376422995627 tiny 0
+DH_QA DH House | Front windows and shutters nonManifold 0 volume 5.978750626009679 tiny 0
+DH_QA DH House | Street returns nonManifold 0 volume 4.709716139829146 tiny 0
+DH_QA DH House | Doors and lanterns nonManifold 0 volume 9.068240989862895 tiny 0
+DH_QA DH House | Merchant porticoes nonManifold 0 volume 2.008066589022448 tiny 0
+DH_QA_ROUTE Route.csv 15225 1.6239 (30.07210922241211, 96.3419189453125, 74.2300033569336)
+DH_QA_ROUTE Route_Tour.csv 63010 1.6239 (30.07210922241211, 96.3419189453125, 74.2300033569336)
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

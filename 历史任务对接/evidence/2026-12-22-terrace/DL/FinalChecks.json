@@ -1,0 +1,40 @@
+{
+ "preDI": {
+  "verified": 3275,
+  "different": []
+ },
+ "DI": {
+  "verified": 310,
+  "different": []
+ },
+ "DJ": {
+  "verified": 37,
+  "different": []
+ },
+ "DK": {
+  "verified": 27,
+  "different": []
+ },
+ "DL": {
+  "added": 15,
+  "bytes": 60031079,
+  "sha256": "721c2437f1c662df98ef1a7b8ab78cb9f567b901a3709c3a31e7858d7aa9cdf2",
+  "files": {
+   "Content/FacetStudyDL/CoastalLand/GroundLand00.uasset": "3b3c8429d18977e0718f335828a85dda8cf9ed76ab3dea502b7440016b790a79",
+   "Content/FacetStudyDL/CoastalLand/GroundLand01.uasset": "8365bf678bb897e8e79f8af20d8bb6bb9346f67e46af4805230590b31625b988",
+   "Content/FacetStudyDL/L_ClearDay.umap": "fc37f065a0198ef6f87c6a70840b63717a529152005fdde6b69503d4947dda61",
+   "Content/FacetStudyDL/L_Coast.umap": "eaf9b773b04551a1946f269789c5ed5f6e5b852314783b30ffb2c6abdbaf5db0",
+   "Content/FacetStudyDL/L_Headland.umap": "27daa3402c78a311294e60b3215c9e4572b9a121ab5d0a3f054c79b5230fc4af",
+   "Content/FacetStudyDL/L_HighSun.umap": "9510fb259cbe60a260c479f6637f928ac1f78effa145b14899342c5a217b2902",
+   "Content/FacetStudyDL/Mass/DLCleft.uasset": "fd497df0c0fa5d7b9d1d1cfe209b48ad03f0efed090e61b7ea046d4b3477e239",
+   "Content/FacetStudyDL/Materials/M_DL_MaritimeSky.uasset": "e48e5d4db14d1529b494178e5c52d07e98f6172184d18b9fa89a4a1321dafe4e",
+   "Content/FacetStudyDL/Materials/M_DL_Riven.uasset": "822191c60489bc14f3fe5ea88ddc4e885b424a5a0545af306cef9986df94c6bf",
+   "Content/FacetStudyDL/Plants/DLHeath.uasset": "535bce4bd650c459110cc587703f0137273d3b1db9162ef64650ae229a101df7",
+   "Content/FacetStudyDL/Regions/StoneCliffs00.uasset": "f1da04b5900cb142df7be0230483fc03f3a2457265fa60b823ecf87029de2a31",
+   "Content/FacetStudyDL/Sky/CoastalBreeze.uasset": "ed9ca2fbf8e8eee6c18129c3ae054f63ac87d9b99a1479f4b9bc48bca59fbdad",
+   "Content/FacetStudyDL/Sky/DLSkyDome.uasset": "a7c7ac5af6c23a4c05fc6b87a704bde47f91ba2cb50d526b1ce9e3027bc3c1a9",
+   "Content/FacetStudyDL/Sky/MaritimeNoon.uasset": "b47347de4dc158474a768da92ea7c4d2636525d0df4381ed0d6a22e21ea1a893",
+   "Content/FacetStudyDL/Sky/MI_MaritimeNoon.uasset": "d0b967e139f9e0ba243dc06f1c8bec66d571e8acd7aa74bdbfbba93695fb8eaa"
+  }
+ }
+}

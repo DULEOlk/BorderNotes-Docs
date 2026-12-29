@@ -1,0 +1,59 @@
+{
+  "access": {
+    "length_m": 141.9,
+    "min_height_m": 38.38,
+    "max_grade_pct": 16.6,
+    "cross_pct": 10.4
+  },
+  "farm fork": {
+    "length_m": 349.3,
+    "min_height_m": 38.83,
+    "max_grade_pct": 26.6,
+    "cross_pct": 14.0
+  },
+  "town": {
+    "length_m": 267.2,
+    "min_height_m": 38.83,
+    "max_grade_pct": 26.5,
+    "cross_pct": 12.6
+  },
+  "lower": {
+    "length_m": 313.2,
+    "min_height_m": 22.0,
+    "max_grade_pct": 22.1,
+    "cross_pct": 11.2
+  },
+  "steps": {
+    "length_m": 93.6,
+    "min_height_m": 74.0,
+    "max_grade_pct": 49.1,
+    "cross_pct": 11.4
+  },
+  "fields": {
+    "length_m": 229.5,
+    "min_height_m": 64.79,
+    "max_grade_pct": 20.1,
+    "cross_pct": 3.2
+  },
+  "beacon": {
+    "length_m": 431.9,
+    "min_height_m": 63.06,
+    "max_grade_pct": 19.5,
+    "cross_pct": 5.4
+  },
+  "common": {
+    "length_m": 195.6,
+    "min_height_m": 38.83,
+    "max_grade_pct": 26.5,
+    "cross_pct": 12.6
+  },
+  "gate": {
+    "length_m": 39.3,
+    "min_height_m": 65.93,
+    "max_grade_pct": 25.7,
+    "cross_pct": 4.8
+  },
+  "platform_m2": 6060,
+  "flat_m2": 5895,
+  "court_m2": 1910
+}

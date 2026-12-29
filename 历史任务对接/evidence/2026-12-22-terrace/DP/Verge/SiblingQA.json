@@ -1,0 +1,90 @@
+{
+  "Water\\DPWaterBank.fbx": {
+    "hits": {},
+    "point": {}
+  },
+  "Rim\\DPBreakwater.fbx": {
+    "hits": {},
+    "point": {}
+  },
+  "Faults\\StoneCliffs00.fbx": {
+    "hits": {
+      "DPVerge07.DNGrass-Rock": 2
+    },
+    "point": {
+      "DPVerge07.DNGrass-Rock": [
+        139.106,
+        46.098,
+        24.3523
+      ]
+    }
+  },
+  "Faults\\DPCape.fbx": {
+    "hits": {},
+    "point": {}
+  },
+  "Uplands\\DOFallsRock.fbx": {
+    "hits": {},
+    "point": {}
+  },
+  "Uplands\\DOIslet.fbx": {
+    "hits": {},
+    "point": {}
+  },
+  "Trees\\Forest\\DPWood00.fbx": {
+    "hits": {},
+    "point": {}
+  },
+  "Trees\\Forest\\DPWood01.fbx": {
+    "hits": {
+      "DPVerge03.DNGrass-Bark": 2
+    },
+    "point": {
+      "DPVerge03.DNGrass-Bark": [
+        -94.9328,
+        135.2298,
+        66.4609
+      ]
+    }
+  },
+  "Trees\\Forest\\DPWood02.fbx": {
+    "hits": {},
+    "point": {}
+  },
+  "Trees\\Forest\\DPWood03.fbx": {
+    "hits": {},
+    "point": {}
+  },
+  "Trees\\Forest\\DPWood04.fbx": {
+    "hits": {},
+    "point": {}
+  },
+  "Trees\\Forest\\DPWood05.fbx": {
+    "hits": {},
+    "point": {}
+  },
+  "Trees\\Forest\\DPWood06.fbx": {
+    "hits": {},
+    "point": {}
+  },
+  "Trees\\Forest\\DPWood07.fbx": {
+    "hits": {},
+    "point": {}
+  },
+  "Trees\\Forest\\DPWood08.fbx": {
+    "hits": {},
+    "point": {}
+  },
+  "Trees\\Forest\\DPWood09.fbx": {
+    "hits": {},
+    "point": {}
+  },
+  "Trees\\Forest\\DPWood10.fbx": {
+    "hits": {},
+    "point": {}
+  },
+  "Trees\\Forest\\DPWood11.fbx": {
+    "hits": {},
+    "point": {}
+  }
+}

@@ -1,0 +1,122 @@
+{
+ "verified": {
+  "preDI": {
+   "verified": 3275,
+   "different": []
+  },
+  "DI": {
+   "verified": 310,
+   "different": []
+  },
+  "DJ": {
+   "verified": 37,
+   "different": []
+  },
+  "DK": {
+   "verified": 27,
+   "different": []
+  },
+  "DL": {
+   "verified": 15,
+   "different": []
+  },
+  "DM": {
+   "verified": 31,
+   "different": []
+  },
+  "DN": {
+   "verified": 58,
+   "different": []
+  },
+  "DO": {
+   "verified": 77,
+   "different": []
+  },
+  "DP": {
+   "verified": 60,
+   "different": []
+  },
+  "DQ": {
+   "verified": 45,
+   "different": []
+  },
+  "DR": {
+   "verified": 17,
+   "different": []
+  }
+ },
+ "DS": {
+  "files": {
+   "Content/RoadsteadDS/L_Camp.umap": "fbc064fe6717e808847d2772c226b8d919d9065392771d736a4443e87fa5abb2",
+   "Content/RoadsteadDS/L_Layout.umap": "199aed91078516b77d15e12ccbe0c4dbd7211aabea1431008dfa43c31ce13f65",
+   "Content/RoadsteadDS/Data/StableYard.uasset": "cc6ef034ca7b5e90bad49674272ecb89b28528000ae762adb51655e1135a1055",
+   "Content/RoadsteadDS/Finish/DSBivouac.uasset": "b115b02385c48134cbdd92a5837194dd40a182a2138ff1fc9a3f787fa5ed4acb",
+   "Content/RoadsteadDS/Finish/DSDress.uasset": "f6e5c42ca5003b6babd59507cfcf2f9bf374471de4d8e0c6e2d7744a9d7608c9",
+   "Content/RoadsteadDS/Joinery/DSBivouac.uasset": "e0c1514bdc1ebdaad4944015eb0cb300a008255f346c980ef945800eebf66074",
+   "Content/RoadsteadDS/Joinery/DSDepot.uasset": "7b2e1738a1511d5f4c4a7d4f49d8fe7013607c9c782c5fdc9a05ac2513da9248",
+   "Content/RoadsteadDS/Joinery/DSDress.uasset": "e8d7f0479185fd4b38fd8a4d1fcbcfb53ef4f340f4e334511bfe5188570eb0b2",
+   "Content/RoadsteadDS/Joinery/DSFittings.uasset": "54a185a415b0764f1426d9a687b883022e6622bd5c05b03a2c008ccd61167a5b",
+   "Content/RoadsteadDS/Joinery/DSHearth.uasset": "2107a29444b056f6a3ab104775ca4f67665a58723c98a168b0170e6b6ecc3f39",
+   "Content/RoadsteadDS/Joinery/DSStalls.uasset": "bdd0483b6ded2bdaf0a325bf4b354d1052c12cc03a892817a3a0c46f8e3a4374",
+   "Content/RoadsteadDS/Joinery/DSTimber.uasset": "6ca33477c4b1cb071cf9b9314a8b011dcb1bdd3f10ba82f592d2a3ef9fee89fd",
+   "Content/RoadsteadDS/Joinery/DSWagon.uasset": "2bdd5eac423afd4726d28b2352c9319a79948fa11c84a9c1ad9657091bed38eb",
+   "Content/RoadsteadDS/Materials/M_DS_Approach.uasset": "2546b64c565473af68f6bb0b1f88cef249fa97d892ec8ee4bd76f0ae3a1ca228",
+   "Content/RoadsteadDS/Materials/M_DS_Burnished.uasset": "5a006ca6f179dcc0c4f5b7cde2805443ca479a73b4bc08d178b9f5d597ac7eba",
+   "Content/RoadsteadDS/Materials/M_DS_Flank.uasset": "52dd9da52b08cd0ca60b62f1a090e66039d59084b9d83419caeec7394a57ce3c",
+   "Content/RoadsteadDS/Materials/M_DS_Joinery.uasset": "5091e8c881343bcf24681da38fa3b812f152e1daaebbd78d80efb6298dc63f6f",
+   "Content/RoadsteadDS/Materials/M_DS_Turf.uasset": "9f689c15dadafb9b7861b3138483bd16f89b606a8b85a652b27085c9408f57cd",
+   "Content/RoadsteadDS/Originals/DSDPVerge01.uasset": "fff2a0f8a34947c9afe992f08922d2fb5028216ec3d3bdae74e0f631a388b8e2",
+   "Content/RoadsteadDS/Originals/DSDPWood00.uasset": "7c65221947463440ba8ede4a9be68eb732eceb6db433dd332c5cb2cc144dd1da",
+   "Content/RoadsteadDS/Originals/DSFoliageWild00.uasset": "f54cfcc8c8b131d8a9bd510e149467e290fd73fef2298eec0c06484dec5ff452",
+   "Content/RoadsteadDS/Originals/DSGroundLand00.uasset": "046424f344bdb3486503fbb23b4c70c24a3c34c6f0b82503921cb94c674fa668",
+   "Content/RoadsteadDS/Originals/DSRailsPerimeter00.uasset": "433bc91f42d9cda98948083e8b25d847824b0f22fc441cf442bb911240a3731d",
+   "Content/RoadsteadDS/Originals/DSWallsFarm00.uasset": "8050412a14289f961effb1296d8d3f9abac8f565483d64081bc3ceaf01c97f88",
+   "Content/RoadsteadDS/Refit/DSBivouac.uasset": "5c57bacbfe798886a38a4d155b9ba2b40700699ab0309a106d81e5785652dd2b",
+   "Content/RoadsteadDS/Refit/DSDepot.uasset": "d0d9eedd4d25294262c482619ddeda6d01bd00669f177265b601d3d192d0178c",
+   "Content/RoadsteadDS/Refit/DSRailsPerimeter00.uasset": "3e04d8f2e138ea042b45a6f59deb1df362418ae4df43329cfdc1e1ce83ac4d11",
+   "Content/RoadsteadDS/Refit/DSStalls.uasset": "8327026428ba07368952eef29b540cab1087232aa67156f12b18b538e000952e",
+   "Content/RoadsteadDS/Refit/DSWagon.uasset": "c3717806d871c4dc0054ff955845e7409e1aab92a6395ec6ff9f511a5145d4e4"
+  },
+  "sha256": "277b2c03c0a8de7aaf439cf8a898152dd586349441fd26938fb287b29e397140"
+ },
+ "views": {
+  "Approach.png": "cce9e2a0a5fca9bc5d14c27d4ae746e2a5a2979a29bd4d79de50c3529296383c",
+  "Watch.png": "d1a91f7ff5be5a6eaa62a21a02a0953251b711465c3d7c4e7cd92c2ae003e8f7",
+  "Green.png": "21cdfbdd58e852bd47860f66e87ef36dac2f365dd3d4f73fdeb8f46b7a5f0d65",
+  "FromGate.png": "3858102771b3cd1d19c1dfdfb3bd1b81785ea86ecdcb8ac402d9397157d2bac8",
+  "High.png": "fc869c40b67ac682c2a29dce28c9efa3a6f93db0ac58286f02f2024f2e570e90",
+  "Forecourt.png": "0d8de90203da59828ea28c4d29d705967f1bf17ea690de66f6903fb9ae034d97",
+  "Transfer.png": "65900dbb5e96049a13818952eb6de1901e9f8ebc4eaabada2cf2db8fe93e001d",
+  "Awnings.png": "cbcc366a2aaf4a0b88d62c715abb61cba56529735c6b8a51fd290cfd3f4dd35d",
+  "Saddle.png": "c4268350379f561544d4172520d34dd0cc47e440e97982e52fb3b1a61bac6c53",
+  "TimberGate.png": "f4bc63b2adcd75cc3014f470eed2f21ec846f61ecf7e18140d2febcb862bc14b",
+  "Yard.png": "f02c8290461071102dacb6f5903d5287ee9ec08c3bd1d5dbb9e5d9669cb911ee",
+  "Arrival.png": "6b5a5cd45c05852108ffb990e5b3f9a2e7645d5740edfbb146e8f08ad6aa3fd8",
+  "Stables.png": "4f46ec2ebcf56e9f6efcb7ff8120d7721ef24c43dc1f62c673da12deca761b6c",
+  "Registry.png": "5b2023e1eb0670cdd7dd6ee941235939eba3e241b05d1d5449260d321ccc2a35",
+  "Signal.png": "64f0210659fa443a488f15e5861a4475f345b1c7702e3c036bd4053ac59d0c41",
+  "Rest.png": "e8a8bbdd02fb11aeb48ba1ba2aef117a90b3867d9408384fb92669d8c51e0f7c",
+  "HorseSide.png": "29de5e5ed1c170f6a615e2529d419736c6d050e974fe3e14856a33862d9a580e",
+  "Hill.png": "23e9da8d1d531d51a114e2ca15aebc87e95bcc44138339807be8832c3de5cf98",
+  "Camp.png": "bc571e67b49f34175b72ae12637fa7a225fa9b7fac1bc63e3a54aa2b8e6780a9",
+  "Cart.png": "60a8fd2ab3cbead8661956f1c2cb0b5698f1633c1b168b1c520402c859288efe",
+  "Map.png": "58e0f3b091c108ec1845fd40e7f258e277a0d07ebcf7d36c564a09d214263352",
+  "03_ShoreRoad.png": "588a857c3c8ce2b06746f32ceb252eaa8bec9a19d0d1b97353d221c896dcf278",
+  "DO_Pool.png": "6ad24c747e1ffd9f43595a497a2d878d4e1f06f93d4b33091f0e499dd9c92d97",
+  "29_Meadow.png": "0e1a20fc56cecfa26c1683718299f42a11d2a1f0cea691082aa04f6f42169029",
+  "01_Gate.png": "687deceec7f99d5288160fa077975a9f3a1b0b1df9059cedbcf4920b63bb157f",
+  "12_World.png": "be55909782979e695004896b92d5df4b86b90fc668bf8296be9f61471c3ae972"
+ },
+ "pairs": [
+  "Approach",
+  "Watch",
+  "Green",
+  "FromGate",
+  "High",
+  "03_ShoreRoad",
+  "DO_Pool",
+  "29_Meadow",
+  "01_Gate",
+  "12_World"
+ ]
+}

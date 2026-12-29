@@ -1,0 +1,92 @@
+{
+  "DOMeadow01": {
+    "root_vertices": 114886,
+    "lowest_m": -0.1355743408203125,
+    "highest_m": -0.0117034912109375,
+    "detached_blade_bases": 0,
+    "worst_pair_max_buried_m": -0.029388427734375,
+    "stem_max_m": -0.029693603515625,
+    "outlying_corner_count": 0
+  },
+  "DOMeadow01_Far": {
+    "root_vertices": 55284,
+    "lowest_m": -0.15470123291015625,
+    "highest_m": 0.0208740234375,
+    "detached_blade_bases": 0,
+    "worst_pair_max_buried_m": -0.0286712646484375,
+    "stem_max_m": -0.027618408203125,
+    "outlying_corner_count": 14
+  },
+  "DOMeadow02": {
+    "root_vertices": 58888,
+    "lowest_m": -0.078338623046875,
+    "highest_m": -0.02954864501953125,
+    "detached_blade_bases": 0,
+    "worst_pair_max_buried_m": -0.031707763671875,
+    "stem_max_m": -0.035919189453125,
+    "outlying_corner_count": 0
+  },
+  "DOMeadow02_Far": {
+    "root_vertices": 28192,
+    "lowest_m": -0.09195709228515625,
+    "highest_m": -0.02062225341796875,
+    "detached_blade_bases": 0,
+    "worst_pair_max_buried_m": -0.031829833984375,
+    "stem_max_m": -0.0352325439453125,
+    "outlying_corner_count": 0
+  },
+  "DOMeadow03": {
+    "root_vertices": 70016,
+    "lowest_m": -0.11717987060546875,
+    "highest_m": -0.0170135498046875,
+    "detached_blade_bases": 0,
+    "worst_pair_max_buried_m": -0.03102874755859375,
+    "stem_max_m": -0.03141021728515625,
+    "outlying_corner_count": 0
+  },
+  "DOMeadow03_Far": {
+    "root_vertices": 31500,
+    "lowest_m": -0.1456146240234375,
+    "highest_m": 0.00530242919921875,
+    "detached_blade_bases": 0,
+    "worst_pair_max_buried_m": -0.03191375732421875,
+    "stem_max_m": -0.02971649169921875,
+    "outlying_corner_count": 5
+  },
+  "DOMeadow04": {
+    "root_vertices": 35512,
+    "lowest_m": -0.09214019775390625,
+    "highest_m": -0.01902008056640625,
+    "detached_blade_bases": 0,
+    "worst_pair_max_buried_m": -0.03388214111328125,
+    "stem_max_m": -0.0352020263671875,
+    "outlying_corner_count": 0
+  },
+  "DOMeadow04_Far": {
+    "root_vertices": 14500,
+    "lowest_m": -0.09365081787109375,
+    "highest_m": -0.01151275634765625,
+    "detached_blade_bases": 0,
+    "worst_pair_max_buried_m": -0.03458404541015625,
+    "stem_max_m": -0.0343475341796875,
+    "outlying_corner_count": 0
+  },
+  "DOMeadow05": {
+    "root_vertices": 18244,
+    "lowest_m": -0.11682891845703125,
+    "highest_m": 0.00252532958984375,
+    "detached_blade_bases": 0,
+    "worst_pair_max_buried_m": -0.03371429443359375,
+    "stem_max_m": -0.031890869140625,
+    "outlying_corner_count": 2
+  },
+  "DOMeadow05_Far": {
+    "root_vertices": 7292,
+    "lowest_m": -0.127288818359375,
+    "highest_m": 0.02060699462890625,
+    "detached_blade_bases": 0,
+    "worst_pair_max_buried_m": -0.03368377685546875,
+    "stem_max_m": -0.030303955078125,
+    "outlying_corner_count": 18
+  }
+}

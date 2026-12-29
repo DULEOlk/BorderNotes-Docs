@@ -1,0 +1,63 @@
+{
+  "source": "/Game/AsterDN/L_Cape",
+  "axis": "Blender metres / -Y forward / Z up / preserve mesh pivot",
+  "lod": "LOD 0 = basename.fbx; LOD 1 = basename_Far.fbx. Do not recenter.",
+  "bindings": {
+    "Bark": "Opaque vertex RGB, rough .84",
+    "Crown": "Two-sided opaque vertex RGB",
+    "Spray": "Two-sided foliage; RGB in sRGB atlas times vertex RGB. Alpha mask .39. Mild colour-matched fill."
+  },
+  "leafAtlas": "DOLeaves.png",
+  "atlasSHA256": "c073b38cc614460ebfb60a67d49a90b0dadcb5bdc414d1649925c46eb3f0b3af",
+  "replacements": [
+    {
+      "old": "DJLinden7",
+      "asset": "DOLinden",
+      "preserve": "original transform and tree pool"
+    },
+    {
+      "old": "DNGale",
+      "asset": "DOGale",
+      "preserve": "identity world transform"
+    }
+  ],
+  "population": "Instances.json is authoritative (UE centimetres with Y already reflected, yaw in Unreal degrees, unitless scale). First 34 by shore plus 2 by falls. No collision.",
+  "trimmed": [
+    {
+      "file": "FoliageTree00.fbx",
+      "source": 356048,
+      "kept": 221123,
+      "removed": 134925,
+      "removed_per_tree": {
+        "grove bases": 3732,
+        "old overhead": 33753,
+        "CD sea crowns": 97440
+      },
+      "source_sha256": "0d128d9af96ce4fe6f784295b45d1da99b93097ae420cf144eda7ebeb03d634b",
+      "sha256": "66b79e4c28b7020e2c983cbb6b805786b0a26eea78b7e50edda102bbeee15c51",
+      "slots": [
+        "Leaves"
+      ]
+    },
+    {
+      "file": "FoliageTree01.fbx",
+      "source": 360000,
+      "kept": 187217,
+      "removed": 172783,
+      "removed_per_tree": {
+        "CD sea crowns": 172783
+      },
+      "source_sha256": "36c76f5aa5066cd581997e4198f1f23114effa67636b488ec38aa1ce93404bae",
+      "sha256": "cca3bba7672b34891e7d8537ac772bcf813b6b1d4155a5ac107537005cbb91cb",
+      "slots": [
+        "Leaves"
+      ]
+    }
+  ],
+  "otherRequiredTrim": "DO/Falls/FoliageWild00.fbx for the two waterfall firs only.",
+  "placementAudit": "Seat.json contains measured terrain contact and pasture route checks. roots.json is an intermediate segmentation probe only.",
+  "before_shore_triangles": 307708,
+  "after_shore_lod0_triangles": 135404,
+  "after_shore_lod1_triangles": 37024,
+  "compatibility": "Individually re-imported all eight meshes in Blender, validated both LOD masks, slots, placement and normals. Runtime quality subject to UE visual review."
+}

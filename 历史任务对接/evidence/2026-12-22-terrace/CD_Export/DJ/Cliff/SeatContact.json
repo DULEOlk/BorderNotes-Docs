@@ -1,0 +1,33 @@
+{
+  "basis": "DH_TownB.blend",
+  "asset": "DJSeat",
+  "mesh_count": 1,
+  "solidCount": 272,
+  "triangles": 11878,
+  "materials": {
+    "RockDark": 2457,
+    "Rock": 2899,
+    "RockWarm": 2818,
+    "RockLight": 984,
+    "Ashlar": 2400,
+    "Coping": 320
+  },
+  "minUvDoubleArea": 2.5919671315932646e-06,
+  "terrainContacts": 64,
+  "contactsOldRocks": 260,
+  "connected_to_scene": 272,
+  "clearance": 5.531645774841309,
+  "routePoints": 1785,
+  "openSightlines": 24,
+  "minimum_xyz": [
+    7.113199710845947,
+    34.53324890136719,
+    71.68000030517578
+  ],
+  "maximum_xyz": [
+    51.44207000732422,
+    45.87199783325195,
+    80.8685073852539
+  ],
+  "sha256": "780dae984fffbef5539325a1fc6f3199e670ee8254910f7725b4d7dc8ffa4aae"
+}

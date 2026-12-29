@@ -1,0 +1,58 @@
+{
+  "DOFallsRock": {
+    "object": "DOFallsRock",
+    "vertices": 48163,
+    "triangles": 76342,
+    "min_normal": 0.9999997923150443,
+    "min_tangent": 0.9999998217538587,
+    "colors": "CORNER",
+    "minimumRGB": [
+      0.0,
+      0.04970657452940941,
+      0.039546236395835876,
+      1.0
+    ],
+    "maximumRGB": [
+      1.0,
+      1.0,
+      0.871367335319519,
+      1.0
+    ],
+    "original_route_probes": 1864,
+    "min_original_route_m": 59.30736541748047,
+    "vertices_at_origin": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open_edges": 0
+  },
+  "DOFallsWater": {
+    "object": "DOFallsWater",
+    "vertices": 11592,
+    "triangles": 14324,
+    "min_normal": 0.9999998211860497,
+    "min_tangent": 0.999999849234871,
+    "colors": "CORNER",
+    "minimumRGB": [
+      0.22322797775268555,
+      0.11953844875097275,
+      0.06662595272064209,
+      1.0
+    ],
+    "maximumRGB": [
+      0.973445475101471,
+      0.9301110506057739,
+      1.0,
+      1.0
+    ],
+    "original_route_probes": 1864,
+    "min_original_route_m": 59.87034606933594,
+    "vertices_at_origin": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "open_edges": 7956
+  }
+}

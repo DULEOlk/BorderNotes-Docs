@@ -1,0 +1,44 @@
+00:01.765  blend            | Read blend: "F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BV3_Chapel.blend"
+BR_STATIC 5.1.2 BV3_Chapel.blend
+PATH bridge entry: max dz 0.184, failures 0
+PATH upper court: max dz 0.181, failures 0
+PATH middle turn: max dz 0.167, failures 0
+PATH lower return: max dz 0.166, failures 0
+PATH bridge return: max dz 0.166, failures 0
+PATH overlook: max dz 0.170, failures 0
+PATH lower plaza: max dz 0.014, failures 0
+LANDING bridge: 2 m square, failures 0
+LANDING bridge turn: 2 m square, failures 0
+LANDING middle turn: 2 m square, failures 0
+LANDING lower: 2 m square, failures 0
+LANDING below view: 2 m square, failures 0
+LANDING on view: 2 m square, failures 0
+LOOKOUT 9 x 0.17 m steps, failures 0
+BR_SUMMARY paths=7 offsets=(0, -0.6, 0.6, -1, 1) landings=6 rays=10506 failures=0
+BR_STATIC_PASS
+Model BV3_Chapel.blend Route [(56.5, 23), (56.5, 15), (54.65, 12), (54.65, 8.25)] Pitch <= 0.05 m, offsets -0.5..0.5 m
+Floor sample count 1545 min/max 85.14600372314453 85.16000366210938 minimum overhead m 2.567737426757816
+Width at heights 0.2,1,1.8 m 18 cross sections 1.7999992370605469 1.8110008239746094
+Errors 0 []
+BU_CLEARANCE_PASS
+BV_ACCESS BV3_Chapel.blend 5.1.2
+LINK bridge deck points 1745 offsets +/- 1.8 z range 84.01599884033203 84.05999755859375 max step 0.028 overhead >= 5 errors 0
+LINK doorway points 1100 offsets +/- 1.0 z range 96.1259994506836 96.39550018310547 max step 0.1335 overhead >= 5 errors 0
+LINK pavilion points 625 offsets +/- 0.65 z range 85.14600372314453 85.16000366210938 max step 0.014 overhead >= 5 errors 0
+Collections [('BV Bridge', 4), ('BV Church | Chapel', 7), ('BV Pavilion', 1), ('BV Garden', 50), ('BV Flora', 256), ('BV Furniture', 6)]
+GROUND 57 props 612 points 0 mismatches
+BV_ACCESS_PASS
+00:06.484  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:07.375  cycles           | WARNING Failed to execute query: unable to open database file (code: 14)
+                            | Statement: PRAGMA synchronous = OFF;
+                            | 
+00:07.375  cycles           | WARNING Error when configuring the database.
+                            | Unable to initialize the OptiX cache database at path C:\Users\DULEOLK\AppData\Local/NVIDIA/OptixCache/optix7cache.db. Delete or rename the file if this problem persists.
+00:12.578  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BV3_try_gardens.jpg'
+00:15.390  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BV3_try_near.jpg'
+00:18.078  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BV3_try_upper.jpg'
+00:20.453  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BV3_try_lower.jpg'
+00:22.890  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BV3_try_portal.jpg'
+00:25.437  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BV3_try_reverse.jpg'
+00:27.937  render           | Saved: 'F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\BV3_try_plan.jpg'
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)

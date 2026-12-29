@@ -1,0 +1,16 @@
+CC File SHA256 3B6E4E100808F3124AA6BFDD11D61CC37B4E310A209F2B48EB1544460BB5EF9E
+FBX version: 7400
+MESH Foliage tris 415632 range [ 53.224 111.785  46.324] [112.333 202.807  83.152] ['Leaves']
+FBX Col Col CORNER [0.00212469 0.01161224 0.00273174 1.        ] [1.        1.        0.9473067 1.       ]
+MESH Gate tris 37656 range [ 59.72  120.745  71.   ] [102.57  157.649  86.135] ['Cream', 'Ashlar', 'Coping', 'Masonry', 'Slate', 'SlateLight', 'Oak', 'Eaves', 'Metal', 'Lantern']
+MESH Ground tris 21492 range [32.005 65.005 35.852] [113.    202.     74.221] ['Terrain', 'Rock', 'Grass', 'Dirt', 'Ashlar', 'Coping', 'Masonry', 'Paving', 'Limewash']
+Terrain UV 1276 faces, max error 4.76837158203125e-07
+ground top 84.0 184.0 64.62162780761719 expected approx 64.622
+ground top 87.0 154.6 74.08699798583984 expected approx 74.0
+ground top 87.0 169.0 70.62000274658203 expected approx 70.62
+MESH Stone tris 58821 range [ 51.373 110.36   29.124] [115.224 202.11   73.697] ['Rock']
+MESH Walls tris 532484 range [ 46.62  109.951  52.   ] [103.354 169.     84.534] ['Cream', 'Ashlar', 'Coping', 'Masonry', 'Limewash', 'Slate', 'SlateLight', 'Terracotta', 'Brick', 'Oak', 'Eaves', 'Shutters', 'Metal', 'Lantern']
+CC_FBX_REIMPORT_PASS
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

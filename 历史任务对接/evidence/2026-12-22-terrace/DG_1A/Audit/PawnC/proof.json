@@ -1,0 +1,67 @@
+{
+  "label": "PawnC",
+  "classes": {
+    "map": "L_Town1A",
+    "mode": "BP_GameMods_C",
+    "controller": "BP_GamePlayerController_C",
+    "pawn": "BP_PlayerCharacter_C",
+    "loc": "X=8400.000",
+    "Y": "-18400.000",
+    "Z": "6554.356",
+    "starts": "1",
+    "offsetXY": "0.0",
+    "radius": "34.0",
+    "height": "176.0",
+    "slope": "44.77",
+    "move": "IA_Move",
+    "look": "IA_Look",
+    "cam": "FirstPersonCamera"
+  },
+  "summary": {
+    "reached": "1",
+    "reason": "complete",
+    "stops": "12/12",
+    "index": "1448",
+    "distance_m": "271.283",
+    "seconds": "201.195",
+    "air": "0",
+    "nav": "11/11",
+    "hits": "2/2",
+    "shots": "0",
+    "maxDeltaCm": "4.603"
+  },
+  "travelSamples": 12072,
+  "distance_m": 271.283,
+  "maxShiftCm": 4.6,
+  "grounded": true,
+  "endToStartCm": 14.57,
+  "markers": [
+    "Start",
+    "Gate",
+    "Square",
+    "Registry",
+    "Door",
+    "Front",
+    "Board",
+    "Dispatch",
+    "ExitDoor",
+    "ExitSquare",
+    "ExitGate",
+    "ExitTown"
+  ],
+  "navPairs": 11,
+  "navGood": 11,
+  "sight": [
+    "[2026.12.27-14.19.29:207][991]LogPathProof: Display: DG_SIGHT Board camera=X=2385.327 Y=-9892.974 Z=7585.920 range=300.0 radius=8.0 targetCm=117.86 actual=OfficeProps00 errCm=13.28 near=1 active=None",
+    "[2026.12.27-14.19.29:630][375]LogPathProof: Display: DG_SIGHT Dispatch camera=X=2697.615 Y=-9184.652 Z=7585.920 range=300.0 radius=8.0 targetCm=141.09 actual=OfficeProps00 errCm=15.87 near=1 active=None"
+  ],
+  "screens": [],
+  "checks": {
+    "official": true,
+    "walk": true,
+    "nav": true,
+    "target": true,
+    "interaction": false,
+    "captures": false
+  }
+}

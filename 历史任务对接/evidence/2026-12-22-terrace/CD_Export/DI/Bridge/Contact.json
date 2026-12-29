@@ -1,0 +1,35 @@
+{
+  "basis": "DH_TownB.blend",
+  "asset": "DIAbutment",
+  "mesh_count": 1,
+  "solidCount": 432,
+  "triangles": 12474,
+  "materials": {
+    "Rock": 4486,
+    "Ashlar": 648,
+    "Masonry": 1008,
+    "Coping": 172,
+    "Grass": 6160
+  },
+  "minUvDoubleArea": 1.551143213873729e-07,
+  "terrainContacts": 69,
+  "oldStoneContacts": 61,
+  "connected_to_scene": 432,
+  "old_ground_samples": 429,
+  "old_min_embed_m": 4.7362,
+  "old_max_embed_m": 10.6392,
+  "bridge_aperture_clear_rays": 24,
+  "route_points": 209,
+  "nearest_route_m": 8.848465919494629,
+  "minimum_xyz": [
+    20.068355560302734,
+    32.44361877441406,
+    62.798675537109375
+  ],
+  "maximum_xyz": [
+    36.04595947265625,
+    41.037296295166016,
+    76.44453430175781
+  ],
+  "sha256": "ea88610b0d301df57bdbad18c6618986e857e3e1295fd90b47c69ddce1e74747"
+}

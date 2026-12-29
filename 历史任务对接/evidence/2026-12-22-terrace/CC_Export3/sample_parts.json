@@ -1,0 +1,74 @@
+{
+  "Bedrock": [
+    "CC Gate | A Western wedge",
+    "CC Gate | B Cleaved crown",
+    "CC Gate | C Broken spur",
+    "CC Gate | D Foot bed",
+    "CC Gate | E Gate return",
+    "CC Gate | F Broken return",
+    "CC Gate | Talus 00",
+    "CC Gate | Talus 01",
+    "CC Gate | Talus 02",
+    "CC Gate | Talus 03",
+    "CC Gate | Talus 04",
+    "CC Gate | Talus 07",
+    "CC Gate | Talus 10",
+    "CC Gate | Talus 12",
+    "CC Gate | Talus 14",
+    "CC Gate | Talus 15",
+    "CC Gate | Talus 16",
+    "CC Gate | Talus 17",
+    "CC Gate | Talus 19",
+    "CC Gate | Talus 20",
+    "CC Gate | Talus 21",
+    "CC Gate | Talus 22",
+    "CC Gate | Talus 26",
+    "CC Gate | Talus 28",
+    "CC Gate | Talus 29",
+    "CC Gate | Talus 30",
+    "CC Gate | Talus 33",
+    "CC Gate | Talus 36",
+    "CC Gate | Talus 38",
+    "CC Gate | Talus 41",
+    "CC Gate | Talus 44",
+    "CC Gate | Talus 46",
+    "CC Gate | Talus 49",
+    "CC Gate | Talus 50",
+    "CC Gate | Talus 53",
+    "CC Crag | Northwest saddle",
+    "CC Crag | West falls flank",
+    "CC Crag | Chapel south heel"
+  ],
+  "Botany": [
+    "CC Herb | Gate - curved verge leaves",
+    "CC Herb | Gate - oxeye clusters",
+    "CC Herb | Valley - plantain and sorrel",
+    "CC Herb | Valley - meadow cosmos",
+    "CC Herb | Valley - windward straw",
+    "CC Herb | Coast - tapered sprays and forked crowns"
+  ],
+  "materials": {
+    "RockAccent0": {
+      "albedo": "Rock_BC.png",
+      "normal": "Rock_N.png",
+      "rough": "Rock_R.png",
+      "tint": 1.0
+    },
+    "RockAccent1": {
+      "albedo": "Rock_BC.png",
+      "normal": "Rock_N.png",
+      "rough": "Rock_R.png",
+      "tint": 1.16
+    },
+    "RockAccent2": {
+      "albedo": "Rock_BC.png",
+      "normal": "Rock_N.png",
+      "rough": "Rock_R.png",
+      "tint": 0.74
+    },
+    "LeafTint": {
+      "vertexColor": "Col",
+      "twoSided": true
+    }
+  }
+}

@@ -1,0 +1,49 @@
+00:01.703  blend            | Read blend: "F:\Epic Games\Unreal Projects\Dispatch\docs\历史任务对接\evidence\2026-12-22-terrace\CA2_Atlas.blend"
+MODULE CB_forms.py 2abb397357b64e756d417d3af9dc7177fc3beb81358d7b5acc1b80407da1438f
+CB Forms | Sea ridge and saddle 544 vertices 908 faces
+CB Forms | East high ledges 846 vertices 1432 faces
+CB_FORMS_ROCK 28 ['NW crown', 'NW pale spur', 'NW granite', 'NW green saddle', 'NW cleft', 'NW slant', 'NW heel', 'NW fold', 'NW upper flank', 'NW east lawn', 'NW high back', 'E summit', 'E upper front', 'E midway', 'E flank', 'E diagonal', 'E western spur', 'E western ridge', 'E outer shelf', 'E middle foot', 'E valley turn', 'E low valley', 'E woodland', 'E blue mantle', 'E deep turn', 'E near ravine', 'E low seam', 'E foothills']
+CB_FORMS_SITES CB Forms | Sea ridge and saddle 26
+CB_FORMS_SITES CB Forms | East high ledges 44
+CB Forms | Sheltered turf and holly 138478 vertices 41902 faces
+CB_FORMS_PASS 28 embedded beds 411 turf pockets 142 shrubs 57014 triangles
+MODULE CB_ledge.py f5240456454c961b655e88235201e73adf834dab2a5132fbd03fb3a6c62e5f29
+CB Ledge | Upper western shoulder 54 vertices 74 faces
+CB Ledge | Upper western shoulder | turf 1120 vertices 280 faces
+CB Ledge | Western knee 54 vertices 74 faces
+CB Ledge | Western knee | turf 940 vertices 235 faces
+CB Ledge | High eastern shelf 54 vertices 74 faces
+CB Ledge | High eastern shelf | turf 1100 vertices 275 faces
+CB Ledge | Eastern buttress 66 vertices 92 faces
+CB Ledge | Eastern buttress | turf 1280 vertices 320 faces
+CB Ledge | Lower slope 336 vertices 606 faces
+CB Ledge | Crest vegetation 28680 vertices 9368 faces
+CB_LEDGE_PASS 4 shelves 12 rooted talus 10 objects 13210 triangles
+MODULE CB_pasture.py ec6edc6e535b1a7c03de5317ddf411696ea01979f36525cf10ee31f8543a29a7
+CB_PASTURE_SHADER 94 variants 26 objects 304 overrides {'BZ Gate | Crest and verges': 13, 'BZ Gate | Yarrow and oxeyes': 8, 'BZ Meadow | Rosettes and broadleaf accents': 7, 'BZ Meadow | Pasture 1': 10, 'BZ Meadow | Cosmos and daisies 1': 20, 'BZ Meadow | Pasture 2': 9, 'BZ Meadow | Cosmos and daisies 2': 18, 'BZ Meadow | Pasture 3': 8, 'BZ Meadow | Cosmos and daisies 3': 10, 'BZ Meadow | Pasture 4': 7, 'BZ Meadow | Cosmos and daisies 4': 7, 'CA Farm | Channel sedges': 9, 'CA Farm | Field headlands': 14, 'CA Farm | Ferns and bracken': 14, 'CA Farm | Mill bank grass': 9, 'CA Lane | 01 climb': 13, 'CA Lane | 04 east': 13, 'CA Lane | 06 strand': 13, 'CA Lane | 07 cape': 13, 'CA Lane | 03 spring': 14, 'CA Lane | 08 pit': 13, 'CA Lane | 05 grain': 13, 'CA Lane | 05 mill': 13, 'CA Lane | Pasture and banks': 13, 'CA Lane | Leeward copses': 8, 'CA Lane | Daisies and fescue': 15}
+CB_PASTURE_PASS roots 2868 dz 7.62939453125e-06 bounds -68.25670623779297 -36.20280838012695 30.75419044494629 56.95698547363281 tris 28680
+MODULE CB_material.py ca57caf93fc6e809be44414f20444988cbd007ca3ace5047312d66458c108e25
+MODULE CB_finish.py 84c549fc83bdd9b2c23bd94c5cb5556e6b56ded620c055d913646e2f28593cbb
+CB_DAYLIGHT 4.03000020980835 (0.3919999897480011, 0.4429999887943268, 0.5450000166893005, 1.0) AgX - Medium High Contrast
+CB_STONE 52 material slots
+CB_SOFT 398553 faces
+MODULE CB_caps.py a0d4bd85e0a9b589fb31fc192e9f2345f6768c5f8035e78efc4fe02f7a5760e7
+CB_CAPS_PASS 3
+MODULE CB_ledge_qa.py 16a3d15f5650cf8981a359c0a8bc28fef2ca74461cf0f0fc93f7a2db7e1b2a13
+LEDGE Upper western shoulder mountain contacts 906 turf/stone 154 plants/turf 2772
+LEDGE Western knee mountain contacts 937 turf/stone 127 plants/turf 2355
+LEDGE High eastern shelf mountain contacts 600 turf/stone 143 plants/turf 2665
+LEDGE Eastern buttress mountain contacts 808 turf/stone 166 plants/turf 3189
+WATERLINE (-114, 239, 94.667) []
+WATERLINE (-113, 237, 91) []
+WATERLINE (-112, 236, 88) []
+WATERLINE (-112, 234, 84) []
+WATERLINE (-110, 233, 82.067) []
+CB_LEDGE_QA_PASS
+NEW 14 meshes 98904 triangles
+00:19.078  image.write      | ERROR OpenImageIO write failed: Could not open file "C:\Users\DULEOLK\.thumbnails\large\blender_20172_64a942d223153728f61992495efe9755.png.png"
+信息: 已另存为 "CB1_Valley.blend"
+CB_SAVED CB1_Valley.blend d2be231673aeb858dd0b08a7f26cfd8345587417ce1f0a1ea48396835b6001ee
+Blender 5.1.2 (hash ec6e62d40fa9 built 2026-05-19 01:37:34)
+
+Blender quit

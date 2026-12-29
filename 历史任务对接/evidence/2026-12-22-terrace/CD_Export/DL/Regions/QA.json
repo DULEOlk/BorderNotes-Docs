@@ -1,0 +1,303 @@
+{
+  "source": "CD_Export\\DK\\Toe\\StoneCliffs00.fbx",
+  "source_sha256": "4febaca94b5d02315d7537cfaea992b06179bb7d53858f272b9b92529186edf7",
+  "input_vertices": 105070,
+  "faces": 195890,
+  "deformed_faces": 15251,
+  "moved_vertices": 5779,
+  "DLCliff_faces": 19182,
+  "unchanged_vertices": 99291,
+  "untouched_triangles": 176708,
+  "untouched_Grass_faces": 3390,
+  "slot_order": [
+    "Rock",
+    "Grass",
+    "DLCliff"
+  ],
+  "selector_exclusions": {
+    "DK_DL_reserved": 0,
+    "sea_level": 0,
+    "GroundLand00": 6035,
+    "GroundLand01": 6708,
+    "WaterStreams00": 196,
+    "WallsFarm00": 3,
+    "RailsPerimeter00": 0,
+    "BridgeEntry00": 0,
+    "GroundTown00": 1,
+    "WallsTown00": 0,
+    "WallsHouses00": 0,
+    "WallsAbbey00": 0,
+    "lanes_xy": 109,
+    "flora": 3171
+  },
+  "max_shift_m": 0.6996868523223095,
+  "old_nonadjacent_intersections": 105151,
+  "new_nonadjacent_intersections": 0,
+  "lost_prior_intersections": 0,
+  "intersections_with_ground_water_buildings_on_moved_faces": 0,
+  "min_face_dot": 0.8024215826544241,
+  "min_area_ratio": 0.5647665937455006,
+  "max_area_ratio": 1.8096134601207203,
+  "normals_changed_only_selected": true,
+  "all_UV0_unchanged": true,
+  "original_face_indices_positions_on_unselected": true,
+  "uv1_encoding": "(warmth,1-moss)",
+  "uv2_encoding": "(weight,1-tone)",
+  "regions": {
+    "Valley west": {
+      "selected_faces": 6245,
+      "moved_faces": 5968,
+      "moved_positions": 2575,
+      "max_m": 0.26597826500786986,
+      "median_m": 0.05113674861920783,
+      "world_extent": [
+        [
+          -180.4383087158203,
+          170.94480895996094,
+          73.17308044433594
+        ],
+        [
+          -121.37242889404297,
+          217.09043884277344,
+          138.2675018310547
+        ]
+      ]
+    },
+    "Cascade west": {
+      "selected_faces": 2888,
+      "moved_faces": 2716,
+      "moved_positions": 1226,
+      "max_m": 0.42459931019777064,
+      "median_m": 0.04924152359523005,
+      "world_extent": [
+        [
+          -145.77418518066406,
+          185.5196533203125,
+          73.38418579101562
+        ],
+        [
+          -101.44438934326172,
+          251.3628692626953,
+          147.2120361328125
+        ]
+      ]
+    },
+    "Cascade east": {
+      "selected_faces": 249,
+      "moved_faces": 124,
+      "moved_positions": 32,
+      "max_m": 0.5371480374753342,
+      "median_m": 0.08371500381111108,
+      "world_extent": [
+        [
+          -108.17455291748047,
+          222.8087921142578,
+          73.4629898071289
+        ],
+        [
+          -43.28010177612305,
+          271.1480407714844,
+          155.60421752929688
+        ]
+      ]
+    },
+    "Source lip": {
+      "selected_faces": 147,
+      "moved_faces": 53,
+      "moved_positions": 13,
+      "max_m": 0.42000565420855324,
+      "median_m": 0.11992454709305203,
+      "world_extent": [
+        [
+          -124.32594299316406,
+          231.65794372558594,
+          84.67819213867188
+        ],
+        [
+          -103.5682601928711,
+          254.29104614257812,
+          121.93281555175781
+        ]
+      ]
+    },
+    "Mill cliff": {
+      "selected_faces": 121,
+      "moved_faces": 35,
+      "moved_positions": 9,
+      "max_m": 0.31000254623838036,
+      "median_m": 0.30999439787675703,
+      "world_extent": [
+        [
+          -90.30733489990234,
+          185.13241577148438,
+          49.14994812011719
+        ],
+        [
+          -17.217945098876953,
+          221.78038024902344,
+          82.4737548828125
+        ]
+      ]
+    },
+    "Cape and lighthouse": {
+      "selected_faces": 4181,
+      "moved_faces": 2565,
+      "moved_positions": 724,
+      "max_m": 0.5100063825580008,
+      "median_m": 0.09761343533925752,
+      "world_extent": [
+        [
+          -9.814384460449219,
+          -248.58021545410156,
+          5.187411308288574
+        ],
+        [
+          166.7548065185547,
+          -65.54408264160156,
+          91.59505462646484
+        ]
+      ]
+    },
+    "Northwest": {
+      "selected_faces": 2574,
+      "moved_faces": 1847,
+      "moved_positions": 589,
+      "max_m": 0.5500070427030009,
+      "median_m": 0.21091650266691517,
+      "world_extent": [
+        [
+          -145.4652557373047,
+          -224.82763671875,
+          45.18928527832031
+        ],
+        [
+          -6.6999711990356445,
+          -103.56510162353516,
+          154.08412170410156
+        ]
+      ]
+    },
+    "North coast": {
+      "selected_faces": 768,
+      "moved_faces": 534,
+      "moved_positions": 155,
+      "max_m": 0.5597913993517126,
+      "median_m": 0.15634624862096808,
+      "world_extent": [
+        [
+          -192.34645080566406,
+          -103.17463684082031,
+          59.916133880615234
+        ],
+        [
+          -138.533203125,
+          166.44187927246094,
+          134.2905731201172
+        ]
+      ]
+    },
+    "Southern ridge": {
+      "selected_faces": 1123,
+      "moved_faces": 921,
+      "moved_positions": 319,
+      "max_m": 0.3700018481964246,
+      "median_m": 0.11111564200786263,
+      "world_extent": [
+        [
+          108.05721282958984,
+          -0.41974905133247375,
+          21.11327362060547
+        ],
+        [
+          119.57713317871094,
+          79.61827850341797,
+          53.55390234129168
+        ]
+      ]
+    },
+    "Southern ledge": {
+      "selected_faces": 470,
+      "moved_faces": 284,
+      "moved_positions": 79,
+      "max_m": 0.42000399177527087,
+      "median_m": 0.06628738629591872,
+      "world_extent": [
+        [
+          95.13822937011719,
+          74.2352294921875,
+          28.260095596313477
+        ],
+        [
+          123.5836410522461,
+          120.91663360595703,
+          62.62615966796875
+        ]
+      ]
+    },
+    "East spur": {
+      "selected_faces": 416,
+      "moved_faces": 204,
+      "moved_positions": 58,
+      "max_m": 0.6996868523223095,
+      "median_m": 0.23887667116053413,
+      "world_extent": [
+        [
+          -134.3009490966797,
+          256.14312744140625,
+          88.45687103271484
+        ],
+        [
+          -36.86479949951172,
+          360.82061767578125,
+          210.2337646484375
+        ]
+      ]
+    }
+  },
+  "sha256": "830aa5aa600ec9ed3fd45c68c350b1c75be914d1438d408b5c62e111bb79f6b3",
+  "min_shading_alignment": 0.9511584754123164,
+  "uv0_minmax": [
+    [
+      -27.418601989746094,
+      -20.877408981323242
+    ],
+    [
+      27.17897605895996,
+      27.057191848754883
+    ]
+  ],
+  "uv1_minmax": [
+    [
+      0.36120933294296265,
+      0.8700000047683716
+    ],
+    [
+      0.6425052881240845,
+      1.0
+    ]
+  ],
+  "uv2_minmax": [
+    [
+      0.8650000095367432,
+      0.2363569140434265
+    ],
+    [
+      1.0,
+      0.699999988079071
+    ]
+  ],
+  "blender_readback": {
+    "object": "StoneCliffs00",
+    "triangle_count": 195890,
+    "UV_channels": [
+      "Base",
+      "Minerals",
+      "Plates"
+    ],
+    "unchanged_global_axis_unit_model": true,
+    "corner_streams_preserved": true
+  },
+  "intersections_note": "Overlap count includes original independent touching shells. Exact unordered non-edge-adjacent pair set preserved.",
+  "unmodified_DK_toe_protected": true,
+  "controls": "Input FBX UV0 preserved. UV1 and UV2 stored with inverted V for Unreal. DLCliff uses the Riven control convention."
+}
